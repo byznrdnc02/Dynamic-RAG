@@ -1,0 +1,541 @@
+split,model,method,paper,question_id,state,cohort,router_seconds,retrieval_seconds,reranking_seconds,generation_seconds,wall_seconds,wall_valid
+historical_test,google/gemini-3.8-flash,dynamic,GPT-3,GPT-3::Q1,valid,prior_dynamic_rerank,0.00040240000089397654,0.014685699999972712,0.0,11.342856600000232,11.402145599997311,True
+historical_test,google/gemini-3.8-flash,rerank,GPT-3,GPT-3::Q1,valid,prior_dynamic_rerank,0.0,0.02139309999984107,2.8684063000000606,8.899191900000005,11.834881800001313,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,GPT-3,GPT-3::Q1,valid,prior_dynamic_rerank,7.360000017797574e-05,0.05756130000008852,0.0,2.3042887000010523,2.401652299995476,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,GPT-3,GPT-3::Q1,valid,prior_dynamic_rerank,0.0,0.02689470000041183,2.802028500002052,3.9332734999989043,6.815063999994891,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,GPT-3,GPT-3::Q1,valid,prior_dynamic_rerank,0.0,0.0837219000022742,2.7855607999954373,3.8180529000019305,6.737769600003958,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,GPT-3,GPT-3::Q1,valid,prior_dynamic_rerank,0.00014939999527996406,0.1066856999968877,0.0,5.679773800002295,5.826980799996818,True
+historical_test,google/gemini-3.8-flash,rerank,GPT-3,GPT-3::Q2,valid,prior_dynamic_rerank,0.0,0.01534199999878183,3.423644399998011,3.8195269999996526,7.315719099999114,True
+historical_test,google/gemini-3.8-flash,dynamic,GPT-3,GPT-3::Q2,valid,prior_dynamic_rerank,0.00026729999808594584,0.09633600000233855,0.0,6.318253899997217,6.460456699998758,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,GPT-3,GPT-3::Q2,valid,prior_dynamic_rerank,0.0,0.040481899995938875,2.8879229000012856,4.0185789999959525,7.002001700006076,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,GPT-3,GPT-3::Q2,valid,prior_dynamic_rerank,0.0003369000041857362,0.12809080000442918,0.0,1.963503999999375,2.1386820999978227,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,GPT-3,GPT-3::Q2,valid,prior_dynamic_rerank,0.0003682999958982691,0.05429870000079973,0.0,2.3356648000044515,2.461658599997463,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,GPT-3,GPT-3::Q2,valid,prior_dynamic_rerank,0.0,0.04229540000233101,2.849293699997361,1.680739800001902,4.611309899999469,True
+historical_test,google/gemini-3.8-flash,rerank,GPT-3,GPT-3::Q3,valid,prior_dynamic_rerank,0.0,0.06265179999900283,3.107930400001351,6.464169800005038,9.686143900005845,True
+historical_test,google/gemini-3.8-flash,dynamic,GPT-3,GPT-3::Q3,valid,prior_dynamic_rerank,0.00015339999663410708,0.06054249999579042,0.0,9.397851900001115,9.513508500000171,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,GPT-3,GPT-3::Q3,valid,prior_dynamic_rerank,8.649999654153362e-05,0.013537599996197969,0.0,6.203769700005068,6.264591499995731,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,GPT-3,GPT-3::Q3,valid,prior_dynamic_rerank,0.0,0.023027500006719492,2.0815125000008265,20.44848970000021,22.891128299997945,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,GPT-3,GPT-3::Q3,valid,prior_dynamic_rerank,0.0,4.290157400006137,7.0958810000011,2.68336470000213,14.210479100001976,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,GPT-3,GPT-3::Q3,valid,prior_dynamic_rerank,0.0002032000047620386,0.2401806999987457,0.0,4.317073599995638,4.643394500002614,True
+historical_test,google/gemini-3.8-flash,dynamic,GPT-3,GPT-3::Q4,valid,prior_dynamic_rerank,0.00020170000061625615,1.0054255000068224,0.0,9.385040399996797,10.64154779999808,True
+historical_test,google/gemini-3.8-flash,rerank,GPT-3,GPT-3::Q4,valid,prior_dynamic_rerank,0.0,0.05215189999580616,2.8959000000031665,7.2045117000016035,10.22389629999816,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,GPT-3,GPT-3::Q4,valid,prior_dynamic_rerank,0.0,0.5574187000020174,2.83714649999456,4.725115599998389,8.176546499998949,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,GPT-3,GPT-3::Q4,valid,prior_dynamic_rerank,0.000411600005463697,0.14437729999917792,0.0,11.776502599997912,11.99426400000084,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,GPT-3,GPT-3::Q4,valid,prior_dynamic_rerank,0.0,0.04087710000021616,2.209250100000645,2.6867169000033755,5.018482100000256,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,GPT-3,GPT-3::Q4,valid,prior_dynamic_rerank,0.00011950000043725595,0.04674030000023777,0.0,3.9192347999996855,4.010408499998448,True
+historical_test,google/gemini-3.8-flash,dynamic,GPT-3,GPT-3::Q5,valid,prior_dynamic_rerank,0.0009028000058606267,0.06176720000075875,0.0,10.351861299997836,10.529817800001183,True
+historical_test,google/gemini-3.8-flash,rerank,GPT-3,GPT-3::Q5,valid,prior_dynamic_rerank,0.0,0.017648100001679268,2.6684948000038275,10.518541900004493,13.239312300000165,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,GPT-3,GPT-3::Q5,valid,prior_dynamic_rerank,0.0,0.044613200007006526,3.5958716999957687,4.5993365999966045,8.440826700003527,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,GPT-3,GPT-3::Q5,valid,prior_dynamic_rerank,0.0001295000038226135,0.04814980000082869,0.0,9.425165499997092,9.525319299995317,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,GPT-3,GPT-3::Q5,valid,prior_dynamic_rerank,0.00014660000306321308,0.0344212999989395,0.0,6.3437522000022,6.48868229999789,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,GPT-3,GPT-3::Q5,valid,prior_dynamic_rerank,0.0,0.027280400005111005,3.5781255999972927,6.349380600004224,10.089726199999859,True
+historical_test,google/gemini-3.8-flash,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,prior_dynamic_rerank,0.00012350000179139897,0.02895429999625776,0.0,8.06448790000286,8.620612400001846,True
+historical_test,google/gemini-3.8-flash,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,prior_dynamic_rerank,0.0,0.05448160000378266,4.054844800004503,4.264438399994106,8.452226899993548,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,prior_dynamic_rerank,0.00012889999925391749,0.028132500003266614,0.0,5.696512200003781,5.764293100000941,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,prior_dynamic_rerank,0.0,0.018299600000318605,5.580799100003787,7.612564399998519,13.364825999997265,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,prior_dynamic_rerank,0.0,0.084563899996283,4.456825799999933,3.23170069999469,7.941718199996103,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,prior_dynamic_rerank,0.0006179000047268346,0.06971599999815226,0.0,4.266275399997539,4.398945500004629,True
+historical_test,google/gemini-3.8-flash,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,prior_dynamic_rerank,0.0,0.0318014000004041,3.780458600005659,9.285045699994953,13.144842000001518,True
+historical_test,google/gemini-3.8-flash,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,prior_dynamic_rerank,0.0001464000015403144,0.04456229999777861,0.0,10.426134199995431,10.511241100000916,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,prior_dynamic_rerank,0.00012419999984558672,0.02677869999752147,0.0,5.971183000001474,6.0606429999970715,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,prior_dynamic_rerank,0.0,0.05278859999816632,3.079390799997782,5.32437519999803,8.503041100004339,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,prior_dynamic_rerank,0.0,0.054453600001579616,1.9902873000028194,6.19071619999886,8.334311899998283,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,prior_dynamic_rerank,0.0001565000056871213,0.06846840000071097,0.0,6.665601399996376,6.780309200003103,True
+historical_test,google/gemini-3.8-flash,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,prior_dynamic_rerank,0.0,0.027787800005171448,2.261790899996413,6.899251499999082,9.23485499999515,True
+historical_test,google/gemini-3.8-flash,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,prior_dynamic_rerank,0.00011910000466741621,0.07631210000545252,0.0,6.874961399997119,7.040220599999884,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,prior_dynamic_rerank,0.00010250000195810571,0.014208799999323674,0.0,11.484588999999687,11.547037399999681,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,prior_dynamic_rerank,0.0,0.01221139999688603,2.126299999996263,6.190558200003579,8.390052299997478,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,prior_dynamic_rerank,0.0,0.044611799996346235,2.8625133000023197,5.364928999995755,8.321248799999012,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,prior_dynamic_rerank,0.00014290000399341807,0.051928299995779525,0.0,3.4023184000034234,3.4994542999993428,True
+historical_test,google/gemini-3.8-flash,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,prior_dynamic_rerank,0.0002195999986724928,0.017984500002057757,0.0,7.305256100000406,7.398066100002325,True
+historical_test,google/gemini-3.8-flash,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,prior_dynamic_rerank,0.0,0.019494899999699555,2.8092109999997774,5.399213600001531,8.516602600000624,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,prior_dynamic_rerank,0.00014490000467048958,0.06800579999980982,0.0,10.118778099997144,10.322989200001757,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,prior_dynamic_rerank,0.0,0.019318499995279126,4.0578848000004655,12.09857909999846,16.22135790000175,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,prior_dynamic_rerank,0.00012370000331429765,0.05042149999644607,0.0,9.876621600000362,10.029195999995864,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,prior_dynamic_rerank,0.0,0.02968039999541361,2.6787653999999748,5.442722899999353,8.197477699999581,True
+historical_test,google/gemini-3.8-flash,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,prior_dynamic_rerank,7.519999780924991e-05,0.05067599999892991,0.0,4.034182600000349,4.160790399997495,True
+historical_test,google/gemini-3.8-flash,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,prior_dynamic_rerank,0.0,0.03152280000358587,3.378033000000869,6.768838900003175,10.422692700005427,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,prior_dynamic_rerank,9.719999798107892e-05,0.06110910000279546,0.0,5.5176907999994,5.618924100002914,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,prior_dynamic_rerank,0.0,0.013473799997882452,2.78720720000274,8.846881200006464,11.726525199999742,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,prior_dynamic_rerank,0.00010009999823523685,0.05416469999909168,0.0,2.3515305000037188,2.505420300003607,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,prior_dynamic_rerank,0.0,0.02032139999937499,2.266255299997283,2.3814112000036403,4.71424929999921,True
+historical_test,google/gemini-3.8-flash,rerank,LoRA,LoRA::Q1,valid,prior_dynamic_rerank,0.0,0.012727599998470396,4.241353600002185,8.000317399993946,12.305428800005757,True
+historical_test,google/gemini-3.8-flash,dynamic,LoRA,LoRA::Q1,valid,prior_dynamic_rerank,8.659999730298296e-05,0.03333310000016354,0.0,4.8111805000007735,4.879886200003966,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,LoRA,LoRA::Q1,valid,prior_dynamic_rerank,7.399999594781548e-05,0.014651299999968614,0.0,5.477550000003248,5.54778449999867,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,LoRA,LoRA::Q1,valid,prior_dynamic_rerank,0.0,0.03449830000317888,3.812522499996703,5.201038899998821,9.124853400004213,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,LoRA,LoRA::Q1,valid,prior_dynamic_rerank,0.0,0.08829910000349628,5.120306099997833,3.7683419000022695,9.040794100001222,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,LoRA,LoRA::Q1,valid,prior_dynamic_rerank,0.00013810000382363796,0.0993839000002481,0.0,2.492769099997531,2.6893091999954777,True
+historical_test,google/gemini-3.8-flash,rerank,LoRA,LoRA::Q2,valid,prior_dynamic_rerank,0.0,0.04219279999961145,3.326797499998065,9.665074800002913,13.0949860000037,True
+historical_test,google/gemini-3.8-flash,dynamic,LoRA,LoRA::Q2,valid,prior_dynamic_rerank,0.0009944000048562884,0.1339572000069893,0.0,15.443877800003975,15.638297000004968,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,LoRA,LoRA::Q2,valid,prior_dynamic_rerank,0.0,0.056064399999741,2.9189774000042235,5.755564899998717,8.780201399997168,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,LoRA,LoRA::Q2,valid,prior_dynamic_rerank,0.00010359999578213319,0.06019499999820255,0.0,2.5387644000002183,2.6741041999994195,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,LoRA,LoRA::Q2,valid,prior_dynamic_rerank,0.0,0.035076300002401695,3.539624700002605,4.550393800003803,8.196514199997182,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,LoRA,LoRA::Q2,valid,prior_dynamic_rerank,0.0003885000041918829,0.13467390000005253,0.0,4.645817099997657,4.8296119000006,True
+historical_test,google/gemini-3.8-flash,dynamic,LoRA,LoRA::Q3,valid,prior_dynamic_rerank,0.0004371999966679141,0.016508700005942956,0.0,9.55001529999572,9.653200799999468,True
+historical_test,google/gemini-3.8-flash,rerank,LoRA,LoRA::Q3,valid,prior_dynamic_rerank,0.0,0.02913960000296356,4.985540100002254,5.878535100004228,10.939041600002383,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,LoRA,LoRA::Q3,valid,prior_dynamic_rerank,9.069999941857532e-05,0.05719410000165226,0.0,5.499221900005068,5.602701200004958,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,LoRA,LoRA::Q3,valid,prior_dynamic_rerank,0.0,0.04399320000084117,3.683892699998978,3.8055196999994223,7.611528200002795,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,LoRA,LoRA::Q3,valid,prior_dynamic_rerank,0.00019449999672360718,0.06983839999884367,0.0,6.157406400001491,6.272984800001723,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,LoRA,LoRA::Q3,valid,prior_dynamic_rerank,0.0,0.015264399997249711,5.279193599999417,3.995397700004105,9.685132099999464,True
+historical_test,google/gemini-3.8-flash,rerank,LoRA,LoRA::Q4,valid,prior_dynamic_rerank,0.0,0.04251729999668896,3.360722600002191,8.000060699996538,11.491367599999649,True
+historical_test,google/gemini-3.8-flash,dynamic,LoRA,LoRA::Q4,valid,prior_dynamic_rerank,0.0005489000031957403,0.1208422999989125,0.0,9.071832400004496,9.237220900002285,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,LoRA,LoRA::Q4,valid,prior_dynamic_rerank,0.0,0.01734020000003511,3.419451800000388,3.5864226999983657,7.077278600001591,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,LoRA,LoRA::Q4,valid,prior_dynamic_rerank,9.660000068834051e-05,0.012759299999743234,0.0,3.2205061000058777,3.2856646000000183,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,LoRA,LoRA::Q4,valid,prior_dynamic_rerank,0.0,0.0267664999992121,3.151336299997638,2.340797199998633,5.560952899999393,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,LoRA,LoRA::Q4,valid,prior_dynamic_rerank,9.839999984251335e-05,0.01693610000074841,0.0,2.5394318999969983,2.630659700000251,True
+historical_test,google/gemini-3.8-flash,rerank,LoRA,LoRA::Q5,valid,prior_dynamic_rerank,0.0,0.03880639999988489,3.6904498000003514,11.9340777000034,15.713088399999833,True
+historical_test,google/gemini-3.8-flash,dynamic,LoRA,LoRA::Q5,valid,prior_dynamic_rerank,0.00016190000314963982,0.022524599997268524,0.0,12.569488099994487,12.634608699998353,True
+historical_test,meta-llama/llama-3.3-70b-instruct,rerank,LoRA,LoRA::Q5,valid,prior_dynamic_rerank,0.0,0.01872410000214586,4.72905009999522,10.098313100002997,14.888719499998842,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dynamic,LoRA,LoRA::Q5,valid,prior_dynamic_rerank,0.00010879999899771065,0.02156010000180686,0.0,20.552850600004604,20.631471100001363,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dynamic,LoRA,LoRA::Q5,valid,prior_dynamic_rerank,0.00013179999950807542,0.014634099999966566,0.0,11.612859300003038,11.681117500003893,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,rerank,LoRA,LoRA::Q5,valid,prior_dynamic_rerank,0.0,0.020444199995836243,3.991759500000626,7.318379199998162,11.38699639999686,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DETR,EXT-DETR::Q1,valid,prior_dynamic_rerank,0.0019677000018418767,0.013808300005621277,0.0,5.818864000000758,5.875069599998824,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DETR,EXT-DETR::Q1,valid,prior_dynamic_rerank,0.0,0.04070710000087274,1.8004482999967877,5.40348780000204,7.279332500002056,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DETR,EXT-DETR::Q1,valid,prior_dynamic_rerank,0.00016390000382671133,0.07247289999941131,0.0,6.801358899996558,6.927414799996768,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DETR,EXT-DETR::Q1,valid,prior_dynamic_rerank,0.0,0.02186450000590412,2.3130664999989676,5.1740305999992415,7.565214299997024,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DETR,EXT-DETR::Q1,valid,prior_dynamic_rerank,0.0010344000038458034,0.07489749999513151,0.0,2.782416000001831,2.9080409000016516,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DETR,EXT-DETR::Q1,valid,prior_dynamic_rerank,0.0,0.035204699997848365,2.456953100001556,3.1491049000032945,5.697948599998199,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DETR,EXT-DETR::Q2,valid,prior_dynamic_rerank,9.520000457996503e-05,0.012046399999235291,0.0,16.162279600001057,16.22195759999886,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DETR,EXT-DETR::Q2,valid,prior_dynamic_rerank,0.0,0.022011900000507012,1.8209552999978769,5.747924700001022,7.635664200002793,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DETR,EXT-DETR::Q2,valid,prior_dynamic_rerank,0.0,0.05103590000362601,1.8071134999991045,7.879268400000001,9.782978200004436,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DETR,EXT-DETR::Q2,valid,prior_dynamic_rerank,0.00015350000467151403,0.057449300002190284,0.0,3.8563881000009133,3.9754155999980867,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DETR,EXT-DETR::Q2,valid,prior_dynamic_rerank,0.0,0.01745140000275569,1.9802438999977312,4.335187299999234,6.389334300001792,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DETR,EXT-DETR::Q2,valid,prior_dynamic_rerank,0.00013500000204658136,0.045361100004811306,0.0,3.624419500003569,3.7264223999954993,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DETR,EXT-DETR::Q3,valid,prior_dynamic_rerank,0.0003025999976671301,0.04532979999930831,0.0,11.187488399998983,11.2827369000006,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DETR,EXT-DETR::Q3,valid,prior_dynamic_rerank,0.0,0.01615509999828646,2.2709994000033475,11.06382759999542,13.397132700003567,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DETR,EXT-DETR::Q3,valid,prior_dynamic_rerank,0.0,0.053451200001291,1.8600808999981382,6.103759199999331,8.052329199999804,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DETR,EXT-DETR::Q3,valid,prior_dynamic_rerank,0.00011059999815188348,0.059201199997914955,0.0,9.720576499996241,9.81679019999865,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DETR,EXT-DETR::Q3,valid,prior_dynamic_rerank,0.0,0.01749960000597639,2.245299399997748,3.936718299999484,6.260203500001808,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DETR,EXT-DETR::Q3,valid,prior_dynamic_rerank,0.0003825999956461601,0.08776750000106404,0.0,4.818301799998153,4.959989000002679,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DETR,EXT-DETR::Q4,valid,prior_dynamic_rerank,0.0005668000012519769,0.023008099997241516,4.001328800004558,10.218035499994585,14.28200569999899,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DETR,EXT-DETR::Q4,valid,prior_dynamic_rerank,0.0,0.02208980000432348,3.679880299998331,7.541596199997002,11.294910800002981,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DETR,EXT-DETR::Q4,valid,prior_dynamic_rerank,0.00022029999672668055,0.02899299999990035,3.7131213000029675,6.742225900001358,10.542581399997289,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DETR,EXT-DETR::Q4,valid,prior_dynamic_rerank,0.0,0.04458139999769628,3.7929022000025725,6.297138800000539,10.179571200002101,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DETR,EXT-DETR::Q4,valid,prior_dynamic_rerank,0.00017260000458918512,0.018723000001045875,3.8304019999995944,29.833225900001707,33.74690440000268,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DETR,EXT-DETR::Q4,invalid,prior_dynamic_rerank,0.0,0.02048740000464022,3.479858599996078,31.869894399998884,35.54663220000657,False
+external_test,google/gemini-3.8-flash,rerank,EXT-DETR,EXT-DETR::Q5,valid,prior_dynamic_rerank,0.0,0.04860059999919031,4.375707200000761,7.366853100000299,11.85113629999978,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DETR,EXT-DETR::Q5,valid,prior_dynamic_rerank,0.00027069999487139285,0.023121600002923515,0.0,5.640060800003994,5.713371899997583,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DETR,EXT-DETR::Q5,valid,prior_dynamic_rerank,0.0,0.018771100003505126,4.117219200001273,6.109513900002639,10.300245300000824,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DETR,EXT-DETR::Q5,valid,prior_dynamic_rerank,0.00016480000340379775,0.024878899996110704,0.0,5.946430500000133,6.015073100003065,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DETR,EXT-DETR::Q5,valid,prior_dynamic_rerank,0.0,0.016967299998214003,3.759964700002456,5.185596899995289,9.016325999997207,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DETR,EXT-DETR::Q5,valid,prior_dynamic_rerank,0.00010460000339662656,0.016683000001648907,0.0,5.975177700005588,6.043595299997833,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DPO,EXT-DPO::Q1,valid,prior_dynamic_rerank,0.0,0.019976499999756925,3.7201069000002462,8.764745600004971,12.544398699996236,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DPO,EXT-DPO::Q1,valid,prior_dynamic_rerank,0.00020120000408496708,0.04503819999808911,0.0,5.396698699994886,5.488838499994017,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DPO,EXT-DPO::Q1,valid,prior_dynamic_rerank,0.0,0.015267599999788217,2.1901748000018415,3.57292310000048,5.815089899995655,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DPO,EXT-DPO::Q1,valid,prior_dynamic_rerank,8.060000254772604e-05,0.04864870000164956,0.0,2.4840392999976757,2.5716606999994838,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DPO,EXT-DPO::Q1,valid,prior_dynamic_rerank,0.0,0.01501490000373451,2.113741699999082,3.5895348000049125,5.753053700005694,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DPO,EXT-DPO::Q1,valid,prior_dynamic_rerank,0.00011139999696752056,0.04146700000273995,0.0,3.207186699997692,3.288476100002299,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DPO,EXT-DPO::Q2,valid,prior_dynamic_rerank,0.0004654000003938563,0.019916199998988304,0.0,6.475029100001848,6.540433200003463,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DPO,EXT-DPO::Q2,valid,prior_dynamic_rerank,0.0,0.012377999999444,2.0544739000033587,8.642585500005225,10.755061700001534,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DPO,EXT-DPO::Q2,valid,prior_dynamic_rerank,0.00012560000322991982,0.037556899995252024,0.0,5.079937200003769,5.165226700002677,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DPO,EXT-DPO::Q2,valid,prior_dynamic_rerank,0.0,0.048078799998620525,2.0695181999981287,5.525917300001311,7.681867700004659,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DPO,EXT-DPO::Q2,valid,prior_dynamic_rerank,0.00016360000154236332,0.039891100001113955,0.0,3.0564816999976756,3.141201899998123,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DPO,EXT-DPO::Q2,valid,prior_dynamic_rerank,0.0,0.014711100004205946,1.9928939000019454,3.6155039000004763,5.667151800000283,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DPO,EXT-DPO::Q3,valid,prior_dynamic_rerank,9.770000178832561e-05,0.045608799999172334,0.0,7.619050599998445,7.702173499994387,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DPO,EXT-DPO::Q3,valid,prior_dynamic_rerank,0.0,0.020164600005955435,1.879220599999826,17.83146979999583,19.774485300004017,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DPO,EXT-DPO::Q3,valid,prior_dynamic_rerank,0.0,0.06438109999726294,1.4624555000045802,3.4292163999998593,5.00033059999987,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DPO,EXT-DPO::Q3,valid,prior_dynamic_rerank,0.00010430000111227855,0.034331199996813666,0.0,3.4266475999975228,3.495370200005709,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DPO,EXT-DPO::Q3,valid,prior_dynamic_rerank,0.0001460999992559664,0.011431899998569861,0.0,2.920694899999944,2.960775300001842,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DPO,EXT-DPO::Q3,valid,prior_dynamic_rerank,0.0,0.012151700000686105,1.5403045999992173,4.757428299999447,6.342842000005476,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DPO,EXT-DPO::Q4,valid,prior_dynamic_rerank,0.0007254999945871532,0.03800020000198856,0.0,4.863884999998845,4.947435200003383,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DPO,EXT-DPO::Q4,valid,prior_dynamic_rerank,0.0,0.0502764000048046,2.4412328000034904,4.3914718000014545,6.913680199999362,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DPO,EXT-DPO::Q4,valid,prior_dynamic_rerank,0.0,0.05366140000114683,2.028605499996047,4.829670799997984,6.947764700002153,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DPO,EXT-DPO::Q4,valid,prior_dynamic_rerank,0.00020360000053187832,0.06530289999500383,0.0,4.090352799998072,4.215725800000655,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DPO,EXT-DPO::Q4,valid,prior_dynamic_rerank,0.00010309999925084412,0.015094000002136454,0.0,2.4318275000041467,2.47631239999464,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DPO,EXT-DPO::Q4,valid,prior_dynamic_rerank,0.0,0.026721900001575705,2.277656400001433,2.41236249999929,4.773273600003449,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-DPO,EXT-DPO::Q5,valid,prior_dynamic_rerank,0.00011419999646022916,0.033188900000823196,0.0,6.998256699997,7.0729310999959125,True
+external_test,google/gemini-3.8-flash,rerank,EXT-DPO,EXT-DPO::Q5,valid,prior_dynamic_rerank,0.0,0.011820500003523193,2.2525953000003938,5.278629300002649,7.599216999995406,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-DPO,EXT-DPO::Q5,valid,prior_dynamic_rerank,0.0,0.08284710000589257,2.1144902000014554,2.518377699998382,4.753301300006569,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-DPO,EXT-DPO::Q5,valid,prior_dynamic_rerank,9.580000187270343e-05,0.03571180000290042,0.0,7.111100100002659,7.193296700002975,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-DPO,EXT-DPO::Q5,valid,prior_dynamic_rerank,0.0,0.037517899996601045,1.869562699997914,2.149452099998598,4.102559299994027,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-DPO,EXT-DPO::Q5,valid,prior_dynamic_rerank,0.0001281000004382804,0.03586940000241157,0.0,1.7371206000025268,1.8108876999976928,True
+external_test,google/gemini-3.8-flash,rerank,EXT-GAT,EXT-GAT::Q1,valid,prior_dynamic_rerank,0.0,0.014208599997800775,1.5656840000010561,7.7948879999967176,9.421164499995939,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-GAT,EXT-GAT::Q1,valid,prior_dynamic_rerank,0.00010599999950500205,0.04650940000283299,0.0,8.730865800003812,8.822635500000615,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-GAT,EXT-GAT::Q1,valid,prior_dynamic_rerank,0.0,0.013408700004220009,1.5659116999959224,4.666663399999379,6.292454900001758,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-GAT,EXT-GAT::Q1,valid,prior_dynamic_rerank,0.0001236000025528483,0.038383799997973256,0.0,3.2558801999985008,3.326445300001069,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-GAT,EXT-GAT::Q1,valid,prior_dynamic_rerank,0.0,0.012377199993352406,1.458268299997144,2.7136345000035362,4.22915009999997,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-GAT,EXT-GAT::Q1,valid,prior_dynamic_rerank,0.00022899999748915434,0.10894460000417894,0.0,2.3310395999942557,2.4978731000010157,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-GAT,EXT-GAT::Q2,valid,prior_dynamic_rerank,0.00031230000604409724,0.03928689999884227,0.0,3.914013800000248,4.044836499997473,True
+external_test,google/gemini-3.8-flash,rerank,EXT-GAT,EXT-GAT::Q2,valid,prior_dynamic_rerank,0.0,0.027995099997497164,1.9577063999968232,3.8611262000049464,5.884885400002531,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-GAT,EXT-GAT::Q2,valid,prior_dynamic_rerank,0.0,0.04511310000088997,1.7638051000030828,4.531684000001405,6.378211600000213,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-GAT,EXT-GAT::Q2,valid,prior_dynamic_rerank,8.510000043315813e-05,0.03715839999495074,0.0,5.045096599998942,5.135427299996081,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-GAT,EXT-GAT::Q2,valid,prior_dynamic_rerank,0.0,0.020550099994579796,2.1330564000018057,2.6762607999989996,4.88230140000087,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-GAT,EXT-GAT::Q2,valid,prior_dynamic_rerank,0.00031820000003790483,0.09804209999856539,0.0,2.258665599998494,2.4123907999965013,True
+external_test,google/gemini-3.8-flash,rerank,EXT-GAT,EXT-GAT::Q3,valid,prior_dynamic_rerank,0.0,0.011280099999567028,1.9898353999960818,4.025220399998943,6.063344499998493,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-GAT,EXT-GAT::Q3,valid,prior_dynamic_rerank,0.00017929999739862978,0.0540125999978045,0.0,3.728259800001979,3.839191600003687,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-GAT,EXT-GAT::Q3,valid,prior_dynamic_rerank,0.0004160000025876798,0.03365019999910146,0.0,1.8903505999987829,1.9704902000012225,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-GAT,EXT-GAT::Q3,valid,prior_dynamic_rerank,0.0,0.012520799995400012,2.218343799999275,3.3342470999996294,5.6032790999961435,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-GAT,EXT-GAT::Q3,valid,prior_dynamic_rerank,0.00016269999468931928,0.048381499997049104,0.0,1.8959751000002143,1.996187500000815,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-GAT,EXT-GAT::Q3,valid,prior_dynamic_rerank,0.0,0.018111500001396053,2.559854600003746,2.44714070000191,5.069187499997497,True
+external_test,google/gemini-3.8-flash,rerank,EXT-GAT,EXT-GAT::Q4,valid,prior_dynamic_rerank,0.0,0.07950100000016391,3.380940600000031,7.617758699998376,11.117979099995864,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-GAT,EXT-GAT::Q4,valid,prior_dynamic_rerank,0.00014999999984866008,0.06107809999957681,3.369062199999462,4.889578199996322,8.35386920000019,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-GAT,EXT-GAT::Q4,valid,prior_dynamic_rerank,0.00015349999739555642,0.05605430000287015,3.4793270000009215,3.9071432999990066,7.483883300003072,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-GAT,EXT-GAT::Q4,valid,prior_dynamic_rerank,0.0,0.0548108000002685,3.7582277999972575,5.884145700001682,9.729744299998856,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-GAT,EXT-GAT::Q4,valid,prior_dynamic_rerank,0.00012930000229971483,0.05541789999551838,3.402216299997235,3.6280314000032376,7.134364100005769,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-GAT,EXT-GAT::Q4,valid,prior_dynamic_rerank,0.0,0.07521159999305382,3.2939062000004924,2.4944863000055193,5.901331900000514,True
+external_test,google/gemini-3.8-flash,rerank,EXT-GAT,EXT-GAT::Q5,valid,prior_dynamic_rerank,0.0,0.04821879999508383,2.3652086000001873,3.2968461999989813,5.745295700005954,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-GAT,EXT-GAT::Q5,valid,prior_dynamic_rerank,0.00017590000061318278,0.043304899998474866,0.0,6.213217799995618,6.297402500000317,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-GAT,EXT-GAT::Q5,valid,prior_dynamic_rerank,0.0002086000022245571,0.023402999999234453,0.0,3.260852600004,3.338634400002775,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-GAT,EXT-GAT::Q5,valid,prior_dynamic_rerank,0.0,0.010798100003739819,2.488738000000012,2.774529199996323,5.317221400000562,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-GAT,EXT-GAT::Q5,valid,prior_dynamic_rerank,0.0004340999948908575,0.0681484000015189,0.0,1.9489016000006814,2.061503699995228,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-GAT,EXT-GAT::Q5,valid,prior_dynamic_rerank,0.0,0.009628500003600493,2.3899719000037294,1.9851066999981413,4.420916100003524,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-MAMBA,EXT-MAMBA::Q1,valid,prior_dynamic_rerank,0.00013549999857787043,0.011434100000769831,0.0,18.88143979999586,18.934317300001567,True
+external_test,google/gemini-3.8-flash,rerank,EXT-MAMBA,EXT-MAMBA::Q1,valid,prior_dynamic_rerank,0.0,0.017632499999308493,1.706857899996976,9.748752300001797,11.5171141000028,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-MAMBA,EXT-MAMBA::Q1,valid,prior_dynamic_rerank,0.0,0.049552399999811314,1.6709389000025112,6.488013399997726,8.249813299997186,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-MAMBA,EXT-MAMBA::Q1,valid,prior_dynamic_rerank,0.0003628999984357506,0.08060319999640342,0.0,7.689991200000804,7.808122400005232,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-MAMBA,EXT-MAMBA::Q1,valid,prior_dynamic_rerank,0.0,0.010900499997660518,1.890366699997685,5.559192699998675,7.501137399995059,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-MAMBA,EXT-MAMBA::Q1,valid,prior_dynamic_rerank,0.0001453000004403293,0.03884130000369623,0.0,6.120088900002884,6.196783900006267,True
+external_test,google/gemini-3.8-flash,rerank,EXT-MAMBA,EXT-MAMBA::Q2,valid,prior_dynamic_rerank,0.0,0.015411299995321315,1.9508392999996431,12.883439000004728,14.893996999999217,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-MAMBA,EXT-MAMBA::Q2,valid,prior_dynamic_rerank,0.000192299994523637,0.04851139999664156,0.0,33.408635899999354,33.49374060000264,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-MAMBA,EXT-MAMBA::Q2,valid,prior_dynamic_rerank,0.00011579999409150332,0.012824000004911795,0.0,5.979542500004754,6.148582299996633,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-MAMBA,EXT-MAMBA::Q2,valid,prior_dynamic_rerank,0.0,0.01487539999652654,2.5827994999999646,3.0418356000009226,5.704562099999748,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-MAMBA,EXT-MAMBA::Q2,valid,prior_dynamic_rerank,0.0004050999996252358,0.08773180000571301,0.0,18.13678290000098,18.276586200001475,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-MAMBA,EXT-MAMBA::Q2,valid,prior_dynamic_rerank,0.0,0.02408070000092266,2.5278598999939277,3.9263498000000254,6.521270899997035,True
+external_test,google/gemini-3.8-flash,rerank,EXT-MAMBA,EXT-MAMBA::Q3,valid,prior_dynamic_rerank,0.0,0.03350829999544658,2.0167037999999593,23.183075800006918,25.286813400001847,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-MAMBA,EXT-MAMBA::Q3,valid,prior_dynamic_rerank,0.00011490000179037452,0.0637979000021005,0.0,5.894709699998202,5.996898799996416,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-MAMBA,EXT-MAMBA::Q3,valid,prior_dynamic_rerank,9.899999713525176e-05,0.015450399994733743,0.0,1.7083115999994334,1.7639804999998887,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-MAMBA,EXT-MAMBA::Q3,valid,prior_dynamic_rerank,0.0,0.056837199997971766,2.354680600001302,7.520058199996129,9.974727699998766,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-MAMBA,EXT-MAMBA::Q3,valid,prior_dynamic_rerank,0.0,0.040805600001476705,2.544439899997087,3.308341500000097,5.945497699998668,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-MAMBA,EXT-MAMBA::Q3,valid,prior_dynamic_rerank,0.0003608999977586791,0.023579100001370534,0.0,3.5230186999979196,3.5920631999979378,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-MAMBA,EXT-MAMBA::Q4,valid,prior_dynamic_rerank,0.00026729999808594584,0.07199930000206223,1.743541700001515,5.198168700000679,7.047837099999015,True
+external_test,google/gemini-3.8-flash,rerank,EXT-MAMBA,EXT-MAMBA::Q4,valid,prior_dynamic_rerank,0.0,0.03526910000073258,1.5484451000011177,4.418776599995908,6.0433499999999185,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-MAMBA,EXT-MAMBA::Q4,valid,prior_dynamic_rerank,0.0,0.03619450000405777,1.5935193000041181,9.094593800000439,10.758722599995963,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-MAMBA,EXT-MAMBA::Q4,valid,prior_dynamic_rerank,0.00016260000120382756,0.08056090000172844,1.353803500001959,5.151016499999969,6.623230000004696,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-MAMBA,EXT-MAMBA::Q4,valid,prior_dynamic_rerank,0.00017339999612886459,0.07147700000496116,1.4104086000006646,2.9931389999983367,4.5251095999992685,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-MAMBA,EXT-MAMBA::Q4,valid,prior_dynamic_rerank,0.0,0.07279530000232626,1.2530908999979147,1.8749138999992283,3.2392024000000674,True
+external_test,google/gemini-3.8-flash,rerank,EXT-MAMBA,EXT-MAMBA::Q5,valid,prior_dynamic_rerank,0.0,0.031769399996846914,1.835749099998793,4.287268400003086,6.198150900003384,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-MAMBA,EXT-MAMBA::Q5,valid,prior_dynamic_rerank,0.0002928000030806288,0.08615629999985686,0.0,4.331532600001083,4.464642600003572,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-MAMBA,EXT-MAMBA::Q5,valid,prior_dynamic_rerank,0.0,0.011360700002114754,1.9976986000037869,3.204598399999668,5.259336299997813,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-MAMBA,EXT-MAMBA::Q5,valid,prior_dynamic_rerank,0.00041700000292621553,0.08882179999636719,0.0,5.133162600002834,5.271533300001465,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-MAMBA,EXT-MAMBA::Q5,valid,prior_dynamic_rerank,0.00015500000154133886,0.018151500000385568,0.0,4.4185101999973995,4.500831399993331,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-MAMBA,EXT-MAMBA::Q5,valid,prior_dynamic_rerank,0.0,0.009964099997887388,1.8938035999963176,2.1386952999964706,4.088308200000029,True
+external_test,google/gemini-3.8-flash,rerank,EXT-REALM,EXT-REALM::Q1,valid,prior_dynamic_rerank,0.0,0.012195700001029763,1.2040968000001158,7.272129699995276,8.537623500000336,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-REALM,EXT-REALM::Q1,valid,prior_dynamic_rerank,0.00010710000060498714,0.044519499999296386,1.2679599999974016,7.07171670000389,8.419151499998407,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-REALM,EXT-REALM::Q1,valid,prior_dynamic_rerank,7.800000457791612e-05,0.031212699999741744,1.342525599997316,10.737227500001609,12.161822199996095,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-REALM,EXT-REALM::Q1,valid,prior_dynamic_rerank,0.0,0.09564669999963371,1.2069061000001966,3.9560553999981494,5.311785699996108,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-REALM,EXT-REALM::Q1,valid,prior_dynamic_rerank,0.00026500000240048394,0.08316110000305343,1.2338520999983302,3.721252600000298,5.083148199999414,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-REALM,EXT-REALM::Q1,valid,prior_dynamic_rerank,0.0,0.08687099999951897,1.223404299998947,3.694581999996444,5.0599679999941145,True
+external_test,google/gemini-3.8-flash,rerank,EXT-REALM,EXT-REALM::Q2,valid,prior_dynamic_rerank,0.0,0.08825519999663811,1.7598164999944856,18.63362999999663,20.541448500000115,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-REALM,EXT-REALM::Q2,valid,prior_dynamic_rerank,0.0003096000000368804,0.07621750000544125,0.0,11.544792300002882,11.691507600000477,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-REALM,EXT-REALM::Q2,valid,prior_dynamic_rerank,0.0,0.010704899999836925,1.4383249000020442,10.100264300002891,11.594135799998185,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-REALM,EXT-REALM::Q2,valid,prior_dynamic_rerank,0.00025070000265259296,0.08699329999944894,0.0,8.958578099998704,9.094806100001733,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-REALM,EXT-REALM::Q2,valid,prior_dynamic_rerank,0.0,0.030065300001297146,1.4069201000020257,4.843742199998815,6.319418599996425,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-REALM,EXT-REALM::Q2,valid,prior_dynamic_rerank,7.829999958630651e-05,0.03218850000121165,0.0,4.829760699998587,4.894840900000418,True
+external_test,google/gemini-3.8-flash,rerank,EXT-REALM,EXT-REALM::Q3,valid,prior_dynamic_rerank,0.0,0.009245900000678375,1.7785713000048418,7.938400399994862,9.758406599998125,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-REALM,EXT-REALM::Q3,valid,prior_dynamic_rerank,8.179999713320285e-05,0.03392010000243317,1.565795499998785,8.870220799995877,10.51785490000475,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-REALM,EXT-REALM::Q3,valid,prior_dynamic_rerank,0.0002103000006172806,0.07251240000186954,1.6301995999965584,12.9009487000003,14.640329100002418,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-REALM,EXT-REALM::Q3,valid,prior_dynamic_rerank,0.0,0.03840230000059819,1.6299392000000807,12.432610000003478,14.137083900001016,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-REALM,EXT-REALM::Q3,valid,prior_dynamic_rerank,0.0,0.03572320000239415,1.5966960000005201,3.938457699994615,5.604027999994287,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-REALM,EXT-REALM::Q3,valid,prior_dynamic_rerank,6.900000153109431e-05,0.03604020000057062,1.607266899998649,2.5590723999994225,4.238153300000704,True
+external_test,google/gemini-3.8-flash,rerank,EXT-REALM,EXT-REALM::Q4,valid,prior_dynamic_rerank,0.0,0.03991629999654833,2.6742098000031547,5.759112100000493,8.50987680000253,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-REALM,EXT-REALM::Q4,valid,prior_dynamic_rerank,0.00013179999950807542,0.014419899998756591,0.0,8.167194000001473,8.218152499997814,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-REALM,EXT-REALM::Q4,valid,prior_dynamic_rerank,0.0,0.015617400000337511,2.661624500004109,2.7628522999948473,5.479249399999389,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-REALM,EXT-REALM::Q4,valid,prior_dynamic_rerank,9.299999510403723e-05,0.012011999999231193,0.0,12.89780410000094,12.946041700000933,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-REALM,EXT-REALM::Q4,valid,prior_dynamic_rerank,0.0001218999968841672,0.014038499997695908,0.0,8.832743600003596,8.883864900002663,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-REALM,EXT-REALM::Q4,valid,prior_dynamic_rerank,0.0,0.015730099999927916,2.7996585000000778,2.265217300002405,5.121061699996062,True
+external_test,google/gemini-3.8-flash,rerank,EXT-REALM,EXT-REALM::Q5,valid,prior_dynamic_rerank,0.0,0.04341540000314126,2.1729140000024927,10.77891510000336,13.039548899992951,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-REALM,EXT-REALM::Q5,valid,prior_dynamic_rerank,0.00010829999519046396,0.03970639999897685,0.0,11.600422299998172,11.68402299999434,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-REALM,EXT-REALM::Q5,valid,prior_dynamic_rerank,0.00010549999569775537,0.013590400005341507,0.0,3.2350126000019372,3.2888246000002255,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-REALM,EXT-REALM::Q5,valid,prior_dynamic_rerank,0.0,0.012669000003370456,2.1123316999946837,5.448735999998462,7.615746900002705,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-REALM,EXT-REALM::Q5,valid,prior_dynamic_rerank,7.870000263210386e-05,0.010626900002534967,0.0,4.3810840000005555,4.428871099997195,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-REALM,EXT-REALM::Q5,valid,prior_dynamic_rerank,0.0,0.010849900005268864,2.0344925000026706,4.290802299998177,6.423723500003689,True
+external_test,google/gemini-3.8-flash,rerank,EXT-W2V2,EXT-W2V2::Q1,valid,prior_dynamic_rerank,0.0,0.013356200004636776,2.7950497000056203,7.000254899998254,9.858400899996923,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-W2V2,EXT-W2V2::Q1,valid,prior_dynamic_rerank,8.579999848734587e-05,0.010688200003642123,0.0,6.8818811000019195,6.934539099995163,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-W2V2,EXT-W2V2::Q1,valid,prior_dynamic_rerank,7.48999955249019e-05,0.009589100001903716,0.0,6.108961599995382,6.211707099995692,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-W2V2,EXT-W2V2::Q1,valid,prior_dynamic_rerank,0.0,0.03697889999602921,2.492839600003208,9.98397479999403,12.554362299997592,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-W2V2,EXT-W2V2::Q1,valid,prior_dynamic_rerank,0.0,0.012013900006422773,2.8505694000050426,2.9347965999986627,5.879171699998551,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-W2V2,EXT-W2V2::Q1,valid,prior_dynamic_rerank,0.00010209999891230837,0.011016600001312327,0.0,3.1476404999993974,3.1952052999986336,True
+external_test,google/gemini-3.8-flash,rerank,EXT-W2V2,EXT-W2V2::Q2,valid,prior_dynamic_rerank,0.0,0.013037500000791624,2.1518179000049713,6.560885300001246,8.787636200002453,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-W2V2,EXT-W2V2::Q2,valid,prior_dynamic_rerank,0.00010000000474974513,0.05371239999658428,0.0,11.661222599999746,11.807907599999453,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-W2V2,EXT-W2V2::Q2,valid,prior_dynamic_rerank,0.0001007999962894246,0.013376299997617025,0.0,25.819267100006982,25.90700910000305,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-W2V2,EXT-W2V2::Q2,valid,prior_dynamic_rerank,0.0,0.03406119999999646,2.308618299997761,12.759626000006392,15.186219600000186,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-W2V2,EXT-W2V2::Q2,valid,prior_dynamic_rerank,0.00031180000223685056,0.10509140000067418,0.0,4.880060100003902,5.051758300003712,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-W2V2,EXT-W2V2::Q2,valid,prior_dynamic_rerank,0.0,0.04631569999764906,2.045423600000504,4.629930499999318,6.768187599998782,True
+external_test,google/gemini-3.8-flash,rerank,EXT-W2V2,EXT-W2V2::Q3,valid,prior_dynamic_rerank,0.0,0.04687310000008438,2.351900099994964,5.68528339999466,8.138588599998911,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-W2V2,EXT-W2V2::Q3,valid,prior_dynamic_rerank,0.00027270000282442197,0.027675299999827985,0.0,5.004812799998035,5.076570199998969,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-W2V2,EXT-W2V2::Q3,valid,prior_dynamic_rerank,0.00034249999589519575,0.034551600001577754,0.0,3.549197499996808,3.6739159999997355,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-W2V2,EXT-W2V2::Q3,valid,prior_dynamic_rerank,0.0,0.02163200000359211,2.4058385000025737,4.169481299999461,6.650819100002991,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-W2V2,EXT-W2V2::Q3,valid,prior_dynamic_rerank,0.0,0.02916189999814378,2.373377399999299,1.9691762999937055,4.421981500003312,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-W2V2,EXT-W2V2::Q3,valid,prior_dynamic_rerank,0.000112599998828955,0.014442899999266956,0.0,1.8149696999971638,1.9140358000004198,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-W2V2,EXT-W2V2::Q4,valid,prior_dynamic_rerank,0.00038080000376794487,0.12147570000524865,0.0,3.8400361000021803,4.014603399999032,True
+external_test,google/gemini-3.8-flash,rerank,EXT-W2V2,EXT-W2V2::Q4,valid,prior_dynamic_rerank,0.0,0.04174589999456657,2.9141101999994135,4.084003299998585,7.081125699995027,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-W2V2,EXT-W2V2::Q4,valid,prior_dynamic_rerank,0.0,0.05923690000054194,2.860979299999599,3.655471899997792,6.637120400002459,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-W2V2,EXT-W2V2::Q4,valid,prior_dynamic_rerank,0.0003408999982639216,0.12381689999892842,0.0,4.85871820000466,5.036754099994141,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-W2V2,EXT-W2V2::Q4,valid,prior_dynamic_rerank,0.0,0.048947399998723995,3.0459209000036935,1.7657118999995873,4.918968499994662,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-W2V2,EXT-W2V2::Q4,valid,prior_dynamic_rerank,0.0001714000027277507,0.060737300002074335,0.0,2.0651847000044654,2.187938800001575,True
+external_test,google/gemini-3.8-flash,dynamic,EXT-W2V2,EXT-W2V2::Q5,valid,prior_dynamic_rerank,0.0002755999958026223,0.0332912000012584,0.0,4.7814977999951225,4.868886099997326,True
+external_test,google/gemini-3.8-flash,rerank,EXT-W2V2,EXT-W2V2::Q5,valid,prior_dynamic_rerank,0.0,0.010958300001220778,1.9286701000019093,3.2540007999996305,5.242692600004375,True
+external_test,meta-llama/llama-3.3-70b-instruct,dynamic,EXT-W2V2,EXT-W2V2::Q5,valid,prior_dynamic_rerank,0.00033940000139409676,0.07754270000441466,0.0,5.343537399996421,5.481666799998493,True
+external_test,meta-llama/llama-3.3-70b-instruct,rerank,EXT-W2V2,EXT-W2V2::Q5,valid,prior_dynamic_rerank,0.0,0.03093539999827044,2.0990842999963206,3.2234817999997176,5.410293799999636,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dynamic,EXT-W2V2,EXT-W2V2::Q5,valid,prior_dynamic_rerank,0.00029409999842755497,0.03276340000593336,0.0,1.9608742999989772,2.0822861999986344,True
+external_test,deepseek/deepseek-v4.1-flash-1017,rerank,EXT-W2V2,EXT-W2V2::Q5,valid,prior_dynamic_rerank,0.0,0.02789429999393178,1.9433821999991778,2.504069000002346,4.579703299998073,True
+historical_test,google/gemini-3.8-flash,dense,GPT-3,GPT-3::Q1,valid,new_dense_hybrid,0,0.0140778999994,0,13.0965165,13.1482998,True
+historical_test,google/gemini-3.8-flash,hybrid,GPT-3,GPT-3::Q1,valid,new_dense_hybrid,0,0.013730300001,0,10.4696254,10.5294444,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,GPT-3,GPT-3::Q1,valid,new_dense_hybrid,0,0.0364219999974,0,2.2103136,2.301098,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,GPT-3,GPT-3::Q1,valid,new_dense_hybrid,0,0.0145408000026,0,5.91504979999,5.9769447,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,GPT-3,GPT-3::Q1,valid,new_dense_hybrid,0,0.0355963999973,0,6.17213950001,6.2818055,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,GPT-3,GPT-3::Q1,valid,new_dense_hybrid,0,0.0323452999946,0,3.5676091,3.6528513,True
+historical_test,google/gemini-3.8-flash,hybrid,GPT-3,GPT-3::Q2,valid,new_dense_hybrid,0,0.0135152000003,0,4.4721678,4.5343945,True
+historical_test,google/gemini-3.8-flash,dense,GPT-3,GPT-3::Q2,valid,new_dense_hybrid,0,0.0341975999982,0,4.781724,4.877369,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,GPT-3,GPT-3::Q2,valid,new_dense_hybrid,0,0.0341068999987,0,2.90044339999,2.9946366,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,GPT-3,GPT-3::Q2,valid,new_dense_hybrid,0,0.0186175999988,0,2.7949873,2.861796,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,GPT-3,GPT-3::Q2,valid,new_dense_hybrid,0,0.0256946000009,0,1.8552434,1.9412906,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,GPT-3,GPT-3::Q2,valid,new_dense_hybrid,0,0.0334101000044,0,1.3634635,1.4497439,True
+historical_test,google/gemini-3.8-flash,hybrid,GPT-3,GPT-3::Q3,valid,new_dense_hybrid,0,0.0332300000009,0,8.6502975,8.7442279,True
+historical_test,google/gemini-3.8-flash,dense,GPT-3,GPT-3::Q3,valid,new_dense_hybrid,0,0.0314623000013,0,10.9024144,10.99488,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,GPT-3,GPT-3::Q3,valid,new_dense_hybrid,0,0.0385413999975,0,9.0457875,9.1425153,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,GPT-3,GPT-3::Q3,valid,new_dense_hybrid,0,0.0276230000018,0,15.2187368,15.3069076,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,GPT-3,GPT-3::Q3,valid,new_dense_hybrid,0,0.0504568999968,0,3.9299755,4.0595284,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,GPT-3,GPT-3::Q3,valid,new_dense_hybrid,0,0.0250086000015,0,4.8560573,4.9493002,True
+historical_test,google/gemini-3.8-flash,hybrid,GPT-3,GPT-3::Q4,valid,new_dense_hybrid,0,0.0347270999991,0,9.1147714,9.210916,True
+historical_test,google/gemini-3.8-flash,dense,GPT-3,GPT-3::Q4,valid,new_dense_hybrid,0,0.0259514999998,0,7.038786,7.1457824,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,GPT-3,GPT-3::Q4,valid,new_dense_hybrid,0,0.0368655999991,0,7.8297427,7.9194732,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,GPT-3,GPT-3::Q4,valid,new_dense_hybrid,0,0.0307608000003,0,15.542337,15.6356048,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,GPT-3,GPT-3::Q4,valid,new_dense_hybrid,0,0.0341078999991,0,3.0802836,3.1702481,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,GPT-3,GPT-3::Q4,valid,new_dense_hybrid,0,0.0355238999982,0,5.51026,5.60171990001,True
+historical_test,google/gemini-3.8-flash,hybrid,GPT-3,GPT-3::Q5,valid,new_dense_hybrid,0,0.0157524999959,0,11.7582282,11.8131903,True
+historical_test,google/gemini-3.8-flash,dense,GPT-3,GPT-3::Q5,valid,new_dense_hybrid,0,0.0182687999986,0,11.1595858,11.2275889,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,GPT-3,GPT-3::Q5,valid,new_dense_hybrid,0,0.0297543999986,0,8.8068505,8.8979259,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,GPT-3,GPT-3::Q5,valid,new_dense_hybrid,0,0.0349662000008,0,14.5149784,14.6107271,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,GPT-3,GPT-3::Q5,valid,new_dense_hybrid,0,0.0398506999991,0,11.1995243,11.2875211,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,GPT-3,GPT-3::Q5,valid,new_dense_hybrid,0,0.0143978999986,0,4.4452763,4.5057973,True
+historical_test,google/gemini-3.8-flash,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,new_dense_hybrid,0,0.0147503000044,0,5.14302069999,5.2173907,True
+historical_test,google/gemini-3.8-flash,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,new_dense_hybrid,0,0.0279814000023,0,4.6808588,4.775777,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,new_dense_hybrid,0,0.0339957000033,0,8.1831757,8.2896764,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,new_dense_hybrid,0,0.0319664999988,0,13.0085106,13.1074076,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,new_dense_hybrid,0,0.0317641000001,0,3.848102,3.9415841,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,new_dense_hybrid,0,0.0275755999974,0,3.9566689,4.0398277,True
+historical_test,google/gemini-3.8-flash,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,new_dense_hybrid,0,0.013535799997,0,6.7291269,6.8269563,True
+historical_test,google/gemini-3.8-flash,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,new_dense_hybrid,0,0.1173796,0,6.7524904,6.9396508,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,new_dense_hybrid,0,0.025973200005,0,5.1756814,5.2502356,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,new_dense_hybrid,0,0.0345449000015,0,8.91311669999,9.0103736,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,new_dense_hybrid,0,0.041841899998,0,3.7237831,3.8687176,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q2,valid,new_dense_hybrid,0,0.0263246000031,0,3.7524963,3.8467428,True
+historical_test,google/gemini-3.8-flash,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,new_dense_hybrid,0,0.029641299996,0,8.0326913,8.1287211,True
+historical_test,google/gemini-3.8-flash,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,new_dense_hybrid,0,0.0357650000005,0,5.6584397,5.76049540001,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,new_dense_hybrid,0,0.0289804999993,0,4.8662356,4.9812189,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,new_dense_hybrid,0,0.0355914999964,0,6.1498741,6.2596293,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,new_dense_hybrid,0,0.0345814000029,0,4.697463,4.7961998,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q3,valid,new_dense_hybrid,0,0.0344245000015,0,3.601257,3.6896703,True
+historical_test,google/gemini-3.8-flash,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,new_dense_hybrid,0,0.0340398999979,0,9.0062244,9.0958979,True
+historical_test,google/gemini-3.8-flash,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,new_dense_hybrid,0,0.0303057000056,0,9.6343988,9.72883,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,new_dense_hybrid,0,0.0313920999979,0,11.3295832,11.4316564,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,new_dense_hybrid,0,0.0283442999935,0,7.1569739,7.2461746,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,new_dense_hybrid,0,0.0128849999965,0,3.4697355,3.5369112,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,new_dense_hybrid,0,0.0354248000003,0,7.4323961,7.5279526,True
+historical_test,google/gemini-3.8-flash,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,new_dense_hybrid,0,0.032349000001,0,3.7043682,3.7857601,True
+historical_test,google/gemini-3.8-flash,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,new_dense_hybrid,0,0.0139358000015,0,4.6613722,4.72711360001,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,new_dense_hybrid,0,0.0356893000062,0,4.29519829999,4.3899632,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,new_dense_hybrid,0,0.0127758000017,0,3.9222824,3.9686407,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,new_dense_hybrid,0,0.0137307999976,0,2.8498666,2.9167435,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,new_dense_hybrid,0,0.0271871000004,0,2.7480672,2.8351232,True
+historical_test,google/gemini-3.8-flash,hybrid,LoRA,LoRA::Q1,valid,new_dense_hybrid,0,0.0156281000018,0,5.9636912,6.0326445,True
+historical_test,google/gemini-3.8-flash,dense,LoRA,LoRA::Q1,valid,new_dense_hybrid,0,0.0301369000008,0,7.1485531,7.2455152,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,LoRA,LoRA::Q1,valid,new_dense_hybrid,0,0.0276233999975,0,6.6321133,6.7345041,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,LoRA,LoRA::Q1,valid,new_dense_hybrid,0,0.0338687999974,0,2.6741887,2.7689213,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,LoRA,LoRA::Q1,valid,new_dense_hybrid,0,0.0228003000011,0,4.7522464,4.8267563,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,LoRA,LoRA::Q1,valid,new_dense_hybrid,0,0.0325387999983,0,4.0847006,4.1909428,True
+historical_test,google/gemini-3.8-flash,dense,LoRA,LoRA::Q2,valid,new_dense_hybrid,0,0.0323162999994,0,19.6808688,19.7768705,True
+historical_test,google/gemini-3.8-flash,hybrid,LoRA,LoRA::Q2,valid,new_dense_hybrid,0,0.027722699997,0,9.8929264,9.9800311,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,LoRA,LoRA::Q2,valid,new_dense_hybrid,0,0.0273499999967,0,3.5646068,3.6606931,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,LoRA,LoRA::Q2,valid,new_dense_hybrid,0,0.0167344000001,0,3.9089363,3.9802823,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,LoRA,LoRA::Q2,valid,new_dense_hybrid,0,0.0363419999994,0,5.7993289,5.8887528,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,LoRA,LoRA::Q2,valid,new_dense_hybrid,0,0.0112080000035,0,3.8503333,3.9166196,True
+historical_test,google/gemini-3.8-flash,hybrid,LoRA,LoRA::Q3,valid,new_dense_hybrid,0,0.0376429000025,0,10.5201269,10.618213,True
+historical_test,google/gemini-3.8-flash,dense,LoRA,LoRA::Q3,valid,new_dense_hybrid,0,0.0326820999981,0,9.0581466,9.1570374,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,LoRA,LoRA::Q3,valid,new_dense_hybrid,0,0.0320606000023,0,7.6335236,7.7340364,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,LoRA,LoRA::Q3,valid,new_dense_hybrid,0,0.0308826999972,0,6.7797831,6.8826543,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,LoRA,LoRA::Q3,valid,new_dense_hybrid,0,0.0288585000017,0,3.46591000001,3.5429239,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,LoRA,LoRA::Q3,valid,new_dense_hybrid,0,0.031845999998,0,6.7584973,6.866943,True
+historical_test,google/gemini-3.8-flash,dense,LoRA,LoRA::Q4,valid,new_dense_hybrid,0,0.0956158999979,0,7.9192025,8.0602307,True
+historical_test,google/gemini-3.8-flash,hybrid,LoRA,LoRA::Q4,valid,new_dense_hybrid,0,0.0155303000065,0,9.1519597,9.2197288,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,LoRA,LoRA::Q4,valid,new_dense_hybrid,0,0.0308034000045,0,3.1560701,3.2782789,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,LoRA,LoRA::Q4,valid,new_dense_hybrid,0,0.0369898999998,0,11.5576503,11.6668015,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,LoRA,LoRA::Q4,valid,new_dense_hybrid,0,0.0279859000002,0,2.7060964,2.7854443,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,LoRA,LoRA::Q4,valid,new_dense_hybrid,0,0.0166138000059,0,2.0326666,2.09707449999,True
+historical_test,google/gemini-3.8-flash,dense,LoRA,LoRA::Q5,valid,new_dense_hybrid,0,0.0139596000008,0,9.57343980001,9.6272764,True
+historical_test,google/gemini-3.8-flash,hybrid,LoRA,LoRA::Q5,valid,new_dense_hybrid,0,0.0150219999996,0,12.3357511,12.4072475,True
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,LoRA,LoRA::Q5,valid,new_dense_hybrid,0,0.0368185999978,0,36.1422312,36.2485452,True
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,LoRA,LoRA::Q5,valid,new_dense_hybrid,0,0.0367698000045,0,16.4828563,16.5842574,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,LoRA,LoRA::Q5,valid,new_dense_hybrid,0,0.0363896999988,0,13.6077942,13.7165088,True
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,LoRA,LoRA::Q5,valid,new_dense_hybrid,0,0.0390819999957,0,15.8840298,15.9900522,True
+external_test,google/gemini-3.8-flash,dense,EXT-DETR,EXT-DETR::Q1,valid,new_dense_hybrid,0,0.012734099997,0,5.8298815,5.8862261,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DETR,EXT-DETR::Q1,valid,new_dense_hybrid,0,0.032237200001,0,9.7230497,9.8250277,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DETR,EXT-DETR::Q1,valid,new_dense_hybrid,0,0.0392718000003,0,6.0158919,6.124986,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DETR,EXT-DETR::Q1,valid,new_dense_hybrid,0,0.0367815999998,0,4.8153536,4.9091531,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DETR,EXT-DETR::Q1,valid,new_dense_hybrid,0,0.0146435999995,0,4.0952181,4.16056639999,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DETR,EXT-DETR::Q1,valid,new_dense_hybrid,0,0.0311406999972,0,2.701651,2.8007062,True
+external_test,google/gemini-3.8-flash,dense,EXT-DETR,EXT-DETR::Q2,valid,new_dense_hybrid,0,0.0380284999992,0,9.3591384,9.4632134,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DETR,EXT-DETR::Q2,valid,new_dense_hybrid,0,0.0337317000012,0,7.7385247,7.8313199,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DETR,EXT-DETR::Q2,valid,new_dense_hybrid,0,0.0313189000008,0,6.3612522,6.4586324,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DETR,EXT-DETR::Q2,valid,new_dense_hybrid,0,0.0333477000022,0,17.5986958,17.7015068,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DETR,EXT-DETR::Q2,valid,new_dense_hybrid,0,0.0389437000049,0,3.1317944,3.22057290001,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DETR,EXT-DETR::Q2,valid,new_dense_hybrid,0,0.0314617999975,0,4.5431407,4.6556568,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DETR,EXT-DETR::Q3,valid,new_dense_hybrid,0,0.0350130000006,0,11.5670065,11.6618444,True
+external_test,google/gemini-3.8-flash,dense,EXT-DETR,EXT-DETR::Q3,valid,new_dense_hybrid,0,0.0346944000048,0,6.8785342,6.98491039999,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DETR,EXT-DETR::Q3,valid,new_dense_hybrid,0,0.0390064999956,0,8.8737406,8.9673331,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DETR,EXT-DETR::Q3,valid,new_dense_hybrid,0,0.0221939999974,0,6.1726036,6.2678362,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DETR,EXT-DETR::Q3,valid,new_dense_hybrid,0,0.0370713999946,0,4.4892507,4.5923981,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DETR,EXT-DETR::Q3,valid,new_dense_hybrid,0,0.0370140000014,0,5.1205174,5.22206779999,True
+external_test,google/gemini-3.8-flash,dense,EXT-DETR,EXT-DETR::Q4,valid,new_dense_hybrid,0,0.0373114000031,0,16.0042886,16.0823748,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DETR,EXT-DETR::Q4,valid,new_dense_hybrid,0,0.0189310999995,0,10.8739832,10.9480729,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DETR,EXT-DETR::Q4,valid,new_dense_hybrid,0,0.0456045000028,0,18.5186042,18.6253401,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DETR,EXT-DETR::Q4,valid,new_dense_hybrid,0,0.0494017000019,0,6.6299026,6.7213548,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DETR,EXT-DETR::Q4,invalid,new_dense_hybrid,0,0.018444500005,0,31.0725363,31.1341292,False
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DETR,EXT-DETR::Q4,invalid,new_dense_hybrid,0,0.0488780000014,0,32.0103107,32.1193963,False
+external_test,google/gemini-3.8-flash,hybrid,EXT-DETR,EXT-DETR::Q5,valid,new_dense_hybrid,0,0.0994475999978,0,7.1493434,7.3003748,True
+external_test,google/gemini-3.8-flash,dense,EXT-DETR,EXT-DETR::Q5,valid,new_dense_hybrid,0,0.0222652000011,0,6.7245476,6.8051844,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DETR,EXT-DETR::Q5,valid,new_dense_hybrid,0,0.0415872000012,0,6.7481931,6.8422582,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DETR,EXT-DETR::Q5,valid,new_dense_hybrid,0,0.0373944999956,0,9.8654522,10.0013449,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DETR,EXT-DETR::Q5,valid,new_dense_hybrid,0,0.0335963000034,0,6.04168050001,6.1433408,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DETR,EXT-DETR::Q5,valid,new_dense_hybrid,0,0.0185326000064,0,6.6052326,6.6806138,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DPO,EXT-DPO::Q1,valid,new_dense_hybrid,0,0.0128699999987,0,6.9347813,7.0034854,True
+external_test,google/gemini-3.8-flash,dense,EXT-DPO,EXT-DPO::Q1,valid,new_dense_hybrid,0,0.0332290999941,0,6.8188341,6.9298867,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DPO,EXT-DPO::Q1,valid,new_dense_hybrid,0,0.0339120999997,0,7.1719906,7.3489086,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DPO,EXT-DPO::Q1,valid,new_dense_hybrid,0,0.0266683000009,0,4.1874462,4.2857338,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DPO,EXT-DPO::Q1,valid,new_dense_hybrid,0,0.0305876000057,0,2.694133,2.78534710001,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DPO,EXT-DPO::Q1,valid,new_dense_hybrid,0,0.0294517000002,0,3.2664289,3.3616101,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DPO,EXT-DPO::Q2,valid,new_dense_hybrid,0,0.0185323000042,0,7.4936468,7.5696069,True
+external_test,google/gemini-3.8-flash,dense,EXT-DPO,EXT-DPO::Q2,valid,new_dense_hybrid,0,0.0368823999961,0,5.2372101,5.3340427,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DPO,EXT-DPO::Q2,valid,new_dense_hybrid,0,0.0162700000001,0,4.8591958,4.9335147,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DPO,EXT-DPO::Q2,valid,new_dense_hybrid,0,0.0345912999983,0,11.0193374,11.1143186,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DPO,EXT-DPO::Q2,valid,new_dense_hybrid,0,0.0305894999983,0,4.4186254,4.5302958,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DPO,EXT-DPO::Q2,valid,new_dense_hybrid,0,0.0386960000033,0,5.5099501,5.6088999,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DPO,EXT-DPO::Q3,valid,new_dense_hybrid,0,0.086264599995,0,4.80997659999,4.9341572,True
+external_test,google/gemini-3.8-flash,dense,EXT-DPO,EXT-DPO::Q3,valid,new_dense_hybrid,0,0.0274071000022,0,8.59805679999,8.6851401,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DPO,EXT-DPO::Q3,valid,new_dense_hybrid,0,0.0396187000006,0,3.6715766,3.7799908,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DPO,EXT-DPO::Q3,valid,new_dense_hybrid,0,0.0335728999999,0,2.5647365,2.6625259,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DPO,EXT-DPO::Q3,valid,new_dense_hybrid,0,0.0338658000037,0,3.0996647,3.19060269999,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DPO,EXT-DPO::Q3,valid,new_dense_hybrid,0,0.0235393000039,0,3.2629777,3.35741,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DPO,EXT-DPO::Q4,valid,new_dense_hybrid,0,0.106978600001,0,4.8867617,5.0648026,True
+external_test,google/gemini-3.8-flash,dense,EXT-DPO,EXT-DPO::Q4,valid,new_dense_hybrid,0,0.0403048000007,0,3.474082,3.60218089999,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DPO,EXT-DPO::Q4,valid,new_dense_hybrid,0,0.0252288999982,0,4.083327,4.1629141,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DPO,EXT-DPO::Q4,valid,new_dense_hybrid,0,0.0337300000028,0,4.4621789,4.5535811,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DPO,EXT-DPO::Q4,valid,new_dense_hybrid,0,0.0435129999969,0,3.175968,3.2802921,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DPO,EXT-DPO::Q4,valid,new_dense_hybrid,0,0.0453374000062,0,3.0120044,3.1163761,True
+external_test,google/gemini-3.8-flash,dense,EXT-DPO,EXT-DPO::Q5,valid,new_dense_hybrid,0,0.0315877999965,0,7.9355956,8.0348224,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-DPO,EXT-DPO::Q5,valid,new_dense_hybrid,0,0.0309583000053,0,6.53978229999,6.6363873,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-DPO,EXT-DPO::Q5,valid,new_dense_hybrid,0,0.031461999999,0,4.5215308,4.6048356,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-DPO,EXT-DPO::Q5,valid,new_dense_hybrid,0,0.0119409000035,0,5.8808132,5.9546485,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-DPO,EXT-DPO::Q5,valid,new_dense_hybrid,0,0.033877599999,0,1.7248477,1.8245134,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-DPO,EXT-DPO::Q5,valid,new_dense_hybrid,0,0.030766799995,0,4.2044238,4.2953661,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-GAT,EXT-GAT::Q1,valid,new_dense_hybrid,0,0.0114355000042,0,10.1262523,10.1970891,True
+external_test,google/gemini-3.8-flash,dense,EXT-GAT,EXT-GAT::Q1,valid,new_dense_hybrid,0,0.0356974999959,0,8.5676059,8.6755664,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-GAT,EXT-GAT::Q1,valid,new_dense_hybrid,0,0.0341592000041,0,4.5756324,4.6716356,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-GAT,EXT-GAT::Q1,valid,new_dense_hybrid,0,0.0203093000018,0,4.9500201,5.0316656,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-GAT,EXT-GAT::Q1,valid,new_dense_hybrid,0,0.0324378000005,0,3.1065171,3.1994551,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-GAT,EXT-GAT::Q1,valid,new_dense_hybrid,0,0.0331383000012,0,3.1763717,3.28446420001,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-GAT,EXT-GAT::Q2,valid,new_dense_hybrid,0,0.0421864000018,0,6.4360042,6.53097699999,True
+external_test,google/gemini-3.8-flash,dense,EXT-GAT,EXT-GAT::Q2,valid,new_dense_hybrid,0,0.0167471000022,0,3.8933962,3.9635997,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-GAT,EXT-GAT::Q2,valid,new_dense_hybrid,0,0.0287386999989,0,4.6629911,4.7471122,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-GAT,EXT-GAT::Q2,valid,new_dense_hybrid,0,0.0370255000016,0,6.9155244,7.0564629,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-GAT,EXT-GAT::Q2,valid,new_dense_hybrid,0,0.0365072999994,0,2.35935989999,2.46199140001,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-GAT,EXT-GAT::Q2,valid,new_dense_hybrid,0,0.0337916999997,0,2.1682484,2.2696549,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-GAT,EXT-GAT::Q3,valid,new_dense_hybrid,0,0.0389077,0,3.8066039,3.9158683,True
+external_test,google/gemini-3.8-flash,dense,EXT-GAT,EXT-GAT::Q3,valid,new_dense_hybrid,0,0.0157131999949,0,3.4492833,3.5202592,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-GAT,EXT-GAT::Q3,valid,new_dense_hybrid,0,0.0348153999948,0,3.3969241,3.4921252,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-GAT,EXT-GAT::Q3,valid,new_dense_hybrid,0,0.0339950999987,0,4.3410864,4.4885379,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-GAT,EXT-GAT::Q3,valid,new_dense_hybrid,0,0.0418693000029,0,1.93944530001,2.0463857,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-GAT,EXT-GAT::Q3,valid,new_dense_hybrid,0,0.0331459999943,0,2.0479287,2.1450119,True
+external_test,google/gemini-3.8-flash,dense,EXT-GAT,EXT-GAT::Q4,valid,new_dense_hybrid,0,0.0422315000033,0,5.4124004,5.519191,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-GAT,EXT-GAT::Q4,valid,new_dense_hybrid,0,0.0436179000026,0,5.8316227,5.9369869,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-GAT,EXT-GAT::Q4,valid,new_dense_hybrid,0,0.0336270999978,0,6.9229337,7.0214583,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-GAT,EXT-GAT::Q4,valid,new_dense_hybrid,0,0.047593999996,0,13.7435638,13.8543477,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-GAT,EXT-GAT::Q4,valid,new_dense_hybrid,0,0.0446527000022,0,3.3941535,3.498347,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-GAT,EXT-GAT::Q4,valid,new_dense_hybrid,0,0.0463347999976,0,3.5526626,3.6605352,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-GAT,EXT-GAT::Q5,valid,new_dense_hybrid,0,0.030640500001,0,4.6001192,4.6757775,True
+external_test,google/gemini-3.8-flash,dense,EXT-GAT,EXT-GAT::Q5,valid,new_dense_hybrid,0,0.0170413000014,0,4.4397333,4.5208316,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-GAT,EXT-GAT::Q5,valid,new_dense_hybrid,0,0.032826900002,0,3.1786752,3.28013180001,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-GAT,EXT-GAT::Q5,valid,new_dense_hybrid,0,0.0332549000013,0,2.3852315,2.4853136,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-GAT,EXT-GAT::Q5,valid,new_dense_hybrid,0,0.040631200005,0,1.8985253,2.0453823,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-GAT,EXT-GAT::Q5,valid,new_dense_hybrid,0,0.0462776999993,0,1.8446998,1.9988224,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-MAMBA,EXT-MAMBA::Q1,valid,new_dense_hybrid,0,0.0129522999996,0,9.6578936,9.7337587,True
+external_test,google/gemini-3.8-flash,dense,EXT-MAMBA,EXT-MAMBA::Q1,valid,new_dense_hybrid,0,0.0418447999982,0,20.7810858,20.8769226,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-MAMBA,EXT-MAMBA::Q1,valid,new_dense_hybrid,0,0.0165028999982,0,9.9077865,9.9807574,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-MAMBA,EXT-MAMBA::Q1,valid,new_dense_hybrid,0,0.0378230999995,0,14.7122481,14.8098401,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-MAMBA,EXT-MAMBA::Q1,valid,new_dense_hybrid,0,0.045973399996,0,3.2275456,3.3186167,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-MAMBA,EXT-MAMBA::Q1,valid,new_dense_hybrid,0,0.0149518000035,0,7.3521051,7.414115,True
+external_test,google/gemini-3.8-flash,dense,EXT-MAMBA,EXT-MAMBA::Q2,valid,new_dense_hybrid,0,0.0591121999969,0,12.3875352,12.5032133,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-MAMBA,EXT-MAMBA::Q2,valid,new_dense_hybrid,0,0.0428812999962,0,27.9354804,28.0440287,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-MAMBA,EXT-MAMBA::Q2,valid,new_dense_hybrid,0,0.0467284999977,0,11.4246653,11.5399918,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-MAMBA,EXT-MAMBA::Q2,valid,new_dense_hybrid,0,0.0296988000046,0,6.2639521,6.354712,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-MAMBA,EXT-MAMBA::Q2,valid,new_dense_hybrid,0,0.0480669000026,0,7.8656852,7.9795304,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-MAMBA,EXT-MAMBA::Q2,valid,new_dense_hybrid,0,0.0368620000008,0,3.2735976,3.3795254,True
+external_test,google/gemini-3.8-flash,dense,EXT-MAMBA,EXT-MAMBA::Q3,valid,new_dense_hybrid,0,0.037225,0,21.185225,21.2916006,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-MAMBA,EXT-MAMBA::Q3,valid,new_dense_hybrid,0,0.043129800004,0,5.811683,5.9285405,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-MAMBA,EXT-MAMBA::Q3,valid,new_dense_hybrid,0,0.0339199000009,0,10.4425066,10.5370244,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-MAMBA,EXT-MAMBA::Q3,valid,new_dense_hybrid,0,0.0355269000065,0,3.7065324,3.804474,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-MAMBA,EXT-MAMBA::Q3,valid,new_dense_hybrid,0,0.0393266999963,0,5.5028756,5.586885,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-MAMBA,EXT-MAMBA::Q3,valid,new_dense_hybrid,0,0.0201180000004,0,2.8176027,2.8985895,True
+external_test,google/gemini-3.8-flash,dense,EXT-MAMBA,EXT-MAMBA::Q4,valid,new_dense_hybrid,0,0.0355130000025,0,5.1032314,5.1926969,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-MAMBA,EXT-MAMBA::Q4,valid,new_dense_hybrid,0,0.0211058999994,0,5.2629343,5.3487185,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-MAMBA,EXT-MAMBA::Q4,valid,new_dense_hybrid,0,0.0355161999978,0,5.2044379,5.2982729,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-MAMBA,EXT-MAMBA::Q4,valid,new_dense_hybrid,0,0.0450767000002,0,16.3471145,16.4631196,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-MAMBA,EXT-MAMBA::Q4,valid,new_dense_hybrid,0,0.0414060999974,0,2.41044409999,2.5096424,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-MAMBA,EXT-MAMBA::Q4,valid,new_dense_hybrid,0,0.0388439000017,0,2.4202339,2.5214229,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-MAMBA,EXT-MAMBA::Q5,valid,new_dense_hybrid,0,0.0411841999958,0,7.3682687,7.4738634,True
+external_test,google/gemini-3.8-flash,dense,EXT-MAMBA,EXT-MAMBA::Q5,valid,new_dense_hybrid,0,0.0314060000019,0,3.278643,3.3801204,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-MAMBA,EXT-MAMBA::Q5,valid,new_dense_hybrid,0,0.0337930000023,0,5.1148843,5.2083354,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-MAMBA,EXT-MAMBA::Q5,valid,new_dense_hybrid,0,0.0310946000027,0,5.2692646,5.3794753,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-MAMBA,EXT-MAMBA::Q5,valid,new_dense_hybrid,0,0.0377272999976,0,2.08757449999,2.194942,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-MAMBA,EXT-MAMBA::Q5,valid,new_dense_hybrid,0,0.0299360999998,0,2.08415430001,2.2456383,True
+external_test,google/gemini-3.8-flash,dense,EXT-REALM,EXT-REALM::Q1,valid,new_dense_hybrid,0,0.0143838000004,0,4.429973,4.5095916,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-REALM,EXT-REALM::Q1,valid,new_dense_hybrid,0,0.0341238000037,0,6.4233262,6.5326536,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-REALM,EXT-REALM::Q1,valid,new_dense_hybrid,0,0.0297778999957,0,10.3434424,10.4500211,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-REALM,EXT-REALM::Q1,valid,new_dense_hybrid,0,0.0344688999976,0,7.5516075,7.6589211,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-REALM,EXT-REALM::Q1,valid,new_dense_hybrid,0,0.0357788999972,0,4.3785192,4.49779530001,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-REALM,EXT-REALM::Q1,valid,new_dense_hybrid,0,0.0359102000002,0,5.2664358,5.3666813,True
+external_test,google/gemini-3.8-flash,dense,EXT-REALM,EXT-REALM::Q2,valid,new_dense_hybrid,0,0.0371097000025,0,6.1212543,6.2352025,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-REALM,EXT-REALM::Q2,valid,new_dense_hybrid,0,0.0363313999987,0,24.0794551,24.2140473,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-REALM,EXT-REALM::Q2,valid,new_dense_hybrid,0,0.0193980999975,0,10.2378097,10.3196845,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-REALM,EXT-REALM::Q2,valid,new_dense_hybrid,0,0.0332568000013,0,8.4947995,8.5817326,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-REALM,EXT-REALM::Q2,valid,new_dense_hybrid,0,0.0138160999995,0,3.8522582,3.93392939999,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-REALM,EXT-REALM::Q2,valid,new_dense_hybrid,0,0.0301522000009,0,4.1909234,4.3040605,True
+external_test,google/gemini-3.8-flash,dense,EXT-REALM,EXT-REALM::Q3,valid,new_dense_hybrid,0,0.041896499999,0,7.5959841,7.7078978,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-REALM,EXT-REALM::Q3,valid,new_dense_hybrid,0,0.0424948,0,8.2164289,8.3272795,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-REALM,EXT-REALM::Q3,valid,new_dense_hybrid,0,0.0383370999989,0,5.6848454,5.773059,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-REALM,EXT-REALM::Q3,valid,new_dense_hybrid,0,0.011648300002,0,12.0927751,12.1611193,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-REALM,EXT-REALM::Q3,valid,new_dense_hybrid,0,0.0390154999986,0,4.4340325,4.5965277,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-REALM,EXT-REALM::Q3,valid,new_dense_hybrid,0,0.0331531999982,0,4.2867217,4.3917284,True
+external_test,google/gemini-3.8-flash,dense,EXT-REALM,EXT-REALM::Q4,valid,new_dense_hybrid,0,0.0457835999987,0,8.5283894,8.6404098,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-REALM,EXT-REALM::Q4,valid,new_dense_hybrid,0,0.0482983999973,0,12.0325862,12.1448354,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-REALM,EXT-REALM::Q4,valid,new_dense_hybrid,0,0.047269900002,0,6.4551035,6.5563996,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-REALM,EXT-REALM::Q4,valid,new_dense_hybrid,0,0.0344043000005,0,5.0058812,5.0957827,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-REALM,EXT-REALM::Q4,valid,new_dense_hybrid,0,0.0433899999989,0,6.4467242,6.5596678,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-REALM,EXT-REALM::Q4,valid,new_dense_hybrid,0,0.0481865999973,0,6.0217679,6.13255459999,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-REALM,EXT-REALM::Q5,valid,new_dense_hybrid,0,0.0279161999933,0,7.0592138,7.1550523,True
+external_test,google/gemini-3.8-flash,dense,EXT-REALM,EXT-REALM::Q5,valid,new_dense_hybrid,0,0.0320539999957,0,16.3053158,16.3987638,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-REALM,EXT-REALM::Q5,valid,new_dense_hybrid,0,0.0143472000054,0,4.2271267,4.3014456,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-REALM,EXT-REALM::Q5,valid,new_dense_hybrid,0,0.0306395000007,0,7.0484717,7.156859,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-REALM,EXT-REALM::Q5,valid,new_dense_hybrid,0,0.0380009,0,3.3675209,3.4768185,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-REALM,EXT-REALM::Q5,valid,new_dense_hybrid,0,0.0392999000032,0,6.3230535,6.4233486,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-W2V2,EXT-W2V2::Q1,valid,new_dense_hybrid,0,0.012232400004,0,6.4721144,6.54381700001,True
+external_test,google/gemini-3.8-flash,dense,EXT-W2V2,EXT-W2V2::Q1,valid,new_dense_hybrid,0,0.0284236000007,0,7.4552475,7.5622799,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-W2V2,EXT-W2V2::Q1,valid,new_dense_hybrid,0,0.0387592999978,0,7.0503765,7.1671364,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-W2V2,EXT-W2V2::Q1,valid,new_dense_hybrid,0,0.0351656999992,0,7.8773553,7.989188,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-W2V2,EXT-W2V2::Q1,valid,new_dense_hybrid,0,0.0352207000033,0,3.0479886,3.1594959,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-W2V2,EXT-W2V2::Q1,valid,new_dense_hybrid,0,0.0368877000001,0,3.5921922,3.70811760001,True
+external_test,google/gemini-3.8-flash,dense,EXT-W2V2,EXT-W2V2::Q2,valid,new_dense_hybrid,0,0.0382814999975,0,12.7668447,12.8689335,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-W2V2,EXT-W2V2::Q2,valid,new_dense_hybrid,0,0.0219163000002,0,7.3987489,7.48553419999,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-W2V2,EXT-W2V2::Q2,valid,new_dense_hybrid,0,0.0370318999994,0,21.2719013,21.3889477,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-W2V2,EXT-W2V2::Q2,valid,new_dense_hybrid,0,0.0454307999971,0,14.5794725,14.7413657,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-W2V2,EXT-W2V2::Q2,valid,new_dense_hybrid,0,0.0188739000005,0,4.20356769999,4.28321959999,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-W2V2,EXT-W2V2::Q2,valid,new_dense_hybrid,0,0.0262507000007,0,5.951711,6.04469990001,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-W2V2,EXT-W2V2::Q3,valid,new_dense_hybrid,0,0.0610815999971,0,4.7531219,4.8729681,True
+external_test,google/gemini-3.8-flash,dense,EXT-W2V2,EXT-W2V2::Q3,valid,new_dense_hybrid,0,0.0371289000032,0,4.9909789,5.1303198,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-W2V2,EXT-W2V2::Q3,valid,new_dense_hybrid,0,0.0278369000007,0,4.6285102,4.7309652,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-W2V2,EXT-W2V2::Q3,valid,new_dense_hybrid,0,0.0345498999959,0,4.7076722,4.8218684,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-W2V2,EXT-W2V2::Q3,valid,new_dense_hybrid,0,0.0394899000021,0,1.8882844,2.0106308,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-W2V2,EXT-W2V2::Q3,valid,new_dense_hybrid,0,0.0320089000015,0,1.9251617,2.0341839,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-W2V2,EXT-W2V2::Q4,valid,new_dense_hybrid,0,0.0436011999991,0,4.7313279,4.8473801,True
+external_test,google/gemini-3.8-flash,dense,EXT-W2V2,EXT-W2V2::Q4,valid,new_dense_hybrid,0,0.0438872000013,0,3.1213399,3.2417548,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-W2V2,EXT-W2V2::Q4,valid,new_dense_hybrid,0,0.0410554000046,0,4.66924410001,4.797893,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-W2V2,EXT-W2V2::Q4,valid,new_dense_hybrid,0,0.0448335000037,0,4.9797463,5.1006383,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-W2V2,EXT-W2V2::Q4,valid,new_dense_hybrid,0,0.0463147999981,0,2.3936541,2.5532447,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-W2V2,EXT-W2V2::Q4,valid,new_dense_hybrid,0,0.0412507000001,0,2.3971762,2.5507882,True
+external_test,google/gemini-3.8-flash,dense,EXT-W2V2,EXT-W2V2::Q5,valid,new_dense_hybrid,0,0.0125045999957,0,5.6727339,5.7461954,True
+external_test,google/gemini-3.8-flash,hybrid,EXT-W2V2,EXT-W2V2::Q5,valid,new_dense_hybrid,0,0.0391449000017,0,2.9671286,3.124282,True
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid,EXT-W2V2,EXT-W2V2::Q5,valid,new_dense_hybrid,0,0.0297600999984,0,5.0098855,5.1605656,True
+external_test,meta-llama/llama-3.3-70b-instruct,dense,EXT-W2V2,EXT-W2V2::Q5,valid,new_dense_hybrid,0,0.0379663000058,0,2.6286412,2.7477666,True
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,EXT-W2V2,EXT-W2V2::Q5,valid,new_dense_hybrid,0,0.0390699999989,0,1.9015864,2.0259903,True
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,EXT-W2V2,EXT-W2V2::Q5,valid,new_dense_hybrid,0,0.0339717999959,0,2.0405518,2.1639553,True

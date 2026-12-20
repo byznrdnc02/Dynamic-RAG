@@ -1,0 +1,128 @@
+{
+  "BERT": {
+    "original_filename": "BERT Pre-training of Deep Bidirectional Transformers for.pdf",
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "source_url": "https://aclanthology.org/N19-1423/",
+    "split": "validation"
+  },
+  "Attention Is All You Need": {
+    "original_filename": "Attention Is All You Need.pdf",
+    "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "source_url": "https://arxiv.org/abs/1706.03762",
+    "split": "train"
+  },
+  "Toolformer": {
+    "original_filename": "Toolformer Language Models Can Teach Themselves to Use Tools.pdf",
+    "sha256": "6d7483d94653008e40c2058a1c22441c92e3713dae278b6361e8efc447c99522",
+    "source_url": "https://arxiv.org/abs/2302.04761",
+    "split": "train"
+  },
+  "GPT-3": {
+    "original_filename": "Language Models are Few-Shot Learners.pdf",
+    "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+    "source_url": "https://arxiv.org/abs/2005.14165",
+    "split": "historical_test"
+  },
+  "CLIP": {
+    "original_filename": "Learning Transferable Visual Models From Natural Language Supervision.pdf",
+    "sha256": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+    "source_url": "https://proceedings.mlr.press/v139/radford21a.html",
+    "split": "validation"
+  },
+  "Denoising Diffusion Probabilistic Models": {
+    "original_filename": "Denoising Diffusion Probabilistic Models.pdf",
+    "sha256": "aee5e07a802e8dfd2a386374c94fd61d1d056cb7e1e0fec4f28e8120ff5d8505",
+    "source_url": "https://arxiv.org/abs/2006.11239",
+    "split": "validation"
+  },
+  "Generative Adversarial Nets": {
+    "original_filename": "Generative Adversarial Nets.pdf",
+    "sha256": "ff5819e3a7b713c3bd3107b7de3d51fe0a347aa5d8444f0efdcf2345ef0a8b63",
+    "source_url": "https://arxiv.org/abs/1406.2661",
+    "split": "historical_test"
+  },
+  "Word2Vec": {
+    "original_filename": "Efficient Estimation of Word Representations in.pdf",
+    "sha256": "a44d7e22d2005752271c9cc1929c6462d4c8270916b063977992a883e3a54362",
+    "source_url": "https://arxiv.org/abs/1301.3781",
+    "split": "train"
+  },
+  "ResNet": {
+    "original_filename": "Deep Residual Learning for Image Recognition.pdf",
+    "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "source_url": "https://arxiv.org/abs/1512.03385",
+    "split": "train"
+  },
+  "BART": {
+    "original_filename": "BART Denoising Sequence-to-Sequence Pre-training for Natural.pdf",
+    "sha256": "c884c393e817e408e581a3ac219263f54e086b0703e0b079e41c2f2e71f63195",
+    "source_url": "https://aclanthology.org/2020.acl-main.703/",
+    "split": "train"
+  },
+  "U-Net": {
+    "original_filename": "U-Net Convolutional Networks for Biomedical.pdf",
+    "sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44",
+    "source_url": "https://arxiv.org/abs/1505.04597",
+    "split": "train"
+  },
+  "Adam": {
+    "original_filename": "ADAM A METHOD FOR STOCHASTIC OPTIMIZATION.pdf",
+    "sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+    "source_url": "https://arxiv.org/abs/1412.6980",
+    "split": "train"
+  },
+  "Retrieval-Augmented Generation": {
+    "original_filename": "Retrieval-Augmented Generation for.pdf",
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "source_url": "https://arxiv.org/abs/2005.11401",
+    "split": "train"
+  },
+  "Chain-of-Thought Prompting": {
+    "original_filename": "Chain-of-Thought Prompting Elicits Reasoning.pdf",
+    "sha256": "7d9f878c23b460e4566aa4ec9201b1abfb3b8faefb2b1356e411cb90fef72a12",
+    "source_url": "https://arxiv.org/abs/2201.11903",
+    "split": "train"
+  },
+  "LoRA": {
+    "original_filename": "LORA LOW-RANK ADAPTATION OF LARGE LANGUAGE MODELS.pdf",
+    "sha256": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+    "source_url": "https://arxiv.org/abs/2106.09685",
+    "split": "historical_test"
+  },
+  "EXT-MAMBA": {
+    "original_filename": "MAMBA.pdf",
+    "sha256": "adf70ed1803c85b1899dec3e21f3af0b124411439e8654b840ea65f7b9f52b2e",
+    "source_url": "https://proceedings.colm.cc/paper_files/paper/2024/hash/12564fe3900e4e2cefb52d4b4ad40625-Abstract-Conference.html",
+    "split": "external_test"
+  },
+  "EXT-DPO": {
+    "original_filename": "DPO.pdf",
+    "sha256": "894386aafb8581f85644773b303dd7cd96377cafe5c23e1b6b442ac6f5884e7c",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+    "split": "external_test"
+  },
+  "EXT-REALM": {
+    "original_filename": "REALM.pdf",
+    "sha256": "653e9bf290eabefa71d08dc0b1170486336b7d9e31d832921e8305fd78f8d416",
+    "source_url": "https://proceedings.mlr.press/v119/guu20a.html",
+    "split": "external_test"
+  },
+  "EXT-W2V2": {
+    "original_filename": "W2V2.pdf",
+    "sha256": "b9a2229e5a1694979b0ebd145b1d23150561d68e51e7e81fa9bebf0bccf2c210",
+    "source_url": "https://proceedings.neurips.cc/paper/2020/hash/92d1e1eb1cd6f9fba3227870bb6d7f07-Abstract.html",
+    "split": "external_test"
+  },
+  "EXT-GAT": {
+    "original_filename": "GAT.pdf",
+    "sha256": "66d9bea57f11800ef42e093e3fd7b4922437c2505ebf56b411bd744d75675fea",
+    "source_url": "https://www.repository.cam.ac.uk/items/9afe00c9-2eb7-469c-8ee2-60a00554a8d2/full",
+    "split": "external_test"
+  },
+  "EXT-DETR": {
+    "original_filename": "DETR.pdf",
+    "sha256": "cf016cbc2c80a6bc43ae0058d1824fba77630ddb7e4ac7224e6d0905a51356f8",
+    "source_url": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/832_ECCV_2020_paper.php",
+    "split": "external_test"
+  }
+}

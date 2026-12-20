@@ -1,0 +1,38 @@
+{
+  "seed": 20261120,
+  "generation": {
+    "max_tokens": 4096,
+    "temperature": 0,
+    "top_p": 1.0
+  },
+  "judge": "openai/gpt-4.1-mini",
+  "judge_parameters": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 2048
+  },
+  "models": [
+    "google/gemini-3.8-flash",
+    "meta-llama/llama-3.3-70b-instruct",
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "system_prompt": "Answer using only the supplied paper context. If insufficient, say \"This information is not available in the provided document.\" Answer in at most three concise sentences.",
+  "user_prompt_template": "CONTEXT:\n{context}\nQUESTION:\n{question}",
+  "retrieval": {
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "k": 8,
+    "candidates": 20,
+    "dense_weight": 0.5,
+    "bm25_weight": 0.5,
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimension": 384,
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "reranker_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "batch": 16
+  },
+  "metric_tolerance": 1e-09,
+  "max_budget_usd": 0,
+  "live_enabled": false
+}

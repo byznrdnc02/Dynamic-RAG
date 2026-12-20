@@ -1,0 +1,396 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="785" viewBox="0 0 1360 785" role="img"><title>Dynamic RAG sistem mimarisi</title>
+<defs><linearGradient id="navy" x2="0.9" y2="1"><stop stop-color="#12304f"/><stop offset="1" stop-color="#1d4873"/></linearGradient><linearGradient id="blue" x2="0.9" y2="1"><stop stop-color="#214f94"/><stop offset="1" stop-color="#286eb8"/></linearGradient><linearGradient id="teal" x2="0.9" y2="1"><stop stop-color="#006370"/><stop offset="1" stop-color="#00818e"/></linearGradient><linearGradient id="gold" x2="0.9" y2="1"><stop stop-color="#f0b632"/><stop offset="1" stop-color="#ffd467"/></linearGradient><linearGradient id="ice" x2="0.9" y2="1"><stop stop-color="#f2f7fc"/><stop offset="1" stop-color="#d9e8f8"/></linearGradient><linearGradient id="steel" x2="0.9" y2="1"><stop stop-color="#f4faff"/><stop offset=".53" stop-color="#bcd3e9"/><stop offset="1" stop-color="#87aaca"/></linearGradient><marker id="arrow-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path fill="#b7801b" d="M0 0 L10 5 L0 10 Z"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path fill="#225da4" d="M0 0 L10 5 L0 10 Z"/></marker><marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path fill="#006e7d" d="M0 0 L10 5 L0 10 Z"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path fill="#153556" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect width="1360" height="785" fill="white"/>
+<path d="M149 102 H180" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M192 160 V166 Q192 173 180 173 H175 Q161 173 161 187 V229 Q161 247 169 256 Q175 265 175 280 V396" fill="none" stroke="#b7801b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)" id="query-router"/>
+<path d="M533 103 H568" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M758 103 H798" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M982 103 H1015" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M1072 181 V246 Q1072 264 1054 264 H447 Q427 264 427 286 V634" fill="none" stroke="#225da4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1201 181 V265 Q1201 287 1178 287 H481 Q459 287 459 309 V657" fill="none" stroke="#006e7d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M427 360 H505" fill="none" stroke="white" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M427 360 H505" fill="none" stroke="#225da4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)" id="faiss-360"/>
+<circle cx="427" cy="360" r="3.8" fill="#225da4" stroke="none" stroke-width="0"/>
+<path d="M427 487 H505" fill="none" stroke="white" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M427 487 H505" fill="none" stroke="#225da4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)" id="faiss-487"/>
+<circle cx="427" cy="487" r="3.8" fill="#225da4" stroke="none" stroke-width="0"/>
+<path d="M427 634 H505" fill="none" stroke="white" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M427 634 H505" fill="none" stroke="#225da4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)" id="faiss-634"/>
+<circle cx="427" cy="634" r="3.8" fill="#225da4" stroke="none" stroke-width="0"/>
+<path d="M459 506 H505" fill="none" stroke="#006e7d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-teal)" id="bm25-506"/>
+<circle cx="459" cy="506" r="3.8" fill="#006e7d" stroke="none" stroke-width="0"/>
+<path d="M459 657 H505" fill="none" stroke="#006e7d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-teal)" id="bm25-657"/>
+<circle cx="459" cy="657" r="3.8" fill="#006e7d" stroke="none" stroke-width="0"/>
+<path d="M230 448 H308 Q333 448 333 424 V402 Q333 385 353 385 H505" fill="none" stroke="white" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M230 448 H308 Q333 448 333 424 V402 Q333 385 353 385 H505" fill="none" stroke="#225da4" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)" id="router-dense"/>
+<path d="M239 470 H505" fill="none" stroke="white" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M239 470 H505" fill="none" stroke="#006e7d" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-teal)" id="router-hybrid"/>
+<path d="M230 495 H326 Q350 495 350 520 V602 Q350 625 374 625 H505" fill="none" stroke="white" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M230 495 H326 Q350 495 350 520 V602 Q350 625 374 625 H505" fill="none" stroke="#b7801b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)" id="router-rerank"/>
+<path d="M851 385 H869 Q886 385 886 404 V448 Q886 464 901 464 H916" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M851 519 H916" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M851 650 H869 Q886 650 886 632 V586 Q886 568 902 568 H916" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M1061 519 H1083" fill="none" stroke="#b7801b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)" id="context-openrouter"/>
+<path d="M1155 496 H1164 Q1176 496 1176 480 V403 Q1176 390 1190 390 H1201" fill="none" stroke="#b7801b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M1155 519 H1201" fill="none" stroke="#b7801b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<path d="M1155 543 H1163 Q1176 543 1176 561 V636 Q1176 649 1190 649 H1201" fill="none" stroke="#b7801b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<rect x="21" y="86" width="128" height="32" rx="13" fill="white" stroke="#102943" stroke-width="2.4"/>
+<circle cx="37" cy="98" r="4" fill="#d8e6f4" stroke="#102943" stroke-width="1.5"/>
+<path d="M30 110 q7 -12 14 0 m9 -18 v18" fill="none" stroke="#102943" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="86" y="146" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="17" font-weight="700"><tspan x="86" y="146.0">İngilizce</tspan><tspan x="86" y="166.91">kullanıcı sorgusu</tspan></text>
+<rect x="181" y="66" width="173" height="95" rx="11" fill="url(#ice)" stroke="#153556" stroke-width="2"/>
+<g transform="translate(196 78) scale(0.96)">
+<rect x="0" y="4" width="42" height="55" rx="4" fill="url(#steel)" stroke="#102943" stroke-width="2.3"/>
+<rect x="5" y="9" width="32" height="44" rx="2" fill="#fff" stroke="#102943" stroke-width="1.2"/>
+<path d="M12 4 h5 q4 -7 8 0 h5 v8 H12 Z" fill="#b0c9e0" stroke="#102943" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 20 l3 3 l5 -6 m3 3 h12 m-12 4 h8" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 31 l3 3 l5 -6 m3 3 h12 m-12 4 h8" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 42 l3 3 l5 -6 m3 3 h12 m-12 4 h8" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(248 81) scale(1.03)">
+<path d="M2 3 V48 H58 M2 3 l-2 4 M58 48 l-4 -2" fill="none" stroke="#153556" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11" y="28" width="6" height="19" rx="1" fill="#83abd3" stroke="#102943" stroke-width="1"/>
+<rect x="21" y="36" width="6" height="11" rx="1" fill="#e9b442" stroke="#102943" stroke-width="1"/>
+<rect x="32" y="21" width="6" height="26" rx="1" fill="#75a9cf" stroke="#102943" stroke-width="1"/>
+<rect x="43" y="13" width="6" height="34" rx="1" fill="#e9b442" stroke="#102943" stroke-width="1"/>
+<path d="M8 31 l12 -12 l11 3 l14 -14 l8 -3" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="8" cy="31" r="1.7" fill="#d6e9f9" stroke="#102943" stroke-width="0.8"/>
+<circle cx="20" cy="19" r="1.7" fill="#d6e9f9" stroke="#102943" stroke-width="0.8"/>
+<circle cx="31" cy="22" r="1.7" fill="#d6e9f9" stroke="#102943" stroke-width="0.8"/>
+<circle cx="45" cy="8" r="1.7" fill="#d6e9f9" stroke="#102943" stroke-width="0.8"/>
+<circle cx="53" cy="5" r="1.7" fill="#d6e9f9" stroke="#102943" stroke-width="0.8"/>
+</g>
+<text x="270" y="146" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="16" font-weight="700"><tspan x="270" y="146.0">Sorgu özellikleri</tspan></text>
+<text x="267" y="185" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="14" font-weight="400"><tspan x="267" y="185.0">analyze_query(q)</tspan><tspan x="267" y="202.22">Sözcük, tür ve ilişki sinyalleri</tspan></text>
+<rect x="390" y="29" width="143" height="155" rx="11" fill="url(#navy)" stroke="#153556" stroke-width="2"/>
+<g transform="translate(416 43) scale(0.93)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#a7c6e7" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(433 52) scale(1)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#cfe3f4" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(449 61) scale(1.03)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#efd486" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="461" y="132" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="17" font-weight="700"><tspan x="461" y="132.0">Kaynağı bilinen</tspan><tspan x="461" y="152.91">akademik PDF</tspan></text>
+<text x="461" y="173" text-anchor="middle" fill="#d8e9f8" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="461" y="173.0">Tek belge</tspan></text>
+<rect x="570" y="29" width="188" height="155" rx="11" fill="url(#ice)" stroke="#153556" stroke-width="2"/>
+<g transform="translate(597 47) scale(1.02)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#e8f3ff" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(632 62) scale(0.76)">
+<path d="M34 34 l16 16 l-5 6 l-17 -17 Z" fill="url(#steel)" stroke="#102943" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="22" cy="22" r="19" fill="#9fc6e5" stroke="#102943" stroke-width="2.4"/>
+<circle cx="22" cy="22" r="14" fill="#eaf6fc" stroke="#153556" stroke-width="1.4"/>
+<path d="M12 22 q1 -8 9 -10 M13 25 l2 3" fill="none" stroke="#729ebf" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(684 55) scale(0.8)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#f2d99b" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="664" y="132" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="17" font-weight="700"><tspan x="664" y="132.0">PyMuPDF</tspan><tspan x="664" y="152.91">Sayfa metni çıkarma</tspan></text>
+<rect x="799" y="29" width="183" height="154" rx="11" fill="url(#ice)" stroke="#153556" stroke-width="2"/>
+<g transform="translate(838 44) scale(0.76)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#abd0e3" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(858 52) scale(0.76)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#f5d590" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(881 44) scale(0.76)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#d1e4f7" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="890" y="117" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="16" font-weight="700"><tspan x="890" y="117.0">Ortak parçalama</tspan></text>
+<text x="890" y="135" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="10.6" font-weight="400"><tspan x="890" y="135.0">RecursiveCharacterTextSplitter</tspan></text>
+<text x="890" y="154" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="12" font-weight="400"><tspan x="890" y="154.0">1.000 karakter</tspan><tspan x="890" y="168.76">200 karakter örtüşme</tspan></text>
+<rect x="1015" y="29" width="325" height="152" rx="11" fill="url(#ice)" stroke="#153556" stroke-width="2"/>
+<text x="1177" y="54" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="18" font-weight="700"><tspan x="1177" y="54.0">Ortak belge dizinleri</tspan></text>
+<g transform="translate(1042 65) scale(0.92)">
+<rect x="4" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="4" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="4" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="4" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="13" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="13" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="13" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="22" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="22" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="22" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="31" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="31" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="31" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1 43 V1 m0 42 h50" fill="none" stroke="#102943" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(1201 65) scale(0.92)">
+<rect x="4" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="4" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="4" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="4" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="4" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="13" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="13" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="13" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="4" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="22" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="22" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="22" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="4" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="31" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="31" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="31" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M1 43 V1 m0 42 h50" fill="none" stroke="#102943" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1098" y="122" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="15" font-weight="700"><tspan x="1098" y="122.0">FAISS IndexFlatIP</tspan></text>
+<text x="1098" y="140" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="12.5" font-weight="400"><tspan x="1098" y="140.0">Normalize belge vektörleri</tspan></text>
+<text x="1098" y="158" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="1098" y="158.0">all-MiniLM-L6-v2 · 384</tspan></text>
+<text x="1233" y="122" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="15" font-weight="700"><tspan x="1233" y="122.0">BM25Okapi</tspan></text>
+<text x="1233" y="143" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="1233" y="143.0">Sözcüksel</tspan><tspan x="1233" y="158.99">parça dizini</tspan></text>
+<text x="654" y="241" text-anchor="middle" fill="#225da4" font-family="Arial, sans-serif" font-size="14" font-weight="400"><tspan x="654" y="241.0">Sorgu vektörü retrieval sırasında aynı MiniLM ile hesaplanır.</tspan></text>
+<path d="M125.48 395 H220.51999999999998 L239 460.5 L220.51999999999998 526 H125.48 L107 460.5 Z" fill="url(#ice)" stroke="#102943" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M132 459 H153 Q168 460 177 442 Q186 427 208 426 M151 459 H213 M153 459 Q168 459 177 477 Q185 493 208 493" fill="none" stroke="#153556" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M202 420 l10 6 l-10 6 Z" fill="#153556" stroke="#153556" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M207 453 l10 6 l-10 6 Z" fill="#153556" stroke="#153556" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M202 487 l10 6 l-10 6 Z" fill="#153556" stroke="#153556" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<text x="172" y="557" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="19" font-weight="700"><tspan x="172" y="557.0">Dynamic RAG</tspan><tspan x="172" y="580.37">yönlendiricisi</tspan></text>
+<text x="173" y="607" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="14" font-weight="400"><tspan x="173" y="607.0">rerank_keywords_6</tspan><tspan x="173" y="624.22">Sorgu başına tek yol</tspan></text>
+<rect x="505" y="335" width="346" height="107" rx="12" fill="url(#blue)" stroke="#153556" stroke-width="2"/>
+<rect x="505" y="462" width="346" height="107" rx="12" fill="url(#teal)" stroke="#153556" stroke-width="2"/>
+<rect x="505" y="597" width="346" height="107" rx="12" fill="url(#gold)" stroke="#153556" stroke-width="2"/>
+<g transform="translate(521 351) scale(1.07)">
+<rect x="4" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="4" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="4" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="4" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 10 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="13" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="13" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="13" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 19 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="22" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="22" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="22" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 28 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M6 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="13" y="31" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<path d="M15 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="22" y="31" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<path d="M24 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="31" y="31" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<path d="M33 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="40" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M42 37 l4 -4 m-2 0 h2 v2" fill="none" stroke="#153556" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1 43 V1 m0 42 h50" fill="none" stroke="#102943" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(545 359) scale(0.73)">
+<path d="M34 34 l16 16 l-5 6 l-17 -17 Z" fill="url(#steel)" stroke="#102943" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="22" cy="22" r="19" fill="#9fc6e5" stroke="#102943" stroke-width="2.4"/>
+<circle cx="22" cy="22" r="14" fill="#eaf6fc" stroke="#153556" stroke-width="1.4"/>
+<path d="M12 22 q1 -8 9 -10 M13 25 l2 3" fill="none" stroke="#729ebf" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="678" y="365" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700"><tspan x="678" y="365.0">Dense</tspan></text>
+<text x="707" y="390" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="400"><tspan x="707" y="390.0">Normalize vektörler · iç çarpım</tspan><tspan x="707" y="409.68">En çok 8 parça</tspan></text>
+<g transform="translate(521 480) scale(0.92)">
+<rect x="4" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="4" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="4" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="4" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="4" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="4" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="13" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="13" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="13" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="13" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="4" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="22" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="22" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="22" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="22" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="4" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<rect x="13" y="31" width="8" height="8" rx="0.45" fill="#f6d37c" stroke="#153556" stroke-width="0.7"/>
+<rect x="22" y="31" width="8" height="8" rx="0.45" fill="#e4effa" stroke="#153556" stroke-width="0.7"/>
+<rect x="31" y="31" width="8" height="8" rx="0.45" fill="#adc8e4" stroke="#153556" stroke-width="0.7"/>
+<rect x="40" y="31" width="8" height="8" rx="0.45" fill="#80aacb" stroke="#153556" stroke-width="0.7"/>
+<path d="M1 43 V1 m0 42 h50" fill="none" stroke="#102943" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(546 484) scale(0.68)">
+<path d="M34 34 l16 16 l-5 6 l-17 -17 Z" fill="url(#steel)" stroke="#102943" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="22" cy="22" r="19" fill="#9fc6e5" stroke="#102943" stroke-width="2.4"/>
+<circle cx="22" cy="22" r="14" fill="#eaf6fc" stroke="#153556" stroke-width="1.4"/>
+<path d="M12 22 q1 -8 9 -10 M13 25 l2 3" fill="none" stroke="#729ebf" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="690" y="489" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700"><tspan x="690" y="489.0">Hybrid</tspan></text>
+<text x="710" y="514" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="400"><tspan x="710" y="514.0">Dense ve BM25 · Ayrı min–max</tspan><tspan x="710" y="533.68">0,5 / 0,5 · En çok 8 parça</tspan></text>
+<g transform="translate(531 621) scale(0.95)">
+<rect x="0" y="4" width="42" height="55" rx="4" fill="url(#steel)" stroke="#102943" stroke-width="2.3"/>
+<rect x="5" y="9" width="32" height="44" rx="2" fill="#fff" stroke="#102943" stroke-width="1.2"/>
+<path d="M12 4 h5 q4 -7 8 0 h5 v8 H12 Z" fill="#b0c9e0" stroke="#102943" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 20 l3 3 l5 -6 m3 3 h12 m-12 4 h8" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 31 l3 3 l5 -6 m3 3 h12 m-12 4 h8" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M9 42 l3 3 l5 -6 m3 3 h12 m-12 4 h8" fill="none" stroke="#006e7d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M574 641 h22 m-7 -5 l7 5 l-7 5" fill="none" stroke="#153556" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="719" y="624" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="19" font-weight="700"><tspan x="719" y="624.0">Hybrid + Reranking</tspan></text>
+<text x="727" y="647" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="14" font-weight="400"><tspan x="727" y="647.0">Hybrid skoruyla en çok 20 aday</tspan></text>
+<text x="727" y="668" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="14" font-weight="700"><tspan x="727" y="668.0">ms-marco-MiniLM-L-6-v2</tspan></text>
+<text x="727" y="691" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="14" font-weight="400"><tspan x="727" y="691.0">Çapraz kodlayıcı → ilk 8</tspan></text>
+<rect x="916" y="425" width="145" height="184" rx="11" fill="url(#navy)" stroke="#153556" stroke-width="2"/>
+<g transform="translate(953 442) scale(0.83)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#a9c8e5" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 h21" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 h17" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(972 451) scale(1)">
+<path d="M0 0 H26 L38 12 V51 H0 Z" fill="#e0eefb" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M26 0 V12 H38" fill="#a8c4df" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 10 h15" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 16 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 22 l3 3 l5 -6" fill="none" stroke="#006e7d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 28 h25" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 34 l3 3 l5 -6" fill="none" stroke="#006e7d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 40 h24" fill="none" stroke="#153556" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="988" y="525" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="17" font-weight="700"><tspan x="988" y="525.0">Ortak bağlam</tspan><tspan x="988" y="545.91">ve istem</tspan></text>
+<text x="987" y="566" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="987" y="566.0">Yalnız seçilen yol</tspan><tspan x="987" y="581.99">En çok 8 parça</tspan><tspan x="987" y="597.98">Parça kimliği ve sıra</tspan></text>
+<rect x="1083" y="476" width="72" height="85" rx="9" fill="url(#ice)" stroke="#153556" stroke-width="2"/>
+<path d="M1099 498 h37 m-4 -5 l5 5 l-5 5 m5 7 h-37 m4 -5 l-5 5 l5 5" fill="none" stroke="#006e7d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1119" y="538" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="12" font-weight="700"><tspan x="1119" y="538.0">OpenRouter</tspan></text>
+<text x="1268" y="330" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="16" font-weight="700"><tspan x="1268" y="330.0">Bağımsız üretici</tspan><tspan x="1268" y="349.68">koşulları</tspan></text>
+<rect x="1201" y="357" width="104" height="66" rx="9" fill="url(#navy)" stroke="#153556" stroke-width="1.5"/>
+<text x="1253" y="385" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="700"><tspan x="1253" y="385.0">Llama 3.3</tspan><tspan x="1253" y="400.99">70B Instruct</tspan></text>
+<path d="M1305 390 H1318" fill="none" stroke="#b7801b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<g transform="translate(1319 380) scale(0.7)">
+<path d="M3 0 H33 Q37 0 37 4 V20 Q37 24 33 24 H15 L7 31 V24 H3 Q0 24 0 20 V4 Q0 0 3 0Z" fill="#f3f8fd" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 7 h24 M6 12 h18 M6 17 h21" fill="none" stroke="#153556" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1331" y="415" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="10" font-weight="700"><tspan x="1331" y="415.0">Yanıt</tspan></text>
+<rect x="1201" y="486" width="104" height="66" rx="9" fill="url(#blue)" stroke="#153556" stroke-width="1.5"/>
+<text x="1253" y="514" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="700"><tspan x="1253" y="514.0">Gemini 3.8</tspan><tspan x="1253" y="529.99">Flash</tspan></text>
+<path d="M1305 519 H1318" fill="none" stroke="#b7801b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<g transform="translate(1319 509) scale(0.7)">
+<path d="M3 0 H33 Q37 0 37 4 V20 Q37 24 33 24 H15 L7 31 V24 H3 Q0 24 0 20 V4 Q0 0 3 0Z" fill="#f3f8fd" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 7 h24 M6 12 h18 M6 17 h21" fill="none" stroke="#153556" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1331" y="544" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="10" font-weight="700"><tspan x="1331" y="544.0">Yanıt</tspan></text>
+<rect x="1201" y="616" width="104" height="66" rx="9" fill="url(#teal)" stroke="#153556" stroke-width="1.5"/>
+<text x="1253" y="644" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="700"><tspan x="1253" y="644.0">DeepSeek</tspan><tspan x="1253" y="659.99">V4.1 Flash</tspan></text>
+<path d="M1305 649 H1318" fill="none" stroke="#b7801b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+<g transform="translate(1319 639) scale(0.7)">
+<path d="M3 0 H33 Q37 0 37 4 V20 Q37 24 33 24 H15 L7 31 V24 H3 Q0 24 0 20 V4 Q0 0 3 0Z" fill="#f3f8fd" stroke="#102943" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 7 h24 M6 12 h18 M6 17 h21" fill="none" stroke="#153556" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1331" y="674" text-anchor="middle" fill="#102943" font-family="Arial, sans-serif" font-size="10" font-weight="700"><tspan x="1331" y="674.0">Yanıt</tspan></text>
+<path d="M25 745 H1336" fill="none" stroke="#d6e3ee" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="27" y="767" text-anchor="start" fill="#102943" font-family="Arial, sans-serif" font-size="13" font-weight="700"><tspan x="27" y="767.0">Dizin bağlantıları</tspan></text>
+<path d="M156 762 H184" fill="none" stroke="#225da4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="192" y="767" text-anchor="start" fill="#102943" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="192" y="767.0">FAISS</tspan></text>
+<path d="M259 762 H287" fill="none" stroke="#006e7d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="295" y="767" text-anchor="start" fill="#102943" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="295" y="767.0">BM25</tspan></text>
+<text x="1335" y="767" text-anchor="end" fill="#102943" font-family="Arial, sans-serif" font-size="13" font-weight="400"><tspan x="1335" y="767.0">Ortak istem: bağlam, soru ve bağlam yetersizse bunu belirtme talimatı.</tspan></text>
+</svg>

@@ -1,0 +1,145 @@
+split,model,method,metric,replicate,observation_id,paper,question_id,state,score
+external_test,google/gemini-3.8-flash,hybrid,faithfulness,1,e5ad57a24d6c3a17d21c3d69314a13a9ccf75211f6d9afebbd0732d52d30d9bd,EXT-DETR,EXT-DETR::Q4,valid,0
+external_test,google/gemini-3.8-flash,hybrid,faithfulness,2,e5ad57a24d6c3a17d21c3d69314a13a9ccf75211f6d9afebbd0732d52d30d9bd,EXT-DETR,EXT-DETR::Q4,valid,0
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,faithfulness,1,03190c2be6024f746c1a7afb4e9a80d7128939f324360aab42008e823ea7a330,GPT-3,GPT-3::Q1,valid,0
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,faithfulness,2,03190c2be6024f746c1a7afb4e9a80d7128939f324360aab42008e823ea7a330,GPT-3,GPT-3::Q1,valid,0
+external_test,google/gemini-3.8-flash,dense,faithfulness,1,3eda3ed135568b5309097c0ce304eb49392ca217db18d75a427e290cb360a885,EXT-REALM,EXT-REALM::Q4,valid,0
+external_test,google/gemini-3.8-flash,dense,faithfulness,2,3eda3ed135568b5309097c0ce304eb49392ca217db18d75a427e290cb360a885,EXT-REALM,EXT-REALM::Q4,valid,0
+historical_test,google/gemini-3.8-flash,hybrid,faithfulness,1,80465fda8f1f2ba824f853991ca47582819b78603c3148dca8911a9ebc8f9ee5,GPT-3,GPT-3::Q1,valid,0
+historical_test,google/gemini-3.8-flash,hybrid,faithfulness,2,80465fda8f1f2ba824f853991ca47582819b78603c3148dca8911a9ebc8f9ee5,GPT-3,GPT-3::Q1,valid,0
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,faithfulness,1,3fcd076aa2aea3e1e9997af00866d7499fb39862b85f64051edc2397038086b2,EXT-MAMBA,EXT-MAMBA::Q3,valid,0.75
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,faithfulness,2,3fcd076aa2aea3e1e9997af00866d7499fb39862b85f64051edc2397038086b2,EXT-MAMBA,EXT-MAMBA::Q3,valid,0.75
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,faithfulness,1,662e847624acc70f2c352f7f802aaa45724cfd4a42ef310e99b73928151d5392,LoRA,LoRA::Q1,valid,0.777777777778
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,faithfulness,2,662e847624acc70f2c352f7f802aaa45724cfd4a42ef310e99b73928151d5392,LoRA,LoRA::Q1,valid,0.777777777778
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,faithfulness,1,22c41339aa533b40db73e52632791cf444a545b233310ee6d6f837ba9476fb09,EXT-DPO,EXT-DPO::Q1,valid,0.8
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,faithfulness,2,22c41339aa533b40db73e52632791cf444a545b233310ee6d6f837ba9476fb09,EXT-DPO,EXT-DPO::Q1,valid,0.8
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,faithfulness,1,4a730d299b67afa93082fd435ae516dee43f9dbb56664f7baaa65804995e12c7,LoRA,LoRA::Q1,valid,0.857142857143
+historical_test,meta-llama/llama-3.3-70b-instruct,dense,faithfulness,2,4a730d299b67afa93082fd435ae516dee43f9dbb56664f7baaa65804995e12c7,LoRA,LoRA::Q1,valid,0.857142857143
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,faithfulness,1,823fbc2a4c2e8d97cffbd39cd2398ea053a1ca746ddd846f55b9231ef2e6de89,EXT-W2V2,EXT-W2V2::Q2,valid,1
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,faithfulness,2,823fbc2a4c2e8d97cffbd39cd2398ea053a1ca746ddd846f55b9231ef2e6de89,EXT-W2V2,EXT-W2V2::Q2,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,faithfulness,1,eb2fd8432dd248b48debbbe68e375311a181d723b0e01f6efedcd6b15c199179,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,faithfulness,2,eb2fd8432dd248b48debbbe68e375311a181d723b0e01f6efedcd6b15c199179,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+external_test,google/gemini-3.8-flash,dense,faithfulness,1,66aec9b7389ede2dd822ead8ed7e9e75c65dce79aa9aa33f86249de2844b2860,EXT-GAT,EXT-GAT::Q5,valid,1
+external_test,google/gemini-3.8-flash,dense,faithfulness,2,66aec9b7389ede2dd822ead8ed7e9e75c65dce79aa9aa33f86249de2844b2860,EXT-GAT,EXT-GAT::Q5,valid,1
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,faithfulness,1,a933dffcdb85d908bdc2f8a55a7aff32f1117c47cd94aae7c2d6e90ee2076d36,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,faithfulness,2,a933dffcdb85d908bdc2f8a55a7aff32f1117c47cd94aae7c2d6e90ee2076d36,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+external_test,google/gemini-3.8-flash,hybrid_reranking,answer_relevancy,1,ac0e037967439402c1cc6fe5c75d0dd50f4918bb193ffe74d30ce31397227903,EXT-DETR,EXT-DETR::Q4,valid,0
+external_test,google/gemini-3.8-flash,hybrid_reranking,answer_relevancy,2,ac0e037967439402c1cc6fe5c75d0dd50f4918bb193ffe74d30ce31397227903,EXT-DETR,EXT-DETR::Q4,valid,0
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,answer_relevancy,1,58de2c0308594cea67ac1c2032dd60ad09aeb184b61e62a6d25f88b14a19c11b,GPT-3,GPT-3::Q1,valid,0
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,answer_relevancy,2,58de2c0308594cea67ac1c2032dd60ad09aeb184b61e62a6d25f88b14a19c11b,GPT-3,GPT-3::Q1,valid,0
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,answer_relevancy,1,ab40db31ce445e13d80de7c9b24d2a2315614ad58194cd2b86bd1c98d0763f99,EXT-GAT,EXT-GAT::Q5,valid,0.388744046331
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,answer_relevancy,2,ab40db31ce445e13d80de7c9b24d2a2315614ad58194cd2b86bd1c98d0763f99,EXT-GAT,EXT-GAT::Q5,valid,0.388744046331
+historical_test,google/gemini-3.8-flash,dense,answer_relevancy,1,1a6711579872673a5c0c8826ef495fb38ebf4305276d07e166e7718876e62ef8,LoRA,LoRA::Q2,valid,0
+historical_test,google/gemini-3.8-flash,dense,answer_relevancy,2,1a6711579872673a5c0c8826ef495fb38ebf4305276d07e166e7718876e62ef8,LoRA,LoRA::Q2,valid,0
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevancy,1,8ed2d1fbaf297078785cef02d1a21aa538530c91f62048d7dd9abf7b971eadd9,EXT-DPO,EXT-DPO::Q4,valid,0.835588113228
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevancy,2,8ed2d1fbaf297078785cef02d1a21aa538530c91f62048d7dd9abf7b971eadd9,EXT-DPO,EXT-DPO::Q4,valid,0.835588113228
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,answer_relevancy,1,431d0693ea0e380bc69306c32aa70df956109835751e4fbdf16a6af426c90a76,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,0.768439659223
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,answer_relevancy,2,431d0693ea0e380bc69306c32aa70df956109835751e4fbdf16a6af426c90a76,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,0.793439409242
+external_test,google/gemini-3.8-flash,hybrid,answer_relevancy,1,85b9262d183246de03c3697141b2d0f9f124ca33fa4ac6ee77f87acdf5bb2bb9,EXT-MAMBA,EXT-MAMBA::Q2,valid,0.701545506862
+external_test,google/gemini-3.8-flash,hybrid,answer_relevancy,2,85b9262d183246de03c3697141b2d0f9f124ca33fa4ac6ee77f87acdf5bb2bb9,EXT-MAMBA,EXT-MAMBA::Q2,valid,0.701545506862
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,answer_relevancy,1,a7e4a3a31b73b1bf0f6abdd4ade446963d7508a941c817acaa453aa9a288c6c3,LoRA,LoRA::Q4,valid,0.88014946496
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,answer_relevancy,2,a7e4a3a31b73b1bf0f6abdd4ade446963d7508a941c817acaa453aa9a288c6c3,LoRA,LoRA::Q4,valid,0.88014946496
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,answer_relevancy,1,4b64405e677980030ef496684894983631baa8162ae5ab939605f727e093ca54,EXT-REALM,EXT-REALM::Q3,valid,0.941120638547
+external_test,deepseek/deepseek-v4.1-flash-1017,dense,answer_relevancy,2,4b64405e677980030ef496684894983631baa8162ae5ab939605f727e093ca54,EXT-REALM,EXT-REALM::Q3,valid,0.941120638547
+historical_test,google/gemini-3.8-flash,hybrid,answer_relevancy,1,bf14d5447eb147a154e276e1f766e9705f54aa334e4f14d92c9d5e6c6c978ae8,GPT-3,GPT-3::Q2,valid,1
+historical_test,google/gemini-3.8-flash,hybrid,answer_relevancy,2,bf14d5447eb147a154e276e1f766e9705f54aa334e4f14d92c9d5e6c6c978ae8,GPT-3,GPT-3::Q2,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,dense,answer_relevancy,1,fb1a84fe3b2c8c72da6d7e3111cccb47cc6cc5f2933d33aaa231967881498d2a,EXT-W2V2,EXT-W2V2::Q4,valid,0.974194615736
+external_test,meta-llama/llama-3.3-70b-instruct,dense,answer_relevancy,2,fb1a84fe3b2c8c72da6d7e3111cccb47cc6cc5f2933d33aaa231967881498d2a,EXT-W2V2,EXT-W2V2::Q4,valid,0.974194615736
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevancy,1,3393043035e4593d078d95c0f5f8554578cdc7c41ae93fd95365c2f103f817ab,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,0.955036094667
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevancy,2,3393043035e4593d078d95c0f5f8554578cdc7c41ae93fd95365c2f103f817ab,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,0.955036094667
+external_test,,dense,context_recall,1,3cef448321da047068e209d92704979bc7adbf5ffb6ea96c62934d56a4b61d23,EXT-REALM,EXT-REALM::Q4,valid,0
+external_test,,dense,context_recall,2,3cef448321da047068e209d92704979bc7adbf5ffb6ea96c62934d56a4b61d23,EXT-REALM,EXT-REALM::Q4,valid,0
+historical_test,,hybrid_reranking,context_recall,1,30f2900832aa26d58fc6ab8454ef0c2cb0d46d5262beb486d21970dbcd842b2f,GPT-3,GPT-3::Q5,valid,0.333333333333
+historical_test,,hybrid_reranking,context_recall,2,30f2900832aa26d58fc6ab8454ef0c2cb0d46d5262beb486d21970dbcd842b2f,GPT-3,GPT-3::Q5,valid,0.333333333333
+external_test,,hybrid,context_recall,1,08f4190fec0b7283b3c71d60ef525ae3e7a6d52ef9cbc7d422bf363df078b760,EXT-REALM,EXT-REALM::Q4,valid,0
+external_test,,hybrid,context_recall,2,08f4190fec0b7283b3c71d60ef525ae3e7a6d52ef9cbc7d422bf363df078b760,EXT-REALM,EXT-REALM::Q4,valid,0
+historical_test,,hybrid,context_recall,1,14b06d0f766a4a8cf097b4e95c0e86e6332435b52e0982a3cc3d01db609782cd,GPT-3,GPT-3::Q1,valid,0.333333333333
+historical_test,,hybrid,context_recall,2,14b06d0f766a4a8cf097b4e95c0e86e6332435b52e0982a3cc3d01db609782cd,GPT-3,GPT-3::Q1,valid,0.333333333333
+historical_test,,dense,context_recall,1,168d584ab10aabf41a5c56dfa95df1d18eab0deea534f2c1ca542217db9a9363,LoRA,LoRA::Q5,valid,0.666666666667
+historical_test,,dense,context_recall,2,168d584ab10aabf41a5c56dfa95df1d18eab0deea534f2c1ca542217db9a9363,LoRA,LoRA::Q5,valid,0.666666666667
+external_test,,hybrid_reranking,context_recall,1,308af11825912d2af0f67f93aca54b6949a568b41397ecf857d7be5955ca0244,EXT-GAT,EXT-GAT::Q5,valid,0.5
+external_test,,hybrid_reranking,context_recall,2,308af11825912d2af0f67f93aca54b6949a568b41397ecf857d7be5955ca0244,EXT-GAT,EXT-GAT::Q5,valid,0.5
+historical_test,,hybrid,context_recall,1,dfb68699b31b06b2466071913694460d5d3a5fbe2c31aec12457c9a58e8d1a77,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+historical_test,,hybrid,context_recall,2,dfb68699b31b06b2466071913694460d5d3a5fbe2c31aec12457c9a58e8d1a77,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+external_test,,dense,context_recall,1,83e120f71e4161b7625b13352d5ac229820f06d63f4b582db50205d34523293c,EXT-GAT,EXT-GAT::Q5,valid,0.5
+external_test,,dense,context_recall,2,83e120f71e4161b7625b13352d5ac229820f06d63f4b582db50205d34523293c,EXT-GAT,EXT-GAT::Q5,valid,0.5
+external_test,,hybrid_reranking,context_recall,1,dbab734776f5f139e3a4e9d93b3e28f61896b46c6f51937e329d6d6af86f72fe,EXT-MAMBA,EXT-MAMBA::Q1,valid,1
+external_test,,hybrid_reranking,context_recall,2,dbab734776f5f139e3a4e9d93b3e28f61896b46c6f51937e329d6d6af86f72fe,EXT-MAMBA,EXT-MAMBA::Q1,valid,1
+historical_test,,hybrid,context_recall,1,0633e8e685b7774ba8c13b0b6cd33c718f33ff5c83095ee1737b9f41100e5da6,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,1
+historical_test,,hybrid,context_recall,2,0633e8e685b7774ba8c13b0b6cd33c718f33ff5c83095ee1737b9f41100e5da6,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,1
+external_test,,dense,context_recall,1,a79dadda724cb72696ecc7c05c0b60749863b65688e6ce2ad333c8057f52203c,EXT-DPO,EXT-DPO::Q4,valid,1
+external_test,,dense,context_recall,2,a79dadda724cb72696ecc7c05c0b60749863b65688e6ce2ad333c8057f52203c,EXT-DPO,EXT-DPO::Q4,valid,1
+historical_test,,hybrid_reranking,context_recall,1,720b21b02f1e0e303c745ff2476f2363b961e845631005467132df3031083451,LoRA,LoRA::Q4,valid,1
+historical_test,,hybrid_reranking,context_recall,2,720b21b02f1e0e303c745ff2476f2363b961e845631005467132df3031083451,LoRA,LoRA::Q4,valid,1
+external_test,google/gemini-3.8-flash,dense,groundedness,1,0a5327ab3a3ceb3e05f4b54dabb4c82acb8d57478d9bcedab40d44d61686032d,EXT-REALM,EXT-REALM::Q2,valid,1
+external_test,google/gemini-3.8-flash,dense,groundedness,2,0a5327ab3a3ceb3e05f4b54dabb4c82acb8d57478d9bcedab40d44d61686032d,EXT-REALM,EXT-REALM::Q2,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,groundedness,1,6eeeb0f97e436279746a07069bb06110116c362e8b9bb241aeb19f4f37835190,GPT-3,GPT-3::Q1,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,groundedness,2,6eeeb0f97e436279746a07069bb06110116c362e8b9bb241aeb19f4f37835190,GPT-3,GPT-3::Q1,valid,1
+external_test,google/gemini-3.8-flash,hybrid_reranking,groundedness,1,176aea184c1a4288466fd9391200215879be60f06638bbb5d2c55d153628a5d0,EXT-DETR,EXT-DETR::Q4,valid,1
+external_test,google/gemini-3.8-flash,hybrid_reranking,groundedness,2,176aea184c1a4288466fd9391200215879be60f06638bbb5d2c55d153628a5d0,EXT-DETR,EXT-DETR::Q4,valid,1
+historical_test,google/gemini-3.8-flash,hybrid,groundedness,1,d9c307ab5981cad8bf5d620c2bde2e1fec60adbf2fae7814fe5f0fc3917a5746,LoRA,LoRA::Q2,valid,0
+historical_test,google/gemini-3.8-flash,hybrid,groundedness,2,d9c307ab5981cad8bf5d620c2bde2e1fec60adbf2fae7814fe5f0fc3917a5746,LoRA,LoRA::Q2,valid,0
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,groundedness,1,24b4078a0d3a5a796e1c4debdcd2f953b9bc1f2e98046ea77cb9e00de77a1467,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,0.75
+historical_test,deepseek/deepseek-v4.1-flash-1017,dense,groundedness,2,24b4078a0d3a5a796e1c4debdcd2f953b9bc1f2e98046ea77cb9e00de77a1467,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,0.75
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,groundedness,1,0ca3dcfbf64cf2a3c8cd2490fa9ac01feb7bf3ab8475073047a5876c73872f36,EXT-MAMBA,EXT-MAMBA::Q2,valid,0.833333333333
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,groundedness,2,0ca3dcfbf64cf2a3c8cd2490fa9ac01feb7bf3ab8475073047a5876c73872f36,EXT-MAMBA,EXT-MAMBA::Q2,valid,0.833333333333
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,groundedness,1,d0e6bdf78cb679807a3542dc3befb29c98426d068e25e31ef031d9bdd4dc4007,GPT-3,GPT-3::Q1,valid,1
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,groundedness,2,d0e6bdf78cb679807a3542dc3befb29c98426d068e25e31ef031d9bdd4dc4007,GPT-3,GPT-3::Q1,valid,0.666666666667
+external_test,meta-llama/llama-3.3-70b-instruct,dense,groundedness,1,0cd372b012af6ca7687688beb84f7641c4ff93029e80e3d45c061a3c0dc7df80,EXT-REALM,EXT-REALM::Q4,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,dense,groundedness,2,0cd372b012af6ca7687688beb84f7641c4ff93029e80e3d45c061a3c0dc7df80,EXT-REALM,EXT-REALM::Q4,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,groundedness,1,81a85cdbacc96721044af530fd776d3ea46535a2df1a1cc661dd799bc1d5cd9a,EXT-DPO,EXT-DPO::Q3,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,groundedness,2,81a85cdbacc96721044af530fd776d3ea46535a2df1a1cc661dd799bc1d5cd9a,EXT-DPO,EXT-DPO::Q3,valid,1
+historical_test,google/gemini-3.8-flash,hybrid,groundedness,1,3ce325867a2173824080c9dbc3a27a5ab00d5f6ca722da522d71ee9b02861d68,LoRA,LoRA::Q1,valid,1
+historical_test,google/gemini-3.8-flash,hybrid,groundedness,2,3ce325867a2173824080c9dbc3a27a5ab00d5f6ca722da522d71ee9b02861d68,LoRA,LoRA::Q1,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,dense,groundedness,1,d6218b7c06421a0c7e4623fa89d7b58b7c62855618a8212ac2afa4f9f64b2c0b,EXT-W2V2,EXT-W2V2::Q3,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,dense,groundedness,2,d6218b7c06421a0c7e4623fa89d7b58b7c62855618a8212ac2afa4f9f64b2c0b,EXT-W2V2,EXT-W2V2::Q3,valid,1
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,groundedness,1,78c76a2a8c373ad8fc22486ccf4633d5f652d15b837c8f70417a88398526ba73,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,groundedness,2,78c76a2a8c373ad8fc22486ccf4633d5f652d15b837c8f70417a88398526ba73,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,1
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,answer_relevance,1,b8299b460225b073b760c17f049c8d1329dce5231d19c6a5c22e3af7a29a9fd4,EXT-GAT,EXT-GAT::Q3,valid,0.666666666667
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid,answer_relevance,2,b8299b460225b073b760c17f049c8d1329dce5231d19c6a5c22e3af7a29a9fd4,EXT-GAT,EXT-GAT::Q3,valid,0.666666666667
+historical_test,google/gemini-3.8-flash,dense,answer_relevance,1,c51662a15a102776b20475aca334738611333c0d9b4c40cc6af184f5b0d19d32,LoRA,LoRA::Q2,valid,0
+historical_test,google/gemini-3.8-flash,dense,answer_relevance,2,c51662a15a102776b20475aca334738611333c0d9b4c40cc6af184f5b0d19d32,LoRA,LoRA::Q2,valid,0
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,answer_relevance,1,78647bd5a7331f58b9027823ee604a710162b9e8307d060f3ff0c40e7d30fb60,EXT-GAT,EXT-GAT::Q3,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,answer_relevance,2,78647bd5a7331f58b9027823ee604a710162b9e8307d060f3ff0c40e7d30fb60,EXT-GAT,EXT-GAT::Q3,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,answer_relevance,1,fe80b37feedc879bff116828e13fd5b3906b020a595fed7ab37588ef7dcc3bd9,GPT-3,GPT-3::Q1,valid,0
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid,answer_relevance,2,fe80b37feedc879bff116828e13fd5b3906b020a595fed7ab37588ef7dcc3bd9,GPT-3,GPT-3::Q1,valid,0
+external_test,google/gemini-3.8-flash,dense,answer_relevance,1,d528f0255d6f6f5fc90a853b4741d4adf81c20ba81cff594940b05cdb3b90035,EXT-MAMBA,EXT-MAMBA::Q3,valid,0.666666666667
+external_test,google/gemini-3.8-flash,dense,answer_relevance,2,d528f0255d6f6f5fc90a853b4741d4adf81c20ba81cff594940b05cdb3b90035,EXT-MAMBA,EXT-MAMBA::Q3,valid,0.666666666667
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevance,1,b0f6d2b5b51721c821a4f94fe18b092e68596057dc7d052c57ed0c528a2eeef3,GPT-3,GPT-3::Q1,valid,0.666666666667
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevance,2,b0f6d2b5b51721c821a4f94fe18b092e68596057dc7d052c57ed0c528a2eeef3,GPT-3,GPT-3::Q1,valid,0.666666666667
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevance,1,94bad8ff3f4b59867724b08dbc19644ddd43fc1d15ab7361ff26a8f1f806c94a,EXT-DETR,EXT-DETR::Q4,valid,0.666666666667
+external_test,deepseek/deepseek-v4.1-flash-1017,hybrid_reranking,answer_relevance,2,94bad8ff3f4b59867724b08dbc19644ddd43fc1d15ab7361ff26a8f1f806c94a,EXT-DETR,EXT-DETR::Q4,valid,1
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,answer_relevance,1,bd86ceeebb14187cf48ec47255acada135225b3703a38550197daacbc10aa53b,GPT-3,GPT-3::Q1,valid,0.666666666667
+historical_test,deepseek/deepseek-v4.1-flash-1017,hybrid,answer_relevance,2,bd86ceeebb14187cf48ec47255acada135225b3703a38550197daacbc10aa53b,GPT-3,GPT-3::Q1,valid,0.666666666667
+external_test,meta-llama/llama-3.3-70b-instruct,dense,answer_relevance,1,2b9cc3af3dd83f686c7504adf3f115b3654f59b54ea66d8194d9e3c2d586b23b,EXT-DPO,EXT-DPO::Q1,valid,1
+external_test,meta-llama/llama-3.3-70b-instruct,dense,answer_relevance,2,2b9cc3af3dd83f686c7504adf3f115b3654f59b54ea66d8194d9e3c2d586b23b,EXT-DPO,EXT-DPO::Q1,valid,1
+historical_test,google/gemini-3.8-flash,hybrid,answer_relevance,1,1a1e2aeb8907755befb47a2dfc1058de87d69004bb776a3b563b7015c2000307,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,1
+historical_test,google/gemini-3.8-flash,hybrid,answer_relevance,2,1a1e2aeb8907755befb47a2dfc1058de87d69004bb776a3b563b7015c2000307,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,1
+external_test,google/gemini-3.8-flash,dense,answer_relevance,1,6b1035bf05b3b9ee5865f57c25dde388c9cef5169236000ef746f29ba5f3ae5e,EXT-W2V2,EXT-W2V2::Q3,valid,1
+external_test,google/gemini-3.8-flash,dense,answer_relevance,2,6b1035bf05b3b9ee5865f57c25dde388c9cef5169236000ef746f29ba5f3ae5e,EXT-W2V2,EXT-W2V2::Q3,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,answer_relevance,1,6b0237a912e628922cb6bf48dfbb74be887e42b2a7e4d0363c458a4defc250bd,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,1
+historical_test,meta-llama/llama-3.3-70b-instruct,hybrid_reranking,answer_relevance,2,6b0237a912e628922cb6bf48dfbb74be887e42b2a7e4d0363c458a4defc250bd,Generative Adversarial Nets,Generative Adversarial Nets::Q1,valid,1
+external_test,,dense,context_relevance,1,d67fb43cb2c02714d63eaf76153911b26bd8caeccff445d4cea5c58862ffea7d,EXT-DPO,EXT-DPO::Q3,valid,0.208333333333
+external_test,,dense,context_relevance,2,d67fb43cb2c02714d63eaf76153911b26bd8caeccff445d4cea5c58862ffea7d,EXT-DPO,EXT-DPO::Q3,valid,0.375
+historical_test,,hybrid,context_relevance,1,1919c91efa03d7b1ca4d0fac77de51182ec235114ba46f2dacd7ff92c22ec9a9,LoRA,LoRA::Q2,valid,0.458333333333
+historical_test,,hybrid,context_relevance,2,1919c91efa03d7b1ca4d0fac77de51182ec235114ba46f2dacd7ff92c22ec9a9,LoRA,LoRA::Q2,valid,0.458333333333
+external_test,,hybrid_reranking,context_relevance,1,2fec3de1a16e5c561ab1b792bfe04323293072b630c6e092f9b30b590973518f,EXT-W2V2,EXT-W2V2::Q5,valid,0.458333333333
+external_test,,hybrid_reranking,context_relevance,2,2fec3de1a16e5c561ab1b792bfe04323293072b630c6e092f9b30b590973518f,EXT-W2V2,EXT-W2V2::Q5,valid,0.416666666667
+historical_test,,dense,context_relevance,1,053654cd1f5d11ea5d52b15f2b86fee3dae5bd9de4d79fd7f9bbb90ca12f3f89,GPT-3,GPT-3::Q2,valid,0.416666666667
+historical_test,,dense,context_relevance,2,053654cd1f5d11ea5d52b15f2b86fee3dae5bd9de4d79fd7f9bbb90ca12f3f89,GPT-3,GPT-3::Q2,valid,0.375
+external_test,,hybrid,context_relevance,1,6ee61e516b9e515c6a90bba494808217220b9d69731658f6639e453cc91a82ab,EXT-DETR,EXT-DETR::Q1,valid,0.666666666667
+external_test,,hybrid,context_relevance,2,6ee61e516b9e515c6a90bba494808217220b9d69731658f6639e453cc91a82ab,EXT-DETR,EXT-DETR::Q1,valid,0.708333333333
+historical_test,,hybrid_reranking,context_relevance,1,a955c7aff94fdae6800542eb416ce4aaaffefd8d1e5ba3ae1bb2ef9ea338f810,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,0.708333333333
+historical_test,,hybrid_reranking,context_relevance,2,a955c7aff94fdae6800542eb416ce4aaaffefd8d1e5ba3ae1bb2ef9ea338f810,Generative Adversarial Nets,Generative Adversarial Nets::Q5,valid,0.791666666667
+external_test,,dense,context_relevance,1,d03ee312d28382eca72bd85e481c6103292a264db6a28e0d0822e108b357feb5,EXT-MAMBA,EXT-MAMBA::Q3,valid,0.708333333333
+external_test,,dense,context_relevance,2,d03ee312d28382eca72bd85e481c6103292a264db6a28e0d0822e108b357feb5,EXT-MAMBA,EXT-MAMBA::Q3,valid,0.708333333333
+historical_test,,hybrid,context_relevance,1,0317808882176c482d2d64626791d41394e481ddd3aeb23ffb8a2da841fe473a,GPT-3,GPT-3::Q4,valid,0.708333333333
+historical_test,,hybrid,context_relevance,2,0317808882176c482d2d64626791d41394e481ddd3aeb23ffb8a2da841fe473a,GPT-3,GPT-3::Q4,valid,0.708333333333
+external_test,,hybrid_reranking,context_relevance,1,946cc878dd18f15ee27c110799ca17d32603707e3717a3accba6eacd76182dc0,EXT-W2V2,EXT-W2V2::Q4,valid,0.958333333333
+external_test,,hybrid_reranking,context_relevance,2,946cc878dd18f15ee27c110799ca17d32603707e3717a3accba6eacd76182dc0,EXT-W2V2,EXT-W2V2::Q4,valid,0.916666666667
+external_test,,hybrid,context_relevance,1,b9f0ce706d8a96aae825a9be1db450e436af8c3f8055ddafdbac1401c9aff6e7,EXT-W2V2,EXT-W2V2::Q4,valid,0.875
+external_test,,hybrid,context_relevance,2,b9f0ce706d8a96aae825a9be1db450e436af8c3f8055ddafdbac1401c9aff6e7,EXT-W2V2,EXT-W2V2::Q4,valid,0.916666666667
+external_test,,dense,context_relevance,1,36e6448de936ab4b7032011b13d352d2313cb06d440304c32698c2d57f6deaf7,EXT-W2V2,EXT-W2V2::Q4,valid,0.875
+external_test,,dense,context_relevance,2,36e6448de936ab4b7032011b13d352d2313cb06d440304c32698c2d57f6deaf7,EXT-W2V2,EXT-W2V2::Q4,valid,0.916666666667
+historical_test,,hybrid_reranking,context_relevance,1,2bfd6c171b9786d355aa8fad8c685d2f255e038ee3c37f0378d93fbee98369e3,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,0.666666666667
+historical_test,,hybrid_reranking,context_relevance,2,2bfd6c171b9786d355aa8fad8c685d2f255e038ee3c37f0378d93fbee98369e3,Generative Adversarial Nets,Generative Adversarial Nets::Q4,valid,0.666666666667

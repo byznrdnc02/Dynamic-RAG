@@ -1,0 +1,17 @@
+{
+  "name": "rerank_keywords_6",
+  "settings": {
+    "technical": 0.14,
+    "keyword": 0.72,
+    "rerank_min_keywords": 6,
+    "rerank_min_rules": 1
+  },
+  "reference": "rules-v2",
+  "feature_and_rule_sources": {
+    "router/legacy.py": "f2403c53342296d004e20f5c7c69bb0b3386e3ceb9550985e22c5287270cc521",
+    "router/study.py": "d8e84f7086631aa2b25c20d36de920d4d7431e45f9c7feddb6618b15ff4d2cae",
+    "router/decision.py": "38de5f968e7cc2a0682d5d24eaea0cb991389b75e13d1cf95542636c47f1ea67"
+  },
+  "archival_candidate_sha256": "736b75340d2b0d4d08eb0fbac1492b3a65b2fcc2cc34b72626e8b21613446b50",
+  "archival_execution_sha256": "1c22d452b827c759d149c9cb66ae12e399d5310eaaed6413ad0162749f4acdc3"
+}

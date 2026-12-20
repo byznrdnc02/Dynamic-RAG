@@ -1,0 +1,71 @@
+{
+  "google/gemini-3.8-flash": {
+    "tag": "google-ai-studio",
+    "provider": "Google AI Studio",
+    "params": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "seed",
+      "response_format",
+      "structured_outputs",
+      "tool_choice",
+      "tools",
+      "reasoning_effort"
+    ],
+    "input": 7.5e-07,
+    "output": 3.75e-06
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "tag": "deepinfra/turbo",
+    "provider": "DeepInfra",
+    "params": [
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "stop",
+      "frequency_penalty",
+      "presence_penalty",
+      "repetition_penalty",
+      "top_k",
+      "seed",
+      "min_p",
+      "tools",
+      "tool_choice",
+      "logit_bias",
+      "response_format",
+      "structured_outputs"
+    ],
+    "input": 1e-07,
+    "output": 3.2e-07
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+    "tag": "deepinfra/fp8",
+    "provider": "DeepInfra",
+    "params": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "stop",
+      "frequency_penalty",
+      "presence_penalty",
+      "repetition_penalty",
+      "top_k",
+      "seed",
+      "min_p",
+      "logit_bias",
+      "response_format",
+      "structured_outputs",
+      "tools",
+      "tool_choice",
+      "strict_tool_schemas",
+      "reasoning_effort"
+    ],
+    "input": 9.8e-08,
+    "output": 2.94e-07
+  }
+}

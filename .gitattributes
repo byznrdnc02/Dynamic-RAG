@@ -1,0 +1,2 @@
+# Archive hashes refer to byte content. Disable EOL rewriting when cloning.
+* -text

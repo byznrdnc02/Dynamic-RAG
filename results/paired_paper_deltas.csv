@@ -1,0 +1,883 @@
+split,metric,comparison,paper,n,mean_delta
+train,faithfulness,always_dense,Adam,15,0
+train,faithfulness,always_dense,Attention Is All You Need,15,0
+train,faithfulness,always_dense,BART,15,-0.164285714286
+train,faithfulness,always_dense,Chain-of-Thought Prompting,15,-0.0133333333333
+train,faithfulness,always_dense,ResNet,15,0
+train,faithfulness,always_dense,Retrieval-Augmented Generation,15,0
+train,faithfulness,always_dense,Toolformer,15,0
+train,faithfulness,always_dense,U-Net,15,0
+train,faithfulness,always_dense,Word2Vec,15,0
+train,faithfulness,always_hybrid,Adam,15,-0.0438095238095
+train,faithfulness,always_hybrid,Attention Is All You Need,15,-0.0166666666667
+train,faithfulness,always_hybrid,BART,15,0.0190476190476
+train,faithfulness,always_hybrid,Chain-of-Thought Prompting,15,0.018253968254
+train,faithfulness,always_hybrid,ResNet,15,-0.0411111111111
+train,faithfulness,always_hybrid,Retrieval-Augmented Generation,15,0.00952380952381
+train,faithfulness,always_hybrid,Toolformer,15,0.0533333333333
+train,faithfulness,always_hybrid,U-Net,15,0.062962962963
+train,faithfulness,always_hybrid,Word2Vec,15,-0.0333333333333
+train,faithfulness,always_hybrid_reranking,Adam,15,0.0305555555556
+train,faithfulness,always_hybrid_reranking,Attention Is All You Need,15,0.02
+train,faithfulness,always_hybrid_reranking,BART,15,-0.116666666667
+train,faithfulness,always_hybrid_reranking,Chain-of-Thought Prompting,15,-0.0411111111111
+train,faithfulness,always_hybrid_reranking,ResNet,15,-0.0522222222222
+train,faithfulness,always_hybrid_reranking,Retrieval-Augmented Generation,15,0.0111111111111
+train,faithfulness,always_hybrid_reranking,Toolformer,15,0.0616666666667
+train,faithfulness,always_hybrid_reranking,U-Net,15,0.00222222222222
+train,faithfulness,always_hybrid_reranking,Word2Vec,15,0.02
+train,faithfulness,rules-v2,Adam,15,0
+train,faithfulness,rules-v2,Attention Is All You Need,15,0
+train,faithfulness,rules-v2,BART,15,0
+train,faithfulness,rules-v2,Chain-of-Thought Prompting,15,0
+train,faithfulness,rules-v2,ResNet,15,0
+train,faithfulness,rules-v2,Retrieval-Augmented Generation,15,0.0111111111111
+train,faithfulness,rules-v2,Toolformer,15,0
+train,faithfulness,rules-v2,U-Net,15,0
+train,faithfulness,rules-v2,Word2Vec,15,0
+train,faithfulness,uniform_random,Adam,15,-0.00441798941799
+train,faithfulness,uniform_random,Attention Is All You Need,15,0.00111111111111
+train,faithfulness,uniform_random,BART,15,-0.0873015873016
+train,faithfulness,uniform_random,Chain-of-Thought Prompting,15,-0.0120634920635
+train,faithfulness,uniform_random,ResNet,15,-0.0311111111111
+train,faithfulness,uniform_random,Retrieval-Augmented Generation,15,0.00687830687831
+train,faithfulness,uniform_random,Toolformer,15,0.0383333333333
+train,faithfulness,uniform_random,U-Net,15,0.0217283950617
+train,faithfulness,uniform_random,Word2Vec,15,-0.00444444444444
+train,faithfulness,matched_random_dynamic,Adam,15,-0.00681481481481
+train,faithfulness,matched_random_dynamic,Attention Is All You Need,15,-0.00259259259259
+train,faithfulness,matched_random_dynamic,BART,15,-0.135767195767
+train,faithfulness,matched_random_dynamic,Chain-of-Thought Prompting,15,-0.00841975308642
+train,faithfulness,matched_random_dynamic,ResNet,15,-0.0063950617284
+train,faithfulness,matched_random_dynamic,Retrieval-Augmented Generation,15,0.00148148148148
+train,faithfulness,matched_random_dynamic,Toolformer,15,0.0082962962963
+train,faithfulness,matched_random_dynamic,U-Net,15,0.00979423868313
+train,faithfulness,matched_random_dynamic,Word2Vec,15,-0.00518518518519
+train,faithfulness,matched_random_rules_v2,Adam,15,-0.00312522045855
+train,faithfulness,matched_random_rules_v2,Attention Is All You Need,15,-0.000444444444444
+train,faithfulness,matched_random_rules_v2,BART,15,-0.135608465608
+train,faithfulness,matched_random_rules_v2,Chain-of-Thought Prompting,15,-0.0115908289242
+train,faithfulness,matched_random_rules_v2,ResNet,15,-0.0101234567901
+train,faithfulness,matched_random_rules_v2,Retrieval-Augmented Generation,15,0.00225749559083
+train,faithfulness,matched_random_rules_v2,Toolformer,15,0.0125925925926
+train,faithfulness,matched_random_rules_v2,U-Net,15,0.00859259259259
+train,faithfulness,matched_random_rules_v2,Word2Vec,15,-0.00266666666667
+train,answer_relevancy,always_dense,Adam,15,0
+train,answer_relevancy,always_dense,Attention Is All You Need,15,0
+train,answer_relevancy,always_dense,BART,15,-0.143930493748
+train,answer_relevancy,always_dense,Chain-of-Thought Prompting,15,0.010486506837
+train,answer_relevancy,always_dense,ResNet,15,0
+train,answer_relevancy,always_dense,Retrieval-Augmented Generation,15,-0.0153069033545
+train,answer_relevancy,always_dense,Toolformer,15,0
+train,answer_relevancy,always_dense,U-Net,15,0
+train,answer_relevancy,always_dense,Word2Vec,15,-0.0132180006124
+train,answer_relevancy,always_hybrid,Adam,15,0.0111769204102
+train,answer_relevancy,always_hybrid,Attention Is All You Need,15,-0.01265156692
+train,answer_relevancy,always_hybrid,BART,15,-0.00763100349454
+train,answer_relevancy,always_hybrid,Chain-of-Thought Prompting,15,0.0280891091855
+train,answer_relevancy,always_hybrid,ResNet,15,-0.0249247370777
+train,answer_relevancy,always_hybrid,Retrieval-Augmented Generation,15,-0.0408042297071
+train,answer_relevancy,always_hybrid,Toolformer,15,0.112444824456
+train,answer_relevancy,always_hybrid,U-Net,15,-0.0398656044026
+train,answer_relevancy,always_hybrid,Word2Vec,15,-0.0977495260653
+train,answer_relevancy,always_hybrid_reranking,Adam,15,-0.00919257734291
+train,answer_relevancy,always_hybrid_reranking,Attention Is All You Need,15,0.013842913343
+train,answer_relevancy,always_hybrid_reranking,BART,15,-0.0866056482574
+train,answer_relevancy,always_hybrid_reranking,Chain-of-Thought Prompting,15,-0.00153967936613
+train,answer_relevancy,always_hybrid_reranking,ResNet,15,-0.0181379029691
+train,answer_relevancy,always_hybrid_reranking,Retrieval-Augmented Generation,15,-0.0245838103718
+train,answer_relevancy,always_hybrid_reranking,Toolformer,15,0.154343061814
+train,answer_relevancy,always_hybrid_reranking,U-Net,15,0.128890937811
+train,answer_relevancy,always_hybrid_reranking,Word2Vec,15,-0.0139820318726
+train,answer_relevancy,rules-v2,Adam,15,0
+train,answer_relevancy,rules-v2,Attention Is All You Need,15,-0.0034063747645
+train,answer_relevancy,rules-v2,BART,15,0
+train,answer_relevancy,rules-v2,Chain-of-Thought Prompting,15,0
+train,answer_relevancy,rules-v2,ResNet,15,0
+train,answer_relevancy,rules-v2,Retrieval-Augmented Generation,15,-0.0238958449198
+train,answer_relevancy,rules-v2,Toolformer,15,0
+train,answer_relevancy,rules-v2,U-Net,15,0.0089101662365
+train,answer_relevancy,rules-v2,Word2Vec,15,-0.0129091544258
+train,answer_relevancy,uniform_random,Adam,15,0.00066144768911
+train,answer_relevancy,uniform_random,Attention Is All You Need,15,0.000397115474352
+train,answer_relevancy,uniform_random,BART,15,-0.0793890484998
+train,answer_relevancy,uniform_random,Chain-of-Thought Prompting,15,0.0123453122188
+train,answer_relevancy,uniform_random,ResNet,15,-0.0143542133489
+train,answer_relevancy,uniform_random,Retrieval-Augmented Generation,15,-0.0268983144778
+train,answer_relevancy,uniform_random,Toolformer,15,0.0889292954235
+train,answer_relevancy,uniform_random,U-Net,15,0.0296751111361
+train,answer_relevancy,uniform_random,Word2Vec,15,-0.0416498528501
+train,answer_relevancy,matched_random_dynamic,Adam,15,0.00173863206382
+train,answer_relevancy,matched_random_dynamic,Attention Is All You Need,15,-0.00196802152089
+train,answer_relevancy,matched_random_dynamic,BART,15,-0.122728350819
+train,answer_relevancy,matched_random_dynamic,Chain-of-Thought Prompting,15,0.0132246894245
+train,answer_relevancy,matched_random_dynamic,ResNet,15,-0.0038771813232
+train,answer_relevancy,matched_random_dynamic,Retrieval-Augmented Generation,15,-0.0192731541204
+train,answer_relevancy,matched_random_dynamic,Toolformer,15,0.0174914171377
+train,answer_relevancy,matched_random_dynamic,U-Net,15,-0.0062013162404
+train,answer_relevancy,matched_random_dynamic,Word2Vec,15,-0.0263673490162
+train,answer_relevancy,matched_random_rules_v2,Adam,15,0.000673138068662
+train,answer_relevancy,matched_random_rules_v2,Attention Is All You Need,15,-0.000456394403283
+train,answer_relevancy,matched_random_rules_v2,BART,15,-0.120661686559
+train,answer_relevancy,matched_random_rules_v2,Chain-of-Thought Prompting,15,0.0117645261543
+train,answer_relevancy,matched_random_rules_v2,ResNet,15,-0.00493555631873
+train,answer_relevancy,matched_random_rules_v2,Retrieval-Augmented Generation,15,-0.0195311608253
+train,answer_relevancy,matched_random_rules_v2,Toolformer,15,0.0287120265332
+train,answer_relevancy,matched_random_rules_v2,U-Net,15,0.00614155832951
+train,answer_relevancy,matched_random_rules_v2,Word2Vec,15,-0.0245567845626
+train,context_recall,always_dense,Adam,5,0
+train,context_recall,always_dense,Attention Is All You Need,5,0
+train,context_recall,always_dense,BART,5,0
+train,context_recall,always_dense,Chain-of-Thought Prompting,5,0
+train,context_recall,always_dense,ResNet,5,0
+train,context_recall,always_dense,Retrieval-Augmented Generation,5,0
+train,context_recall,always_dense,Toolformer,5,0
+train,context_recall,always_dense,U-Net,5,0
+train,context_recall,always_dense,Word2Vec,5,0
+train,context_recall,always_hybrid,Adam,5,0
+train,context_recall,always_hybrid,Attention Is All You Need,5,0
+train,context_recall,always_hybrid,BART,5,0.1
+train,context_recall,always_hybrid,Chain-of-Thought Prompting,5,0
+train,context_recall,always_hybrid,ResNet,5,0
+train,context_recall,always_hybrid,Retrieval-Augmented Generation,5,0
+train,context_recall,always_hybrid,Toolformer,5,0
+train,context_recall,always_hybrid,U-Net,5,0
+train,context_recall,always_hybrid,Word2Vec,5,0
+train,context_recall,always_hybrid_reranking,Adam,5,0
+train,context_recall,always_hybrid_reranking,Attention Is All You Need,5,0
+train,context_recall,always_hybrid_reranking,BART,5,-0.0666666666667
+train,context_recall,always_hybrid_reranking,Chain-of-Thought Prompting,5,0
+train,context_recall,always_hybrid_reranking,ResNet,5,0.0666666666667
+train,context_recall,always_hybrid_reranking,Retrieval-Augmented Generation,5,0
+train,context_recall,always_hybrid_reranking,Toolformer,5,0
+train,context_recall,always_hybrid_reranking,U-Net,5,0
+train,context_recall,always_hybrid_reranking,Word2Vec,5,0
+train,context_recall,rules-v2,Adam,5,0
+train,context_recall,rules-v2,Attention Is All You Need,5,0
+train,context_recall,rules-v2,BART,5,0
+train,context_recall,rules-v2,Chain-of-Thought Prompting,5,0
+train,context_recall,rules-v2,ResNet,5,0
+train,context_recall,rules-v2,Retrieval-Augmented Generation,5,0
+train,context_recall,rules-v2,Toolformer,5,0
+train,context_recall,rules-v2,U-Net,5,0
+train,context_recall,rules-v2,Word2Vec,5,0
+train,context_recall,uniform_random,Adam,5,0
+train,context_recall,uniform_random,Attention Is All You Need,5,0
+train,context_recall,uniform_random,BART,5,0.0111111111111
+train,context_recall,uniform_random,Chain-of-Thought Prompting,5,0
+train,context_recall,uniform_random,ResNet,5,0.0222222222222
+train,context_recall,uniform_random,Retrieval-Augmented Generation,5,0
+train,context_recall,uniform_random,Toolformer,5,0
+train,context_recall,uniform_random,U-Net,5,0
+train,context_recall,uniform_random,Word2Vec,5,0
+train,context_recall,matched_random_dynamic,Adam,5,0
+train,context_recall,matched_random_dynamic,Attention Is All You Need,5,0
+train,context_recall,matched_random_dynamic,BART,5,0.0155555555556
+train,context_recall,matched_random_dynamic,Chain-of-Thought Prompting,5,0
+train,context_recall,matched_random_dynamic,ResNet,5,0
+train,context_recall,matched_random_dynamic,Retrieval-Augmented Generation,5,0
+train,context_recall,matched_random_dynamic,Toolformer,5,0
+train,context_recall,matched_random_dynamic,U-Net,5,0
+train,context_recall,matched_random_dynamic,Word2Vec,5,0
+train,context_recall,matched_random_rules_v2,Adam,5,0
+train,context_recall,matched_random_rules_v2,Attention Is All You Need,5,0
+train,context_recall,matched_random_rules_v2,BART,5,0.00740740740741
+train,context_recall,matched_random_rules_v2,Chain-of-Thought Prompting,5,0
+train,context_recall,matched_random_rules_v2,ResNet,5,0.00592592592593
+train,context_recall,matched_random_rules_v2,Retrieval-Augmented Generation,5,0
+train,context_recall,matched_random_rules_v2,Toolformer,5,0
+train,context_recall,matched_random_rules_v2,U-Net,5,0
+train,context_recall,matched_random_rules_v2,Word2Vec,5,0
+train,groundedness,always_dense,Adam,14,0
+train,groundedness,always_dense,Attention Is All You Need,15,0
+train,groundedness,always_dense,BART,15,-0.0666666666667
+train,groundedness,always_dense,Chain-of-Thought Prompting,15,0
+train,groundedness,always_dense,ResNet,15,0
+train,groundedness,always_dense,Retrieval-Augmented Generation,15,0
+train,groundedness,always_dense,Toolformer,15,0
+train,groundedness,always_dense,U-Net,15,0
+train,groundedness,always_dense,Word2Vec,15,0
+train,groundedness,always_hybrid,Adam,13,0.0769230769231
+train,groundedness,always_hybrid,Attention Is All You Need,15,0
+train,groundedness,always_hybrid,BART,15,0
+train,groundedness,always_hybrid,Chain-of-Thought Prompting,15,0
+train,groundedness,always_hybrid,ResNet,15,0
+train,groundedness,always_hybrid,Retrieval-Augmented Generation,15,0
+train,groundedness,always_hybrid,Toolformer,15,0.0444444444444
+train,groundedness,always_hybrid,U-Net,15,0
+train,groundedness,always_hybrid,Word2Vec,15,-0.0666666666667
+train,groundedness,always_hybrid_reranking,Adam,14,0.0178571428571
+train,groundedness,always_hybrid_reranking,Attention Is All You Need,15,0
+train,groundedness,always_hybrid_reranking,BART,15,0.00740740740741
+train,groundedness,always_hybrid_reranking,Chain-of-Thought Prompting,15,0
+train,groundedness,always_hybrid_reranking,ResNet,15,0
+train,groundedness,always_hybrid_reranking,Retrieval-Augmented Generation,15,0
+train,groundedness,always_hybrid_reranking,Toolformer,15,-0.0222222222222
+train,groundedness,always_hybrid_reranking,U-Net,15,0.0666666666667
+train,groundedness,always_hybrid_reranking,Word2Vec,15,0
+train,groundedness,rules-v2,Adam,14,0
+train,groundedness,rules-v2,Attention Is All You Need,15,0
+train,groundedness,rules-v2,BART,15,0
+train,groundedness,rules-v2,Chain-of-Thought Prompting,15,0
+train,groundedness,rules-v2,ResNet,15,0
+train,groundedness,rules-v2,Retrieval-Augmented Generation,15,0
+train,groundedness,rules-v2,Toolformer,15,0
+train,groundedness,rules-v2,U-Net,15,0
+train,groundedness,rules-v2,Word2Vec,15,0
+train,groundedness,uniform_random,Adam,13,0.0320512820513
+train,groundedness,uniform_random,Attention Is All You Need,15,0
+train,groundedness,uniform_random,BART,15,-0.0197530864198
+train,groundedness,uniform_random,Chain-of-Thought Prompting,15,0
+train,groundedness,uniform_random,ResNet,15,0
+train,groundedness,uniform_random,Retrieval-Augmented Generation,15,0
+train,groundedness,uniform_random,Toolformer,15,0.00740740740741
+train,groundedness,uniform_random,U-Net,15,0.0222222222222
+train,groundedness,uniform_random,Word2Vec,15,-0.0222222222222
+train,groundedness,matched_random_dynamic,Adam,13,0.0119658119658
+train,groundedness,matched_random_dynamic,Attention Is All You Need,15,0
+train,groundedness,matched_random_dynamic,BART,15,-0.0562962962963
+train,groundedness,matched_random_dynamic,Chain-of-Thought Prompting,15,0
+train,groundedness,matched_random_dynamic,ResNet,15,0
+train,groundedness,matched_random_dynamic,Retrieval-Augmented Generation,15,0
+train,groundedness,matched_random_dynamic,Toolformer,15,0.00691358024691
+train,groundedness,matched_random_dynamic,U-Net,15,0
+train,groundedness,matched_random_dynamic,Word2Vec,15,-0.0103703703704
+train,groundedness,matched_random_rules_v2,Adam,13,0.0119658119658
+train,groundedness,matched_random_rules_v2,Attention Is All You Need,15,0
+train,groundedness,matched_random_rules_v2,BART,15,-0.0511934156379
+train,groundedness,matched_random_rules_v2,Chain-of-Thought Prompting,15,0
+train,groundedness,matched_random_rules_v2,ResNet,15,0
+train,groundedness,matched_random_rules_v2,Retrieval-Augmented Generation,15,0
+train,groundedness,matched_random_rules_v2,Toolformer,15,0.00395061728395
+train,groundedness,matched_random_rules_v2,U-Net,15,0.00592592592593
+train,groundedness,matched_random_rules_v2,Word2Vec,15,-0.00888888888889
+train,answer_relevance,always_dense,Adam,15,0
+train,answer_relevance,always_dense,Attention Is All You Need,15,0
+train,answer_relevance,always_dense,BART,15,-0.2
+train,answer_relevance,always_dense,Chain-of-Thought Prompting,15,0
+train,answer_relevance,always_dense,ResNet,15,0
+train,answer_relevance,always_dense,Retrieval-Augmented Generation,15,0
+train,answer_relevance,always_dense,Toolformer,15,0
+train,answer_relevance,always_dense,U-Net,15,0
+train,answer_relevance,always_dense,Word2Vec,15,0
+train,answer_relevance,always_hybrid,Adam,15,0
+train,answer_relevance,always_hybrid,Attention Is All You Need,15,0
+train,answer_relevance,always_hybrid,BART,15,0
+train,answer_relevance,always_hybrid,Chain-of-Thought Prompting,15,0
+train,answer_relevance,always_hybrid,ResNet,15,0
+train,answer_relevance,always_hybrid,Retrieval-Augmented Generation,15,0
+train,answer_relevance,always_hybrid,Toolformer,15,0.0666666666667
+train,answer_relevance,always_hybrid,U-Net,15,0.0666666666667
+train,answer_relevance,always_hybrid,Word2Vec,15,-0.0888888888889
+train,answer_relevance,always_hybrid_reranking,Adam,15,0
+train,answer_relevance,always_hybrid_reranking,Attention Is All You Need,15,0
+train,answer_relevance,always_hybrid_reranking,BART,15,-0.111111111111
+train,answer_relevance,always_hybrid_reranking,Chain-of-Thought Prompting,15,0
+train,answer_relevance,always_hybrid_reranking,ResNet,15,0
+train,answer_relevance,always_hybrid_reranking,Retrieval-Augmented Generation,15,0
+train,answer_relevance,always_hybrid_reranking,Toolformer,15,0.0888888888889
+train,answer_relevance,always_hybrid_reranking,U-Net,15,0.133333333333
+train,answer_relevance,always_hybrid_reranking,Word2Vec,15,0
+train,answer_relevance,rules-v2,Adam,15,0
+train,answer_relevance,rules-v2,Attention Is All You Need,15,0
+train,answer_relevance,rules-v2,BART,15,0
+train,answer_relevance,rules-v2,Chain-of-Thought Prompting,15,0
+train,answer_relevance,rules-v2,ResNet,15,0
+train,answer_relevance,rules-v2,Retrieval-Augmented Generation,15,0
+train,answer_relevance,rules-v2,Toolformer,15,0
+train,answer_relevance,rules-v2,U-Net,15,0
+train,answer_relevance,rules-v2,Word2Vec,15,0
+train,answer_relevance,uniform_random,Adam,15,-3.70074341542e-18
+train,answer_relevance,uniform_random,Attention Is All You Need,15,0
+train,answer_relevance,uniform_random,BART,15,-0.103703703704
+train,answer_relevance,uniform_random,Chain-of-Thought Prompting,15,0
+train,answer_relevance,uniform_random,ResNet,15,0
+train,answer_relevance,uniform_random,Retrieval-Augmented Generation,15,0
+train,answer_relevance,uniform_random,Toolformer,15,0.0518518518519
+train,answer_relevance,uniform_random,U-Net,15,0.0666666666667
+train,answer_relevance,uniform_random,Word2Vec,15,-0.0296296296296
+train,answer_relevance,matched_random_dynamic,Adam,15,5.0885221962e-18
+train,answer_relevance,matched_random_dynamic,Attention Is All You Need,15,0
+train,answer_relevance,matched_random_dynamic,BART,15,-0.168888888889
+train,answer_relevance,matched_random_dynamic,Chain-of-Thought Prompting,15,0
+train,answer_relevance,matched_random_dynamic,ResNet,15,0
+train,answer_relevance,matched_random_dynamic,Retrieval-Augmented Generation,15,0
+train,answer_relevance,matched_random_dynamic,Toolformer,15,0.0103703703704
+train,answer_relevance,matched_random_dynamic,U-Net,15,0.0103703703704
+train,answer_relevance,matched_random_dynamic,Word2Vec,15,-0.0138271604938
+train,answer_relevance,matched_random_rules_v2,Adam,15,-2.77555756156e-18
+train,answer_relevance,matched_random_rules_v2,Attention Is All You Need,15,0
+train,answer_relevance,matched_random_rules_v2,BART,15,-0.165432098765
+train,answer_relevance,matched_random_rules_v2,Chain-of-Thought Prompting,15,0
+train,answer_relevance,matched_random_rules_v2,ResNet,15,0
+train,answer_relevance,matched_random_rules_v2,Retrieval-Augmented Generation,15,0
+train,answer_relevance,matched_random_rules_v2,Toolformer,15,0.0167901234568
+train,answer_relevance,matched_random_rules_v2,U-Net,15,0.0207407407407
+train,answer_relevance,matched_random_rules_v2,Word2Vec,15,-0.0118518518519
+train,context_relevance,always_dense,Adam,5,0
+train,context_relevance,always_dense,Attention Is All You Need,5,0.00833333333333
+train,context_relevance,always_dense,BART,5,0.00833333333333
+train,context_relevance,always_dense,Chain-of-Thought Prompting,5,0.00833333333333
+train,context_relevance,always_dense,ResNet,5,0
+train,context_relevance,always_dense,Retrieval-Augmented Generation,5,0.025
+train,context_relevance,always_dense,Toolformer,5,0
+train,context_relevance,always_dense,U-Net,5,0
+train,context_relevance,always_dense,Word2Vec,5,-0.0333333333333
+train,context_relevance,always_hybrid,Adam,5,-0.00833333333333
+train,context_relevance,always_hybrid,Attention Is All You Need,5,-0.0333333333333
+train,context_relevance,always_hybrid,BART,5,0.0333333333333
+train,context_relevance,always_hybrid,Chain-of-Thought Prompting,5,0.05
+train,context_relevance,always_hybrid,ResNet,5,-0.0333333333333
+train,context_relevance,always_hybrid,Retrieval-Augmented Generation,5,-0.0583333333333
+train,context_relevance,always_hybrid,Toolformer,5,-0.0416666666667
+train,context_relevance,always_hybrid,U-Net,5,-2.22044604925e-17
+train,context_relevance,always_hybrid,Word2Vec,5,0.0166666666667
+train,context_relevance,always_hybrid_reranking,Adam,5,-0.0333333333333
+train,context_relevance,always_hybrid_reranking,Attention Is All You Need,5,-0.00833333333333
+train,context_relevance,always_hybrid_reranking,BART,5,-0.1
+train,context_relevance,always_hybrid_reranking,Chain-of-Thought Prompting,5,-0.05
+train,context_relevance,always_hybrid_reranking,ResNet,5,-0.0416666666667
+train,context_relevance,always_hybrid_reranking,Retrieval-Augmented Generation,5,-0.116666666667
+train,context_relevance,always_hybrid_reranking,Toolformer,5,-0.0583333333333
+train,context_relevance,always_hybrid_reranking,U-Net,5,0
+train,context_relevance,always_hybrid_reranking,Word2Vec,5,0.00833333333333
+train,context_relevance,rules-v2,Adam,5,0
+train,context_relevance,rules-v2,Attention Is All You Need,5,-0.00833333333333
+train,context_relevance,rules-v2,BART,5,0
+train,context_relevance,rules-v2,Chain-of-Thought Prompting,5,0
+train,context_relevance,rules-v2,ResNet,5,0
+train,context_relevance,rules-v2,Retrieval-Augmented Generation,5,-0.025
+train,context_relevance,rules-v2,Toolformer,5,0
+train,context_relevance,rules-v2,U-Net,5,-0.00833333333333
+train,context_relevance,rules-v2,Word2Vec,5,-0.0166666666667
+train,context_relevance,uniform_random,Adam,5,-0.0138888888889
+train,context_relevance,uniform_random,Attention Is All You Need,5,-0.0111111111111
+train,context_relevance,uniform_random,BART,5,-0.0194444444444
+train,context_relevance,uniform_random,Chain-of-Thought Prompting,5,0.00277777777778
+train,context_relevance,uniform_random,ResNet,5,-0.025
+train,context_relevance,uniform_random,Retrieval-Augmented Generation,5,-0.05
+train,context_relevance,uniform_random,Toolformer,5,-0.0333333333333
+train,context_relevance,uniform_random,U-Net,5,2.22044604925e-17
+train,context_relevance,uniform_random,Word2Vec,5,-0.00277777777778
+train,context_relevance,matched_random_dynamic,Adam,5,-0.0012962962963
+train,context_relevance,matched_random_dynamic,Attention Is All You Need,5,0.00185185185185
+train,context_relevance,matched_random_dynamic,BART,5,0.0122222222222
+train,context_relevance,matched_random_dynamic,Chain-of-Thought Prompting,5,0.0148148148148
+train,context_relevance,matched_random_dynamic,ResNet,5,-0.00518518518519
+train,context_relevance,matched_random_dynamic,Retrieval-Augmented Generation,5,0.012037037037
+train,context_relevance,matched_random_dynamic,Toolformer,5,-0.00648148148148
+train,context_relevance,matched_random_dynamic,U-Net,5,-1.11022302463e-17
+train,context_relevance,matched_random_dynamic,Word2Vec,5,-0.0255555555556
+train,context_relevance,matched_random_rules_v2,Adam,5,-0.00407407407407
+train,context_relevance,matched_random_rules_v2,Attention Is All You Need,5,0.0012962962963
+train,context_relevance,matched_random_rules_v2,BART,5,0.00203703703704
+train,context_relevance,matched_random_rules_v2,Chain-of-Thought Prompting,5,0.0087037037037
+train,context_relevance,matched_random_rules_v2,ResNet,5,-0.00814814814815
+train,context_relevance,matched_random_rules_v2,Retrieval-Augmented Generation,5,0.0012962962963
+train,context_relevance,matched_random_rules_v2,Toolformer,5,-0.0107407407407
+train,context_relevance,matched_random_rules_v2,U-Net,5,-2.22044604925e-17
+train,context_relevance,matched_random_rules_v2,Word2Vec,5,-0.022962962963
+validation,faithfulness,always_dense,BERT,15,0
+validation,faithfulness,always_dense,CLIP,15,0.0944444444444
+validation,faithfulness,always_dense,Denoising Diffusion Probabilistic Models,15,0
+validation,faithfulness,always_hybrid,BERT,15,0
+validation,faithfulness,always_hybrid,CLIP,15,-0.0111111111111
+validation,faithfulness,always_hybrid,Denoising Diffusion Probabilistic Models,15,-0.0116402116402
+validation,faithfulness,always_hybrid_reranking,BERT,15,0
+validation,faithfulness,always_hybrid_reranking,CLIP,15,0.011746031746
+validation,faithfulness,always_hybrid_reranking,Denoising Diffusion Probabilistic Models,15,-0.012380952381
+validation,faithfulness,rules-v2,BERT,15,0
+validation,faithfulness,rules-v2,CLIP,15,0
+validation,faithfulness,rules-v2,Denoising Diffusion Probabilistic Models,15,0
+validation,faithfulness,uniform_random,BERT,15,0
+validation,faithfulness,uniform_random,CLIP,15,0.0316931216931
+validation,faithfulness,uniform_random,Denoising Diffusion Probabilistic Models,15,-0.00800705467372
+validation,faithfulness,matched_random_dynamic,BERT,15,0
+validation,faithfulness,matched_random_dynamic,CLIP,15,0.0451851851852
+validation,faithfulness,matched_random_dynamic,Denoising Diffusion Probabilistic Models,15,-0.00543209876543
+validation,faithfulness,matched_random_rules_v2,BERT,15,0
+validation,faithfulness,matched_random_rules_v2,CLIP,15,0.046708994709
+validation,faithfulness,matched_random_rules_v2,Denoising Diffusion Probabilistic Models,15,-0.00548148148148
+validation,answer_relevancy,always_dense,BERT,15,-0.0135058896156
+validation,answer_relevancy,always_dense,CLIP,15,0.110999813416
+validation,answer_relevancy,always_dense,Denoising Diffusion Probabilistic Models,15,0
+validation,answer_relevancy,always_hybrid,BERT,15,-0.0133507356018
+validation,answer_relevancy,always_hybrid,CLIP,15,0.030043460004
+validation,answer_relevancy,always_hybrid,Denoising Diffusion Probabilistic Models,15,-0.00556955272917
+validation,answer_relevancy,always_hybrid_reranking,BERT,15,-0.010419790169
+validation,answer_relevancy,always_hybrid_reranking,CLIP,15,-0.10698569749
+validation,answer_relevancy,always_hybrid_reranking,Denoising Diffusion Probabilistic Models,15,-0.0281313833552
+validation,answer_relevancy,rules-v2,BERT,15,0
+validation,answer_relevancy,rules-v2,CLIP,15,0
+validation,answer_relevancy,rules-v2,Denoising Diffusion Probabilistic Models,15,0
+validation,answer_relevancy,uniform_random,BERT,15,-0.0124254717955
+validation,answer_relevancy,uniform_random,CLIP,15,0.0113525253097
+validation,answer_relevancy,uniform_random,Denoising Diffusion Probabilistic Models,15,-0.0112336453614
+validation,answer_relevancy,matched_random_dynamic,BERT,15,-0.0134334844092
+validation,answer_relevancy,matched_random_dynamic,CLIP,15,0.0732201818235
+validation,answer_relevancy,matched_random_dynamic,Denoising Diffusion Probabilistic Models,15,-0.00259912460695
+validation,answer_relevancy,matched_random_rules_v2,BERT,15,-0.013238088047
+validation,answer_relevancy,matched_random_rules_v2,CLIP,15,0.0640849046572
+validation,answer_relevancy,matched_random_rules_v2,Denoising Diffusion Probabilistic Models,15,-0.00410324664868
+validation,context_recall,always_dense,BERT,5,0
+validation,context_recall,always_dense,CLIP,5,0.133333333333
+validation,context_recall,always_dense,Denoising Diffusion Probabilistic Models,5,0
+validation,context_recall,always_hybrid,BERT,5,0
+validation,context_recall,always_hybrid,CLIP,5,-0.0666666666667
+validation,context_recall,always_hybrid,Denoising Diffusion Probabilistic Models,5,0
+validation,context_recall,always_hybrid_reranking,BERT,5,0.05
+validation,context_recall,always_hybrid_reranking,CLIP,5,-0.0666666666667
+validation,context_recall,always_hybrid_reranking,Denoising Diffusion Probabilistic Models,5,0
+validation,context_recall,rules-v2,BERT,5,0
+validation,context_recall,rules-v2,CLIP,5,0
+validation,context_recall,rules-v2,Denoising Diffusion Probabilistic Models,5,0
+validation,context_recall,uniform_random,BERT,5,0.0166666666667
+validation,context_recall,uniform_random,CLIP,5,2.22044604925e-17
+validation,context_recall,uniform_random,Denoising Diffusion Probabilistic Models,5,0
+validation,context_recall,matched_random_dynamic,BERT,5,0
+validation,context_recall,matched_random_dynamic,CLIP,5,0.04
+validation,context_recall,matched_random_dynamic,Denoising Diffusion Probabilistic Models,5,0
+validation,context_recall,matched_random_rules_v2,BERT,5,0.00333333333333
+validation,context_recall,matched_random_rules_v2,CLIP,5,0.04
+validation,context_recall,matched_random_rules_v2,Denoising Diffusion Probabilistic Models,5,0
+validation,groundedness,always_dense,BERT,15,0
+validation,groundedness,always_dense,CLIP,15,0.1
+validation,groundedness,always_dense,Denoising Diffusion Probabilistic Models,15,0
+validation,groundedness,always_hybrid,BERT,15,0
+validation,groundedness,always_hybrid,CLIP,15,0
+validation,groundedness,always_hybrid,Denoising Diffusion Probabilistic Models,15,0
+validation,groundedness,always_hybrid_reranking,BERT,15,0
+validation,groundedness,always_hybrid_reranking,CLIP,15,0
+validation,groundedness,always_hybrid_reranking,Denoising Diffusion Probabilistic Models,15,0.0222222222222
+validation,groundedness,rules-v2,BERT,15,0
+validation,groundedness,rules-v2,CLIP,15,0
+validation,groundedness,rules-v2,Denoising Diffusion Probabilistic Models,15,0
+validation,groundedness,uniform_random,BERT,15,0
+validation,groundedness,uniform_random,CLIP,15,0.0333333333333
+validation,groundedness,uniform_random,Denoising Diffusion Probabilistic Models,15,0.00740740740741
+validation,groundedness,matched_random_dynamic,BERT,15,0
+validation,groundedness,matched_random_dynamic,CLIP,15,0.0533333333333
+validation,groundedness,matched_random_dynamic,Denoising Diffusion Probabilistic Models,15,0
+validation,groundedness,matched_random_rules_v2,BERT,15,0
+validation,groundedness,matched_random_rules_v2,CLIP,15,0.0533333333333
+validation,groundedness,matched_random_rules_v2,Denoising Diffusion Probabilistic Models,15,0.00148148148148
+validation,answer_relevance,always_dense,BERT,15,0
+validation,answer_relevance,always_dense,CLIP,15,0.0666666666667
+validation,answer_relevance,always_dense,Denoising Diffusion Probabilistic Models,15,0
+validation,answer_relevance,always_hybrid,BERT,15,0
+validation,answer_relevance,always_hybrid,CLIP,15,0
+validation,answer_relevance,always_hybrid,Denoising Diffusion Probabilistic Models,15,-0.0222222222222
+validation,answer_relevance,always_hybrid_reranking,BERT,15,0
+validation,answer_relevance,always_hybrid_reranking,CLIP,15,-0.0222222222222
+validation,answer_relevance,always_hybrid_reranking,Denoising Diffusion Probabilistic Models,15,-0.0222222222222
+validation,answer_relevance,rules-v2,BERT,15,0
+validation,answer_relevance,rules-v2,CLIP,15,0
+validation,answer_relevance,rules-v2,Denoising Diffusion Probabilistic Models,15,0
+validation,answer_relevance,uniform_random,BERT,15,0
+validation,answer_relevance,uniform_random,CLIP,15,0.0148148148148
+validation,answer_relevance,uniform_random,Denoising Diffusion Probabilistic Models,15,-0.0148148148148
+validation,answer_relevance,matched_random_dynamic,BERT,15,0
+validation,answer_relevance,matched_random_dynamic,CLIP,15,0.0355555555556
+validation,answer_relevance,matched_random_dynamic,Denoising Diffusion Probabilistic Models,15,-0.0103703703704
+validation,answer_relevance,matched_random_rules_v2,BERT,15,0
+validation,answer_relevance,matched_random_rules_v2,CLIP,15,0.0340740740741
+validation,answer_relevance,matched_random_rules_v2,Denoising Diffusion Probabilistic Models,15,-0.0103703703704
+validation,context_relevance,always_dense,BERT,5,0.025
+validation,context_relevance,always_dense,CLIP,5,-0.00833333333333
+validation,context_relevance,always_dense,Denoising Diffusion Probabilistic Models,5,0
+validation,context_relevance,always_hybrid,BERT,5,0.00833333333333
+validation,context_relevance,always_hybrid,CLIP,5,-0.05
+validation,context_relevance,always_hybrid,Denoising Diffusion Probabilistic Models,5,0.025
+validation,context_relevance,always_hybrid_reranking,BERT,5,0.0166666666667
+validation,context_relevance,always_hybrid_reranking,CLIP,5,-0.15
+validation,context_relevance,always_hybrid_reranking,Denoising Diffusion Probabilistic Models,5,-2.22044604925e-17
+validation,context_relevance,rules-v2,BERT,5,0
+validation,context_relevance,rules-v2,CLIP,5,-0.025
+validation,context_relevance,rules-v2,Denoising Diffusion Probabilistic Models,5,0
+validation,context_relevance,uniform_random,BERT,5,0.0166666666667
+validation,context_relevance,uniform_random,CLIP,5,-0.0694444444444
+validation,context_relevance,uniform_random,Denoising Diffusion Probabilistic Models,5,0.00833333333333
+validation,context_relevance,matched_random_dynamic,BERT,5,0.0172222222222
+validation,context_relevance,matched_random_dynamic,CLIP,5,-0.0277777777778
+validation,context_relevance,matched_random_dynamic,Denoising Diffusion Probabilistic Models,5,0.0116666666667
+validation,context_relevance,matched_random_rules_v2,BERT,5,0.0177777777778
+validation,context_relevance,matched_random_rules_v2,CLIP,5,-0.0344444444444
+validation,context_relevance,matched_random_rules_v2,Denoising Diffusion Probabilistic Models,5,0.01
+historical_test,faithfulness,always_dense,GPT-3,15,0
+historical_test,faithfulness,always_dense,Generative Adversarial Nets,15,0
+historical_test,faithfulness,always_dense,LoRA,15,0.0111111111111
+historical_test,faithfulness,always_hybrid,GPT-3,15,0.14358974359
+historical_test,faithfulness,always_hybrid,Generative Adversarial Nets,15,0
+historical_test,faithfulness,always_hybrid,LoRA,15,-0.00952380952381
+historical_test,faithfulness,always_hybrid_reranking,GPT-3,15,0.0277777777778
+historical_test,faithfulness,always_hybrid_reranking,Generative Adversarial Nets,15,0
+historical_test,faithfulness,always_hybrid_reranking,LoRA,15,0.018253968254
+historical_test,faithfulness,rules-v2,GPT-3,15,0
+historical_test,faithfulness,rules-v2,Generative Adversarial Nets,15,0
+historical_test,faithfulness,rules-v2,LoRA,15,0.00555555555556
+historical_test,faithfulness,uniform_random,GPT-3,15,0.0571225071225
+historical_test,faithfulness,uniform_random,Generative Adversarial Nets,15,0
+historical_test,faithfulness,uniform_random,LoRA,15,0.00661375661376
+historical_test,faithfulness,matched_random_dynamic,GPT-3,15,0.0478632478632
+historical_test,faithfulness,matched_random_dynamic,Generative Adversarial Nets,15,0
+historical_test,faithfulness,matched_random_dynamic,LoRA,15,0.0042328042328
+historical_test,faithfulness,matched_random_rules_v2,GPT-3,15,0.0401424501425
+historical_test,faithfulness,matched_random_rules_v2,Generative Adversarial Nets,15,0
+historical_test,faithfulness,matched_random_rules_v2,LoRA,15,0.00608465608466
+historical_test,answer_relevancy,always_dense,GPT-3,15,-0.0148159297515
+historical_test,answer_relevancy,always_dense,Generative Adversarial Nets,15,0
+historical_test,answer_relevancy,always_dense,LoRA,15,0.0030590126344
+historical_test,answer_relevancy,always_hybrid,GPT-3,15,0.0798178155494
+historical_test,answer_relevancy,always_hybrid,Generative Adversarial Nets,15,0.0131729145399
+historical_test,answer_relevancy,always_hybrid,LoRA,15,0.0216916245776
+historical_test,answer_relevancy,always_hybrid_reranking,GPT-3,15,-5.67454394228e-05
+historical_test,answer_relevancy,always_hybrid_reranking,Generative Adversarial Nets,15,-0.020096087627
+historical_test,answer_relevancy,always_hybrid_reranking,LoRA,15,-0.0498367420146
+historical_test,answer_relevancy,rules-v2,GPT-3,15,0
+historical_test,answer_relevancy,rules-v2,Generative Adversarial Nets,15,0
+historical_test,answer_relevancy,rules-v2,LoRA,15,0.00202737080234
+historical_test,answer_relevancy,uniform_random,GPT-3,15,0.0216483801195
+historical_test,answer_relevancy,uniform_random,Generative Adversarial Nets,15,-0.00230772436237
+historical_test,answer_relevancy,uniform_random,LoRA,15,-0.00836203493418
+historical_test,answer_relevancy,matched_random_dynamic,GPT-3,15,0.0167286520155
+historical_test,answer_relevancy,matched_random_dynamic,Generative Adversarial Nets,15,0.0043909715133
+historical_test,answer_relevancy,matched_random_dynamic,LoRA,15,0.00926988328215
+historical_test,answer_relevancy,matched_random_rules_v2,GPT-3,15,0.0114036812829
+historical_test,answer_relevancy,matched_random_rules_v2,Generative Adversarial Nets,15,0.00217303803551
+historical_test,answer_relevancy,matched_random_rules_v2,LoRA,15,0.00450132550933
+historical_test,context_recall,always_dense,GPT-3,5,0
+historical_test,context_recall,always_dense,Generative Adversarial Nets,5,0
+historical_test,context_recall,always_dense,LoRA,5,0
+historical_test,context_recall,always_hybrid,GPT-3,5,0.133333333333
+historical_test,context_recall,always_hybrid,Generative Adversarial Nets,5,0.05
+historical_test,context_recall,always_hybrid,LoRA,5,0
+historical_test,context_recall,always_hybrid_reranking,GPT-3,5,0.133333333333
+historical_test,context_recall,always_hybrid_reranking,Generative Adversarial Nets,5,0
+historical_test,context_recall,always_hybrid_reranking,LoRA,5,-0.0666666666667
+historical_test,context_recall,rules-v2,GPT-3,5,0
+historical_test,context_recall,rules-v2,Generative Adversarial Nets,5,0
+historical_test,context_recall,rules-v2,LoRA,5,-0.0666666666667
+historical_test,context_recall,uniform_random,GPT-3,5,0.0888888888889
+historical_test,context_recall,uniform_random,Generative Adversarial Nets,5,0.0166666666667
+historical_test,context_recall,uniform_random,LoRA,5,-0.0222222222222
+historical_test,context_recall,matched_random_dynamic,GPT-3,5,0.0444444444444
+historical_test,context_recall,matched_random_dynamic,Generative Adversarial Nets,5,0.0166666666667
+historical_test,context_recall,matched_random_dynamic,LoRA,5,0
+historical_test,context_recall,matched_random_rules_v2,GPT-3,5,0.0444444444444
+historical_test,context_recall,matched_random_rules_v2,Generative Adversarial Nets,5,0.0133333333333
+historical_test,context_recall,matched_random_rules_v2,LoRA,5,-0.00444444444444
+historical_test,groundedness,always_dense,GPT-3,15,0
+historical_test,groundedness,always_dense,Generative Adversarial Nets,15,0
+historical_test,groundedness,always_dense,LoRA,15,-0.0666666666667
+historical_test,groundedness,always_hybrid,GPT-3,15,0.0666666666667
+historical_test,groundedness,always_hybrid,Generative Adversarial Nets,15,-0.03
+historical_test,groundedness,always_hybrid,LoRA,15,0
+historical_test,groundedness,always_hybrid_reranking,GPT-3,15,0.0222222222222
+historical_test,groundedness,always_hybrid_reranking,Generative Adversarial Nets,15,-0.03
+historical_test,groundedness,always_hybrid_reranking,LoRA,15,-0.0666666666667
+historical_test,groundedness,rules-v2,GPT-3,15,0
+historical_test,groundedness,rules-v2,Generative Adversarial Nets,15,0
+historical_test,groundedness,rules-v2,LoRA,15,0
+historical_test,groundedness,uniform_random,GPT-3,15,0.0296296296296
+historical_test,groundedness,uniform_random,Generative Adversarial Nets,15,-0.02
+historical_test,groundedness,uniform_random,LoRA,15,-0.0444444444444
+historical_test,groundedness,matched_random_dynamic,GPT-3,15,0.0222222222222
+historical_test,groundedness,matched_random_dynamic,Generative Adversarial Nets,15,-0.01
+historical_test,groundedness,matched_random_dynamic,LoRA,15,-0.0444444444444
+historical_test,groundedness,matched_random_rules_v2,GPT-3,15,0.0192592592593
+historical_test,groundedness,matched_random_rules_v2,Generative Adversarial Nets,15,-0.01
+historical_test,groundedness,matched_random_rules_v2,LoRA,15,-0.0488888888889
+historical_test,answer_relevance,always_dense,GPT-3,15,0
+historical_test,answer_relevance,always_dense,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,always_dense,LoRA,15,0
+historical_test,answer_relevance,always_hybrid,GPT-3,15,0.155555555556
+historical_test,answer_relevance,always_hybrid,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,always_hybrid,LoRA,15,0
+historical_test,answer_relevance,always_hybrid_reranking,GPT-3,15,0.0222222222222
+historical_test,answer_relevance,always_hybrid_reranking,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,always_hybrid_reranking,LoRA,15,-0.0666666666667
+historical_test,answer_relevance,rules-v2,GPT-3,15,0
+historical_test,answer_relevance,rules-v2,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,rules-v2,LoRA,15,0
+historical_test,answer_relevance,uniform_random,GPT-3,15,0.0592592592593
+historical_test,answer_relevance,uniform_random,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,uniform_random,LoRA,15,-0.0222222222222
+historical_test,answer_relevance,matched_random_dynamic,GPT-3,15,0.0518518518519
+historical_test,answer_relevance,matched_random_dynamic,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,matched_random_dynamic,LoRA,15,0
+historical_test,answer_relevance,matched_random_rules_v2,GPT-3,15,0.042962962963
+historical_test,answer_relevance,matched_random_rules_v2,Generative Adversarial Nets,15,0
+historical_test,answer_relevance,matched_random_rules_v2,LoRA,15,-0.00444444444444
+historical_test,context_relevance,always_dense,GPT-3,5,0.0333333333333
+historical_test,context_relevance,always_dense,Generative Adversarial Nets,5,0
+historical_test,context_relevance,always_dense,LoRA,5,0.0166666666667
+historical_test,context_relevance,always_hybrid,GPT-3,5,-0.0333333333333
+historical_test,context_relevance,always_hybrid,Generative Adversarial Nets,5,-0.00833333333333
+historical_test,context_relevance,always_hybrid,LoRA,5,-0.00833333333333
+historical_test,context_relevance,always_hybrid_reranking,GPT-3,5,-0.075
+historical_test,context_relevance,always_hybrid_reranking,Generative Adversarial Nets,5,-0.108333333333
+historical_test,context_relevance,always_hybrid_reranking,LoRA,5,-0.075
+historical_test,context_relevance,rules-v2,GPT-3,5,0
+historical_test,context_relevance,rules-v2,Generative Adversarial Nets,5,0
+historical_test,context_relevance,rules-v2,LoRA,5,-0.00833333333333
+historical_test,context_relevance,uniform_random,GPT-3,5,-0.025
+historical_test,context_relevance,uniform_random,Generative Adversarial Nets,5,-0.0388888888889
+historical_test,context_relevance,uniform_random,LoRA,5,-0.0222222222222
+historical_test,context_relevance,matched_random_dynamic,GPT-3,5,0.0111111111111
+historical_test,context_relevance,matched_random_dynamic,Generative Adversarial Nets,5,-0.00277777777778
+historical_test,context_relevance,matched_random_dynamic,LoRA,5,0.00833333333333
+historical_test,context_relevance,matched_random_rules_v2,GPT-3,5,0.00833333333333
+historical_test,context_relevance,matched_random_rules_v2,Generative Adversarial Nets,5,-0.00944444444444
+historical_test,context_relevance,matched_random_rules_v2,LoRA,5,0.00388888888889
+external_test,faithfulness,always_dense,EXT-DETR,15,0.12
+external_test,faithfulness,always_dense,EXT-DPO,15,0.0222222222222
+external_test,faithfulness,always_dense,EXT-GAT,13,0.0192307692308
+external_test,faithfulness,always_dense,EXT-MAMBA,15,-0.0433333333333
+external_test,faithfulness,always_dense,EXT-REALM,15,0.0126984126984
+external_test,faithfulness,always_dense,EXT-W2V2,15,0.00555555555556
+external_test,faithfulness,always_hybrid,EXT-DETR,15,0.057037037037
+external_test,faithfulness,always_hybrid,EXT-DPO,15,-0.0133333333333
+external_test,faithfulness,always_hybrid,EXT-GAT,13,0.0192307692308
+external_test,faithfulness,always_hybrid,EXT-MAMBA,15,0
+external_test,faithfulness,always_hybrid,EXT-REALM,15,0.0349206349206
+external_test,faithfulness,always_hybrid,EXT-W2V2,15,0
+external_test,faithfulness,always_hybrid_reranking,EXT-DETR,15,-0.00740740740741
+external_test,faithfulness,always_hybrid_reranking,EXT-DPO,15,-0.0133333333333
+external_test,faithfulness,always_hybrid_reranking,EXT-GAT,13,-0.00854700854701
+external_test,faithfulness,always_hybrid_reranking,EXT-MAMBA,15,-0.0392592592593
+external_test,faithfulness,always_hybrid_reranking,EXT-REALM,15,-0.0144444444444
+external_test,faithfulness,always_hybrid_reranking,EXT-W2V2,15,-0.0166666666667
+external_test,faithfulness,rules-v2,EXT-DETR,15,0
+external_test,faithfulness,rules-v2,EXT-DPO,15,0
+external_test,faithfulness,rules-v2,EXT-GAT,13,0
+external_test,faithfulness,rules-v2,EXT-MAMBA,15,0
+external_test,faithfulness,rules-v2,EXT-REALM,15,0
+external_test,faithfulness,rules-v2,EXT-W2V2,15,0
+external_test,faithfulness,uniform_random,EXT-DETR,15,0.0565432098765
+external_test,faithfulness,uniform_random,EXT-DPO,15,-0.00148148148148
+external_test,faithfulness,uniform_random,EXT-GAT,13,0.00997150997151
+external_test,faithfulness,uniform_random,EXT-MAMBA,15,-0.0275308641975
+external_test,faithfulness,uniform_random,EXT-REALM,15,0.0110582010582
+external_test,faithfulness,uniform_random,EXT-W2V2,15,-0.0037037037037
+external_test,faithfulness,matched_random_dynamic,EXT-DETR,15,0.0756790123457
+external_test,faithfulness,matched_random_dynamic,EXT-DPO,15,0.00325925925926
+external_test,faithfulness,matched_random_dynamic,EXT-GAT,13,0.0146011396011
+external_test,faithfulness,matched_random_dynamic,EXT-MAMBA,15,-0.0267654320988
+external_test,faithfulness,matched_random_dynamic,EXT-REALM,15,0.0163227513228
+external_test,faithfulness,matched_random_dynamic,EXT-W2V2,15,-0.000185185185185
+external_test,faithfulness,matched_random_rules_v2,EXT-DETR,15,0.0756790123457
+external_test,faithfulness,matched_random_rules_v2,EXT-DPO,15,0.00325925925926
+external_test,faithfulness,matched_random_rules_v2,EXT-GAT,13,0.0146011396011
+external_test,faithfulness,matched_random_rules_v2,EXT-MAMBA,15,-0.0267654320988
+external_test,faithfulness,matched_random_rules_v2,EXT-REALM,15,0.0163227513228
+external_test,faithfulness,matched_random_rules_v2,EXT-W2V2,15,-0.000185185185185
+external_test,answer_relevancy,always_dense,EXT-DETR,15,0.00800480885392
+external_test,answer_relevancy,always_dense,EXT-DPO,15,0.0100743544762
+external_test,answer_relevancy,always_dense,EXT-GAT,15,-0.00172890116317
+external_test,answer_relevancy,always_dense,EXT-MAMBA,15,0.0826368239537
+external_test,answer_relevancy,always_dense,EXT-REALM,15,0.139487144768
+external_test,answer_relevancy,always_dense,EXT-W2V2,15,-0.0105186575442
+external_test,answer_relevancy,always_hybrid,EXT-DETR,15,-0.0123052656073
+external_test,answer_relevancy,always_hybrid,EXT-DPO,15,0.0178302087498
+external_test,answer_relevancy,always_hybrid,EXT-GAT,15,0.0297989914952
+external_test,answer_relevancy,always_hybrid,EXT-MAMBA,15,-0.00479510348821
+external_test,answer_relevancy,always_hybrid,EXT-REALM,15,0.0309272131503
+external_test,answer_relevancy,always_hybrid,EXT-W2V2,15,-0.00351651242487
+external_test,answer_relevancy,always_hybrid_reranking,EXT-DETR,15,-0.0182379545922
+external_test,answer_relevancy,always_hybrid_reranking,EXT-DPO,15,0.149561628695
+external_test,answer_relevancy,always_hybrid_reranking,EXT-GAT,15,0.0269624554529
+external_test,answer_relevancy,always_hybrid_reranking,EXT-MAMBA,15,0.0502340757967
+external_test,answer_relevancy,always_hybrid_reranking,EXT-REALM,15,-0.0683966478596
+external_test,answer_relevancy,always_hybrid_reranking,EXT-W2V2,15,-0.0231517482421
+external_test,answer_relevancy,rules-v2,EXT-DETR,15,0
+external_test,answer_relevancy,rules-v2,EXT-DPO,15,0
+external_test,answer_relevancy,rules-v2,EXT-GAT,15,0
+external_test,answer_relevancy,rules-v2,EXT-MAMBA,15,0
+external_test,answer_relevancy,rules-v2,EXT-REALM,15,0
+external_test,answer_relevancy,rules-v2,EXT-W2V2,15,0
+external_test,answer_relevancy,uniform_random,EXT-DETR,15,-0.00751280378184
+external_test,answer_relevancy,uniform_random,EXT-DPO,15,0.0591553973069
+external_test,answer_relevancy,uniform_random,EXT-GAT,15,0.0183441819283
+external_test,answer_relevancy,uniform_random,EXT-MAMBA,15,0.0426919320874
+external_test,answer_relevancy,uniform_random,EXT-REALM,15,0.034005903353
+external_test,answer_relevancy,uniform_random,EXT-W2V2,15,-0.0123956394037
+external_test,answer_relevancy,matched_random_dynamic,EXT-DETR,15,-0.00381601235619
+external_test,answer_relevancy,matched_random_dynamic,EXT-DPO,15,0.0361660467463
+external_test,answer_relevancy,matched_random_dynamic,EXT-GAT,15,0.0146132189142
+external_test,answer_relevancy,matched_random_dynamic,EXT-MAMBA,15,0.0451779925322
+external_test,answer_relevancy,matched_random_dynamic,EXT-REALM,15,0.0650345377371
+external_test,answer_relevancy,matched_random_dynamic,EXT-W2V2,15,-0.0100567194501
+external_test,answer_relevancy,matched_random_rules_v2,EXT-DETR,15,-0.00381601235619
+external_test,answer_relevancy,matched_random_rules_v2,EXT-DPO,15,0.0361660467463
+external_test,answer_relevancy,matched_random_rules_v2,EXT-GAT,15,0.0146132189142
+external_test,answer_relevancy,matched_random_rules_v2,EXT-MAMBA,15,0.0451779925322
+external_test,answer_relevancy,matched_random_rules_v2,EXT-REALM,15,0.0650345377371
+external_test,answer_relevancy,matched_random_rules_v2,EXT-W2V2,15,-0.0100567194501
+external_test,context_recall,always_dense,EXT-DETR,5,0.2
+external_test,context_recall,always_dense,EXT-DPO,5,0
+external_test,context_recall,always_dense,EXT-GAT,5,0
+external_test,context_recall,always_dense,EXT-MAMBA,5,0.2
+external_test,context_recall,always_dense,EXT-REALM,5,0
+external_test,context_recall,always_dense,EXT-W2V2,5,0
+external_test,context_recall,always_hybrid,EXT-DETR,5,0
+external_test,context_recall,always_hybrid,EXT-DPO,5,0
+external_test,context_recall,always_hybrid,EXT-GAT,5,0
+external_test,context_recall,always_hybrid,EXT-MAMBA,5,0
+external_test,context_recall,always_hybrid,EXT-REALM,5,0
+external_test,context_recall,always_hybrid,EXT-W2V2,5,0
+external_test,context_recall,always_hybrid_reranking,EXT-DETR,5,0
+external_test,context_recall,always_hybrid_reranking,EXT-DPO,5,0
+external_test,context_recall,always_hybrid_reranking,EXT-GAT,5,0
+external_test,context_recall,always_hybrid_reranking,EXT-MAMBA,5,0.2
+external_test,context_recall,always_hybrid_reranking,EXT-REALM,5,-0.2
+external_test,context_recall,always_hybrid_reranking,EXT-W2V2,5,0
+external_test,context_recall,rules-v2,EXT-DETR,5,0
+external_test,context_recall,rules-v2,EXT-DPO,5,0
+external_test,context_recall,rules-v2,EXT-GAT,5,0
+external_test,context_recall,rules-v2,EXT-MAMBA,5,0
+external_test,context_recall,rules-v2,EXT-REALM,5,0
+external_test,context_recall,rules-v2,EXT-W2V2,5,0
+external_test,context_recall,uniform_random,EXT-DETR,5,0.0666666666667
+external_test,context_recall,uniform_random,EXT-DPO,5,0
+external_test,context_recall,uniform_random,EXT-GAT,5,0
+external_test,context_recall,uniform_random,EXT-MAMBA,5,0.133333333333
+external_test,context_recall,uniform_random,EXT-REALM,5,-0.0666666666667
+external_test,context_recall,uniform_random,EXT-W2V2,5,0
+external_test,context_recall,matched_random_dynamic,EXT-DETR,5,0.0933333333333
+external_test,context_recall,matched_random_dynamic,EXT-DPO,5,0
+external_test,context_recall,matched_random_dynamic,EXT-GAT,5,0
+external_test,context_recall,matched_random_dynamic,EXT-MAMBA,5,0.126666666667
+external_test,context_recall,matched_random_dynamic,EXT-REALM,5,-0.0333333333333
+external_test,context_recall,matched_random_dynamic,EXT-W2V2,5,0
+external_test,context_recall,matched_random_rules_v2,EXT-DETR,5,0.0933333333333
+external_test,context_recall,matched_random_rules_v2,EXT-DPO,5,0
+external_test,context_recall,matched_random_rules_v2,EXT-GAT,5,0
+external_test,context_recall,matched_random_rules_v2,EXT-MAMBA,5,0.126666666667
+external_test,context_recall,matched_random_rules_v2,EXT-REALM,5,-0.0333333333333
+external_test,context_recall,matched_random_rules_v2,EXT-W2V2,5,0
+external_test,groundedness,always_dense,EXT-DETR,15,0
+external_test,groundedness,always_dense,EXT-DPO,15,0
+external_test,groundedness,always_dense,EXT-GAT,15,0
+external_test,groundedness,always_dense,EXT-MAMBA,15,-0.0444444444444
+external_test,groundedness,always_dense,EXT-REALM,15,0
+external_test,groundedness,always_dense,EXT-W2V2,15,0
+external_test,groundedness,always_hybrid,EXT-DETR,15,-0.0666666666667
+external_test,groundedness,always_hybrid,EXT-DPO,15,0
+external_test,groundedness,always_hybrid,EXT-GAT,15,0.0222222222222
+external_test,groundedness,always_hybrid,EXT-MAMBA,15,0
+external_test,groundedness,always_hybrid,EXT-REALM,15,-0.0666666666667
+external_test,groundedness,always_hybrid,EXT-W2V2,15,0
+external_test,groundedness,always_hybrid_reranking,EXT-DETR,15,0
+external_test,groundedness,always_hybrid_reranking,EXT-DPO,15,0
+external_test,groundedness,always_hybrid_reranking,EXT-GAT,15,0
+external_test,groundedness,always_hybrid_reranking,EXT-MAMBA,15,-0.0444444444444
+external_test,groundedness,always_hybrid_reranking,EXT-REALM,15,-0.0888888888889
+external_test,groundedness,always_hybrid_reranking,EXT-W2V2,15,0
+external_test,groundedness,rules-v2,EXT-DETR,15,0
+external_test,groundedness,rules-v2,EXT-DPO,15,0
+external_test,groundedness,rules-v2,EXT-GAT,15,0
+external_test,groundedness,rules-v2,EXT-MAMBA,15,0
+external_test,groundedness,rules-v2,EXT-REALM,15,0
+external_test,groundedness,rules-v2,EXT-W2V2,15,0
+external_test,groundedness,uniform_random,EXT-DETR,15,-0.0222222222222
+external_test,groundedness,uniform_random,EXT-DPO,15,0
+external_test,groundedness,uniform_random,EXT-GAT,15,0.00740740740741
+external_test,groundedness,uniform_random,EXT-MAMBA,15,-0.0296296296296
+external_test,groundedness,uniform_random,EXT-REALM,15,-0.0518518518519
+external_test,groundedness,uniform_random,EXT-W2V2,15,0
+external_test,groundedness,matched_random_dynamic,EXT-DETR,15,-0.0244444444444
+external_test,groundedness,matched_random_dynamic,EXT-DPO,15,0
+external_test,groundedness,matched_random_dynamic,EXT-GAT,15,0.00814814814815
+external_test,groundedness,matched_random_dynamic,EXT-MAMBA,15,-0.0281481481481
+external_test,groundedness,matched_random_dynamic,EXT-REALM,15,-0.0392592592593
+external_test,groundedness,matched_random_dynamic,EXT-W2V2,15,0
+external_test,groundedness,matched_random_rules_v2,EXT-DETR,15,-0.0244444444444
+external_test,groundedness,matched_random_rules_v2,EXT-DPO,15,0
+external_test,groundedness,matched_random_rules_v2,EXT-GAT,15,0.00814814814815
+external_test,groundedness,matched_random_rules_v2,EXT-MAMBA,15,-0.0281481481481
+external_test,groundedness,matched_random_rules_v2,EXT-REALM,15,-0.0392592592593
+external_test,groundedness,matched_random_rules_v2,EXT-W2V2,15,0
+external_test,answer_relevance,always_dense,EXT-DETR,15,0
+external_test,answer_relevance,always_dense,EXT-DPO,15,0
+external_test,answer_relevance,always_dense,EXT-GAT,15,0
+external_test,answer_relevance,always_dense,EXT-MAMBA,15,0.0888888888889
+external_test,answer_relevance,always_dense,EXT-REALM,15,0.111111111111
+external_test,answer_relevance,always_dense,EXT-W2V2,15,0
+external_test,answer_relevance,always_hybrid,EXT-DETR,15,-0.0222222222222
+external_test,answer_relevance,always_hybrid,EXT-DPO,15,0
+external_test,answer_relevance,always_hybrid,EXT-GAT,15,0.0222222222222
+external_test,answer_relevance,always_hybrid,EXT-MAMBA,15,0
+external_test,answer_relevance,always_hybrid,EXT-REALM,15,0
+external_test,answer_relevance,always_hybrid,EXT-W2V2,15,0
+external_test,answer_relevance,always_hybrid_reranking,EXT-DETR,15,0
+external_test,answer_relevance,always_hybrid_reranking,EXT-DPO,15,0.133333333333
+external_test,answer_relevance,always_hybrid_reranking,EXT-GAT,15,-3.70074341542e-18
+external_test,answer_relevance,always_hybrid_reranking,EXT-MAMBA,15,0.0222222222222
+external_test,answer_relevance,always_hybrid_reranking,EXT-REALM,15,0
+external_test,answer_relevance,always_hybrid_reranking,EXT-W2V2,15,0
+external_test,answer_relevance,rules-v2,EXT-DETR,15,0
+external_test,answer_relevance,rules-v2,EXT-DPO,15,0
+external_test,answer_relevance,rules-v2,EXT-GAT,15,0
+external_test,answer_relevance,rules-v2,EXT-MAMBA,15,0
+external_test,answer_relevance,rules-v2,EXT-REALM,15,0
+external_test,answer_relevance,rules-v2,EXT-W2V2,15,0
+external_test,answer_relevance,uniform_random,EXT-DETR,15,-0.00740740740741
+external_test,answer_relevance,uniform_random,EXT-DPO,15,0.0444444444444
+external_test,answer_relevance,uniform_random,EXT-GAT,15,0.00740740740741
+external_test,answer_relevance,uniform_random,EXT-MAMBA,15,0.037037037037
+external_test,answer_relevance,uniform_random,EXT-REALM,15,0.037037037037
+external_test,answer_relevance,uniform_random,EXT-W2V2,15,0
+external_test,answer_relevance,matched_random_dynamic,EXT-DETR,15,-0.00814814814815
+external_test,answer_relevance,matched_random_dynamic,EXT-DPO,15,0.0222222222222
+external_test,answer_relevance,matched_random_dynamic,EXT-GAT,15,0.00814814814815
+external_test,answer_relevance,matched_random_dynamic,EXT-MAMBA,15,0.0451851851852
+external_test,answer_relevance,matched_random_dynamic,EXT-REALM,15,0.0518518518519
+external_test,answer_relevance,matched_random_dynamic,EXT-W2V2,15,0
+external_test,answer_relevance,matched_random_rules_v2,EXT-DETR,15,-0.00814814814815
+external_test,answer_relevance,matched_random_rules_v2,EXT-DPO,15,0.0222222222222
+external_test,answer_relevance,matched_random_rules_v2,EXT-GAT,15,0.00814814814815
+external_test,answer_relevance,matched_random_rules_v2,EXT-MAMBA,15,0.0451851851852
+external_test,answer_relevance,matched_random_rules_v2,EXT-REALM,15,0.0518518518519
+external_test,answer_relevance,matched_random_rules_v2,EXT-W2V2,15,0
+external_test,context_relevance,always_dense,EXT-DETR,5,0.0666666666667
+external_test,context_relevance,always_dense,EXT-DPO,5,-0.00833333333333
+external_test,context_relevance,always_dense,EXT-GAT,5,0
+external_test,context_relevance,always_dense,EXT-MAMBA,5,0.00833333333333
+external_test,context_relevance,always_dense,EXT-REALM,5,-0.0166666666667
+external_test,context_relevance,always_dense,EXT-W2V2,5,0.0166666666667
+external_test,context_relevance,always_hybrid,EXT-DETR,5,-0.0416666666667
+external_test,context_relevance,always_hybrid,EXT-DPO,5,0.00833333333333
+external_test,context_relevance,always_hybrid,EXT-GAT,5,-0.0416666666667
+external_test,context_relevance,always_hybrid,EXT-MAMBA,5,-0.025
+external_test,context_relevance,always_hybrid,EXT-REALM,5,-0.025
+external_test,context_relevance,always_hybrid,EXT-W2V2,5,-0.0166666666667
+external_test,context_relevance,always_hybrid_reranking,EXT-DETR,5,-0.0416666666667
+external_test,context_relevance,always_hybrid_reranking,EXT-DPO,5,-0.025
+external_test,context_relevance,always_hybrid_reranking,EXT-GAT,5,-0.05
+external_test,context_relevance,always_hybrid_reranking,EXT-MAMBA,5,-0.05
+external_test,context_relevance,always_hybrid_reranking,EXT-REALM,5,-0.05
+external_test,context_relevance,always_hybrid_reranking,EXT-W2V2,5,0.025
+external_test,context_relevance,rules-v2,EXT-DETR,5,0
+external_test,context_relevance,rules-v2,EXT-DPO,5,0
+external_test,context_relevance,rules-v2,EXT-GAT,5,0
+external_test,context_relevance,rules-v2,EXT-MAMBA,5,0
+external_test,context_relevance,rules-v2,EXT-REALM,5,0
+external_test,context_relevance,rules-v2,EXT-W2V2,5,0
+external_test,context_relevance,uniform_random,EXT-DETR,5,-0.00555555555556
+external_test,context_relevance,uniform_random,EXT-DPO,5,-0.00833333333333
+external_test,context_relevance,uniform_random,EXT-GAT,5,-0.0305555555556
+external_test,context_relevance,uniform_random,EXT-MAMBA,5,-0.0222222222222
+external_test,context_relevance,uniform_random,EXT-REALM,5,-0.0305555555556
+external_test,context_relevance,uniform_random,EXT-W2V2,5,0.00833333333333
+external_test,context_relevance,matched_random_dynamic,EXT-DETR,5,0.00888888888889
+external_test,context_relevance,matched_random_dynamic,EXT-DPO,5,-0.005
+external_test,context_relevance,matched_random_dynamic,EXT-GAT,5,-0.0236111111111
+external_test,context_relevance,matched_random_dynamic,EXT-MAMBA,5,-0.0136111111111
+external_test,context_relevance,matched_random_dynamic,EXT-REALM,5,-0.0252777777778
+external_test,context_relevance,matched_random_dynamic,EXT-W2V2,5,0.00583333333333
+external_test,context_relevance,matched_random_rules_v2,EXT-DETR,5,0.00888888888889
+external_test,context_relevance,matched_random_rules_v2,EXT-DPO,5,-0.005
+external_test,context_relevance,matched_random_rules_v2,EXT-GAT,5,-0.0236111111111
+external_test,context_relevance,matched_random_rules_v2,EXT-MAMBA,5,-0.0136111111111
+external_test,context_relevance,matched_random_rules_v2,EXT-REALM,5,-0.0252777777778
+external_test,context_relevance,matched_random_rules_v2,EXT-W2V2,5,0.00583333333333

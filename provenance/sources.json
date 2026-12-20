@@ -1,0 +1,192 @@
+[
+  {
+    "output": "analysis/policies.py",
+    "source": "project/analysis/policies.py",
+    "source_sha256": "b7dd5ea075e0dea8fb73a7fe4cbbbbbef8cc5f033f00c994a112b88f9e8c2b1c"
+  },
+  {
+    "output": "evaluation/adapters.py",
+    "source": "project/evaluation/adapters.py",
+    "source_sha256": "6cb48ae0f29e6f6ac8daf4cc324061695490e0a7e7094934a54fe6737ce46695"
+  },
+  {
+    "output": "evaluation/common.py",
+    "source": "project/evaluation/common.py",
+    "source_sha256": "baa0fd183d5a7571422f8839ce72213eb712056ef60a9c9afe93b3f464a47c19"
+  },
+  {
+    "output": "evaluation/human.py",
+    "source": "project/evaluation/human.py",
+    "source_sha256": "2fc64186ae1ffa4ea2e8b8e3efdab22925c381d5da08d6d0284e3265d5a546dd"
+  },
+  {
+    "output": "generation/common.py",
+    "source": "project/generation/common.py",
+    "source_sha256": "fb37303de9f44018246ab9f05477df7739ea4f2ab58dc47e73bf611a8f911f54"
+  },
+  {
+    "output": "generation/openrouter.py",
+    "source": "project/generation/openrouter.py",
+    "source_sha256": "1a8a35f4a685f45cbf1dee75b3ea0c8cc4a43a54a91d1b8dac418d38a57fb3fa"
+  },
+  {
+    "output": "validation/data.py",
+    "source": "project/validation/data.py",
+    "source_sha256": "463d874fb153853ef69fba724ed80e94dae9fa4513d78d98a87bf2081e298b61"
+  },
+  {
+    "output": "router/decision.py",
+    "source": "project/router/decision.py",
+    "source_sha256": "38de5f968e7cc2a0682d5d24eaea0cb991389b75e13d1cf95542636c47f1ea67"
+  },
+  {
+    "output": "router/legacy.py",
+    "source": "project/router/legacy.py",
+    "source_sha256": "f2403c53342296d004e20f5c7c69bb0b3386e3ceb9550985e22c5287270cc521"
+  },
+  {
+    "output": "router/study.py",
+    "source": "project/router/study.py",
+    "source_sha256": "d8e84f7086631aa2b25c20d36de920d4d7431e45f9c7feddb6618b15ff4d2cae"
+  },
+  {
+    "output": "retrieval/common.py",
+    "source": "project/retrieval/common.py",
+    "source_sha256": "bb96465fb10e47e09003c3d92c650f4f8c727ec5b2264d605513539e8230f704"
+  },
+  {
+    "output": "configs/router.json",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/02_Proposed_Method/frozen/frozen_router_candidate.json",
+    "source_sha256": "736b75340d2b0d4d08eb0fbac1492b3a65b2fcc2cc34b72626e8b21613446b50"
+  },
+  {
+    "output": "router/frozen.py",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/02_Proposed_Method/optimize_router_train45.py",
+    "source_sha256": "1c22d452b827c759d149c9cb66ae12e399d5310eaaed6413ad0162749f4acdc3"
+  },
+  {
+    "output": "configs/experiment.json",
+    "source": "archive/outputs/router_egitim45_4096_20261208133107Z/manifest.json",
+    "source_sha256": "03bb7c322a8a9e98869f3154cf553b3293dbdebf99ed33bd3842bb1a5c5b7ebd"
+  },
+  {
+    "output": "configs/endpoints.json",
+    "source": "archive/outputs/router_egitim45_4096_20261208133107Z/manifest.json",
+    "source_sha256": "03bb7c322a8a9e98869f3154cf553b3293dbdebf99ed33bd3842bb1a5c5b7ebd"
+  },
+  {
+    "output": "README.md",
+    "source": "project/publication_manuscript/01_Manuscript/Dynamic_RAG_TR_Dizin_Makale.docx",
+    "source_sha256": "fa1c2b60ee4b64e42eef14676a560ab32ebafdb0b6cb262a9566e81869de054e"
+  },
+  {
+    "output": "data/corpus_manifest.json",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/01_Dataset/reference-v3/datasets/papers.json",
+    "source_sha256": "ab2e2ddd7640b4de3913c773dcd291b6ac8ec26ddd572183aa4d494f3e7e3e4a"
+  },
+  {
+    "output": "data/corpus_manifest.json",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/01_Dataset/external-test-30-v1/papers.json",
+    "source_sha256": "5659a6e16de9a78b10311ef69379f3fed9025b5e2d148456c357faa353e7d540"
+  },
+  {
+    "output": "results/routes.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/scientific_analysis/routes_by_question.csv",
+    "source_sha256": "388c0d81b0eaad6f13987a4c43746d48928bd2d73c924e6a8636957f34ba3fb3"
+  },
+  {
+    "output": "results/scores.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/03_Main_Experiments/egitim_metrikler_nihai/metric_records.csv",
+    "source_sha256": "6c74b8214aca324af6a8fa3ffdd77d2f41b658e0c294b2591d45c65c821c2950"
+  },
+  {
+    "output": "results/generation_metadata.csv",
+    "source": "archive/outputs/router_egitim45_4096_20261208133107Z/training_pool_4096.jsonl",
+    "source_sha256": "027eb8022de176f0641b97fae7849c3c28553c79a19ffe2040888d7d3770eb7b"
+  },
+  {
+    "output": "results/scores.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/03_Main_Experiments/dogrulama_nihai/validation_scores.csv",
+    "source_sha256": "e6b90b2cd91a235975f3a6a26356df7b11401f5cf7537cf23b283aa58185a41c"
+  },
+  {
+    "output": "results/generation_metadata.csv",
+    "source": "archive/outputs/router_validation_reference_v3_live15_v1/generation/generation_records.jsonl",
+    "source_sha256": "245b2cf29ba44050b56fbac89b7905067bdcfcd19aeeedb369e097ab0e14558e"
+  },
+  {
+    "output": "results/scores.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/03_Main_Experiments/tarihsel_ic_test_nihai/historical_test_scores.csv",
+    "source_sha256": "0d2482c52551f0938ea75635535d23a35301eaf7c237f4404a0f07590cda449b"
+  },
+  {
+    "output": "results/generation_metadata.csv",
+    "source": "archive/outputs/router_final_historical_reference_v3_15_v1/generation/generation_records.jsonl",
+    "source_sha256": "3e03742422df6ae154d842a40fadf16aa3e29040c98fe33f406a49b72b3c7a9f"
+  },
+  {
+    "output": "results/scores.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/03_Main_Experiments/ayrilmis_dis_test_nihai/external_test_scores.csv",
+    "source_sha256": "21b324cc0ae5c08bc6bdff2f38e4a19e9a4943a9707af5fd53a03651e6c55a8e"
+  },
+  {
+    "output": "results/generation_metadata.csv",
+    "source": "archive/outputs/router_final_external_test_30_held_out_v2/generation/generation_records.jsonl",
+    "source_sha256": "4467185df84c6920d7433ed796513794704cebf8acbded090ff892b1dfaad192"
+  },
+  {
+    "output": "results/paper_bootstrap_ci.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/final_revision/paper_bootstrap_ci.csv",
+    "source_sha256": "6c01d579cd60f4b0b8aa7191df958c0e59322dba623da3502fd88aa2308f8bb1"
+  },
+  {
+    "output": "results/paired_paper_deltas.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/final_revision/paired_paper_deltas.csv",
+    "source_sha256": "4614d37065bb7f429e84c93c311d670f657e09ad7352161f139a75a50348a3df"
+  },
+  {
+    "output": "results/pareto_fronts.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/scientific_analysis/pareto_fronts.csv",
+    "source_sha256": "d81c6ed49d4441054ec88222cad1f303bdca7f325a0d118faeba310dc4e1b524"
+  },
+  {
+    "output": "results/nan_bounds.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/scientific_analysis/nan_bounds.csv",
+    "source_sha256": "8cf81f5f1fff9e0bf46f0825fc317e7913bae6967f61ef0b1924fe8c86dbf17f"
+  },
+  {
+    "output": "results/oracle_summary.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/scientific_analysis/oracle_archived.csv",
+    "source_sha256": "037f363f86f29e492da20ca5933c64f18447646de94d317aafdf241e8b48af33"
+  },
+  {
+    "output": "results/paired_comparisons.csv",
+    "source": "project/DYNAMIC_RAG_FINAL_PUBLICATION/05_Statistical_Analysis/scientific_analysis/paired_comparisons.csv",
+    "source_sha256": "095653bbcc2ba27c5ab09fb064dbca993ef6f79ed0ed59cb7aad7d680216a57f"
+  },
+  {
+    "output": "results/supplementary_tables.csv",
+    "source": "archive/FINAL_GAP_CLOSURE/FINAL_PUBLICATION_TABLES.csv",
+    "source_sha256": "8506f84e8535f8bb2856211de8935ec3fa23ebd7aee363d876c690a91f3c1c77"
+  },
+  {
+    "output": "results/judge_repeat_scores.csv",
+    "source": "archive/FINAL_GAP_CLOSURE/EXTENDED_JUDGE_RELIABILITY.csv",
+    "source_sha256": "9e5d80d6b6b48336b0dd6c38865fae256172c1d08f4cc74bb200ed03f02247e1"
+  },
+  {
+    "output": "results/live_latency_scores.csv",
+    "source": "archive/FINAL_GAP_CLOSURE/COMPLETE_LATENCY_COMPARISON.csv",
+    "source_sha256": "7aa382e5a3f4fd804ef4483f7ef30c6bf747c1b09fee54364f55280905073a17"
+  },
+  {
+    "output": "assets/architecture.svg",
+    "source": "project/academic_figures/Figure_1_Dynamic_RAG_Architecture.svg",
+    "source_sha256": "cafb7d9d477638644a701793c578c53658f952808500d471775ce2394feaea46"
+  },
+  {
+    "output": "assets/decision-flow.svg",
+    "source": "project/academic_figures/Figure_2_Dynamic_RAG_Decision_Mechanism_Corrected.svg",
+    "source_sha256": "b5884f35eba4d649225a41ab8557dc8f5c3a96f35eb55d3b0deb8e864baad14e"
+  }
+]

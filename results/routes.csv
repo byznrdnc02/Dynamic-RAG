@@ -1,0 +1,106 @@
+split,paper,question_id,question_type,authored_category,final_route,rules_v2_route,route_changed
+train,Adam,Adam::Q1,definition,,dense,dense,False
+train,Adam,Adam::Q2,other,,dense,dense,False
+train,Adam,Adam::Q3,definition,,dense,dense,False
+train,Adam,Adam::Q4,definition,,dense,dense,False
+train,Adam,Adam::Q5,method,,dense,dense,False
+train,Attention Is All You Need,Attention Is All You Need::Q1,definition,,dense,dense,False
+train,Attention Is All You Need,Attention Is All You Need::Q2,causal,,dense,hybrid_reranking,True
+train,Attention Is All You Need,Attention Is All You Need::Q3,method,,dense,dense,False
+train,Attention Is All You Need,Attention Is All You Need::Q4,other,,dense,dense,False
+train,Attention Is All You Need,Attention Is All You Need::Q5,result,,hybrid,hybrid,False
+train,BART,BART::Q1,definition,,dense,dense,False
+train,BART,BART::Q2,definition,,hybrid,hybrid,False
+train,BART,BART::Q3,other,,hybrid,hybrid,False
+train,BART,BART::Q4,method,,hybrid,hybrid,False
+train,BART,BART::Q5,other,,dense,dense,False
+train,Chain-of-Thought Prompting,Chain-of-Thought Prompting::Q1,definition,,dense,dense,False
+train,Chain-of-Thought Prompting,Chain-of-Thought Prompting::Q2,method,,dense,dense,False
+train,Chain-of-Thought Prompting,Chain-of-Thought Prompting::Q3,definition,,hybrid,hybrid,False
+train,Chain-of-Thought Prompting,Chain-of-Thought Prompting::Q4,result,,dense,dense,False
+train,Chain-of-Thought Prompting,Chain-of-Thought Prompting::Q5,other,,dense,dense,False
+train,ResNet,ResNet::Q1,other,,dense,dense,False
+train,ResNet,ResNet::Q2,definition,,dense,dense,False
+train,ResNet,ResNet::Q3,definition,,dense,dense,False
+train,ResNet,ResNet::Q4,other,,dense,dense,False
+train,ResNet,ResNet::Q5,result,,dense,dense,False
+train,Retrieval-Augmented Generation,Retrieval-Augmented Generation::Q1,definition,,dense,dense,False
+train,Retrieval-Augmented Generation,Retrieval-Augmented Generation::Q2,causal,,dense,dense,False
+train,Retrieval-Augmented Generation,Retrieval-Augmented Generation::Q3,definition,,dense,dense,False
+train,Retrieval-Augmented Generation,Retrieval-Augmented Generation::Q4,relationship,,dense,hybrid_reranking,True
+train,Retrieval-Augmented Generation,Retrieval-Augmented Generation::Q5,other,,hybrid,hybrid,False
+train,Toolformer,Toolformer::Q1,definition,,dense,dense,False
+train,Toolformer,Toolformer::Q2,method,,dense,dense,False
+train,Toolformer,Toolformer::Q3,other,,dense,dense,False
+train,Toolformer,Toolformer::Q4,other,,dense,dense,False
+train,Toolformer,Toolformer::Q5,definition,,dense,dense,False
+train,U-Net,U-Net::Q1,definition,,dense,dense,False
+train,U-Net,U-Net::Q2,definition,,dense,dense,False
+train,U-Net,U-Net::Q3,definition,,dense,dense,False
+train,U-Net,U-Net::Q4,causal,,dense,hybrid_reranking,True
+train,U-Net,U-Net::Q5,result,,dense,dense,False
+train,Word2Vec,Word2Vec::Q1,definition,,dense,dense,False
+train,Word2Vec,Word2Vec::Q2,definition,,dense,dense,False
+train,Word2Vec,Word2Vec::Q3,definition,,dense,dense,False
+train,Word2Vec,Word2Vec::Q4,definition,,dense,dense,False
+train,Word2Vec,Word2Vec::Q5,causal,,hybrid,hybrid_reranking,True
+validation,BERT,BERT::Q1,definition,,dense,dense,False
+validation,BERT,BERT::Q2,definition,,hybrid,hybrid,False
+validation,BERT,BERT::Q3,definition,,hybrid,hybrid,False
+validation,BERT,BERT::Q4,other,,hybrid,hybrid,False
+validation,BERT,BERT::Q5,method,,hybrid,hybrid,False
+validation,CLIP,CLIP::Q1,definition,,dense,dense,False
+validation,CLIP,CLIP::Q2,other,,hybrid,hybrid,False
+validation,CLIP,CLIP::Q3,relationship,,hybrid,hybrid_reranking,True
+validation,CLIP,CLIP::Q4,definition,,dense,dense,False
+validation,CLIP,CLIP::Q5,other,,hybrid,hybrid,False
+validation,Denoising Diffusion Probabilistic Models,Denoising Diffusion Probabilistic Models::Q1,definition,,dense,dense,False
+validation,Denoising Diffusion Probabilistic Models,Denoising Diffusion Probabilistic Models::Q2,method,,dense,dense,False
+validation,Denoising Diffusion Probabilistic Models,Denoising Diffusion Probabilistic Models::Q3,method,,dense,dense,False
+validation,Denoising Diffusion Probabilistic Models,Denoising Diffusion Probabilistic Models::Q4,method,,dense,dense,False
+validation,Denoising Diffusion Probabilistic Models,Denoising Diffusion Probabilistic Models::Q5,method,,dense,dense,False
+historical_test,GPT-3,GPT-3::Q1,definition,,dense,dense,False
+historical_test,GPT-3,GPT-3::Q2,other,,dense,dense,False
+historical_test,GPT-3,GPT-3::Q3,definition,,hybrid,hybrid,False
+historical_test,GPT-3,GPT-3::Q4,method,,hybrid,hybrid,False
+historical_test,GPT-3,GPT-3::Q5,other,,dense,dense,False
+historical_test,Generative Adversarial Nets,Generative Adversarial Nets::Q1,definition,,dense,dense,False
+historical_test,Generative Adversarial Nets,Generative Adversarial Nets::Q2,definition,,dense,dense,False
+historical_test,Generative Adversarial Nets,Generative Adversarial Nets::Q3,definition,,dense,dense,False
+historical_test,Generative Adversarial Nets,Generative Adversarial Nets::Q4,method,,dense,dense,False
+historical_test,Generative Adversarial Nets,Generative Adversarial Nets::Q5,definition,,dense,dense,False
+historical_test,LoRA,LoRA::Q1,definition,,dense,dense,False
+historical_test,LoRA,LoRA::Q2,other,,hybrid,hybrid,False
+historical_test,LoRA,LoRA::Q3,method,,dense,dense,False
+historical_test,LoRA,LoRA::Q4,other,,hybrid,hybrid,False
+historical_test,LoRA,LoRA::Q5,definition,,hybrid,hybrid_reranking,True
+external_test,EXT-DETR,EXT-DETR::Q1,other,purpose_contribution,dense,dense,False
+external_test,EXT-DETR,EXT-DETR::Q2,definition,architecture_method,dense,dense,False
+external_test,EXT-DETR,EXT-DETR::Q3,method,training,hybrid,hybrid,False
+external_test,EXT-DETR,EXT-DETR::Q4,comparison,experimental_evaluation,hybrid_reranking,hybrid_reranking,False
+external_test,EXT-DETR,EXT-DETR::Q5,other,applications,dense,dense,False
+external_test,EXT-DPO,EXT-DPO::Q1,other,purpose_contribution,dense,dense,False
+external_test,EXT-DPO,EXT-DPO::Q2,method,architecture_method,dense,dense,False
+external_test,EXT-DPO,EXT-DPO::Q3,other,training,dense,dense,False
+external_test,EXT-DPO,EXT-DPO::Q4,other,experimental_evaluation,hybrid,hybrid,False
+external_test,EXT-DPO,EXT-DPO::Q5,other,applications,hybrid,hybrid,False
+external_test,EXT-GAT,EXT-GAT::Q1,definition,purpose_contribution,dense,dense,False
+external_test,EXT-GAT,EXT-GAT::Q2,method,architecture_method,dense,dense,False
+external_test,EXT-GAT,EXT-GAT::Q3,other,training,dense,dense,False
+external_test,EXT-GAT,EXT-GAT::Q4,comparison,experimental_evaluation,hybrid_reranking,hybrid_reranking,False
+external_test,EXT-GAT,EXT-GAT::Q5,other,applications,dense,dense,False
+external_test,EXT-MAMBA,EXT-MAMBA::Q1,method,purpose_contribution,dense,dense,False
+external_test,EXT-MAMBA,EXT-MAMBA::Q2,other,architecture_method,hybrid,hybrid,False
+external_test,EXT-MAMBA,EXT-MAMBA::Q3,other,training,hybrid,hybrid,False
+external_test,EXT-MAMBA,EXT-MAMBA::Q4,comparison,experimental_evaluation,hybrid_reranking,hybrid_reranking,False
+external_test,EXT-MAMBA,EXT-MAMBA::Q5,other,applications,hybrid,hybrid,False
+external_test,EXT-REALM,EXT-REALM::Q1,causal,purpose_contribution,hybrid_reranking,hybrid_reranking,False
+external_test,EXT-REALM,EXT-REALM::Q2,method,architecture_method,dense,dense,False
+external_test,EXT-REALM,EXT-REALM::Q3,causal,training,hybrid_reranking,hybrid_reranking,False
+external_test,EXT-REALM,EXT-REALM::Q4,other,experimental_evaluation,hybrid,hybrid,False
+external_test,EXT-REALM,EXT-REALM::Q5,method,applications,hybrid,hybrid,False
+external_test,EXT-W2V2,EXT-W2V2::Q1,other,purpose_contribution,dense,dense,False
+external_test,EXT-W2V2,EXT-W2V2::Q2,other,architecture_method,dense,dense,False
+external_test,EXT-W2V2,EXT-W2V2::Q3,other,training,hybrid,hybrid,False
+external_test,EXT-W2V2,EXT-W2V2::Q4,other,experimental_evaluation,hybrid,hybrid,False
+external_test,EXT-W2V2,EXT-W2V2::Q5,other,applications,hybrid,hybrid,False

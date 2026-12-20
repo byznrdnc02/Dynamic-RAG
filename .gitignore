@@ -1,0 +1,32 @@
+# Credentials and private material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*-credentials.json
+private/
+data/private/
+*.pdf
+*.docx
+*.xlsx
+*.sqlite*
+*.db*
+*.jsonl
+*.log
+*.zip
+*.7z
+
+# Local builds and analysis
+.local/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.huggingface/
+.DS_Store
+Thumbs.db
