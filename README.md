@@ -8,7 +8,7 @@ This is a research companion for an unpublished manuscript by Beyza Nur Dinç, E
 
 ## Architecture
 
-![Dynamic RAG architecture](assets/architecture.svg)
+![Dynamic RAG architecture](assets/Resim1.png)
 
 One candidate paper is supplied for each question. The CPU pipeline extracts page text with PyMuPDF and splits it into 1,000-character chunks with 200-character overlap. Dense retrieval ranks normalized 384-dimensional MiniLM embeddings by inner product in FAISS IndexFlatIP. Hybrid uses equal weights for per-paper min–max normalized Dense and BM25 scores. The reranking route scores the first 20 Hybrid candidates with a MiniLM cross-encoder. Each route returns up to 8 chunks.
 
